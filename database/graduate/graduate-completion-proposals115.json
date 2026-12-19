@@ -1,0 +1,1323 @@
+{
+  "format": "northbridge-graduate-review115-v1",
+  "approvalStatus": "proposal",
+  "activationAllowed": false,
+  "certificatesIncluded": false,
+  "reference": "_114/3d038b7; runtime534f6ef",
+  "policyDecisions": [
+    {
+      "id": "G01",
+      "decision": "Grade points",
+      "proposedValue": {
+        "A": 4.0,
+        "A-": 3.7,
+        "B+": 3.3,
+        "B": 3.0,
+        "B-": 2.7,
+        "C+": 2.3,
+        "C": 2.0,
+        "F": 0.0
+      },
+      "scope": "Masters and PhD; separate policy versions",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G02",
+      "decision": "Minimum passing/degree-applicable grade",
+      "proposedValue": {
+        "Masters": "C(2.0)",
+        "PhD": "B(3.0)",
+        "CR": "Only expressly approved non-letter research/clinical courses; milestone approval also required"
+      },
+      "scope": "All graduate programmes subject to explicit programme overrides",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "No default applied to programme-specific minimum grades without exception review",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G03",
+      "decision": "Degree GPA",
+      "proposedValue": {
+        "Masters": 3.0,
+        "PhD": 3.0,
+        "comparison": "Use unrounded cumulative GPA; display2decimals; excludeCR/NC/I/W/TC/NR from GPA"
+      },
+      "scope": "Separate award policies",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G04",
+      "decision": "Repeats",
+      "proposedValue": {
+        "gpa": "Latest academically completed final attempt replaces prior in GPA",
+        "earned": "Credit once; latest completed final attempt",
+        "eligibility": "Only previously non-passing courses; no repeated passing course",
+        "limit": "3final attempts maximum; third failure triggers registrar/standing review, not automatic deletion/dismissal"
+      },
+      "scope": "All graduate programmes; research repeatability requires explicit course/credit cap",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "Preserves manual already-passed-course denial and all original attempts",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G05",
+      "decision": "Attempt and pending-grade counting",
+      "proposedValue": {
+        "letter": "Every final letter attempt counts attempted credits, includingF",
+        "CR/NC": "Attempted yes; CR earns only approved marked courses",
+        "I": "Attempted yes, no earned/GPA; unresolved review",
+        "W": "No attempted/earned/GPA for project metric; recorded withdrawal retained",
+        "TC": "Approved transfer earns applicable credit only, no resident/attempt/GPA",
+        "NR": "No totals; unresolved review",
+        "pendingRelease": "Current/future released grades visible but excluded from completed calculations"
+      },
+      "scope": "All graduates; project metric separate from financial-aid SAP",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G06",
+      "decision": "Transfer eligibility",
+      "proposedValue": {
+        "minimumGrade": "B(3.0)",
+        "ageAtAdmissionYears": 5,
+        "MastersMaximumCredits": 6,
+        "PhDMaximumCredits": 18,
+        "priorDegree": "No automatic application; explicit approved equivalency/credit award required",
+        "excluded": "Capstone, clinical/practicum, dissertation, qualifying examination, research milestones",
+        "resident": false
+      },
+      "scope": "Per-programme exact approved source/target mappings",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G07",
+      "decision": "Residency",
+      "proposedValue": {
+        "Masters": "Degree credits minus at most6approved transfer credits; allcapstone/clinical atNorthbridge",
+        "PhD": {
+          "total": 72,
+          "minimumResidentCredits": 54,
+          "researchDissertationResidentCredits": 36
+        }
+      },
+      "scope": "Programme-specific exceptions require approval",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G08",
+      "decision": "Enrollment and progression",
+      "proposedValue": {
+        "FTMaximumCredits": 16,
+        "PTMaximumCredits": 8,
+        "proposedFTMinimum": 9,
+        "proposedPTMinimum": 3,
+        "reducedLoad": "Final-term/research-only exception requires recorded approval; never silently changeFT/PT",
+        "progression": "No course eligibility or classification inferred from generic year"
+      },
+      "scope": "All graduates",
+      "existingApproved": "FT16/PT8maxima approved by manual/owner; proposed minima not approved",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G09",
+      "decision": "Academic standing",
+      "proposedValue": {
+        "goodStandingGpa": 3.0,
+        "probation": "Completed graded term and cumulative GPA below3.0 \u2192 probation review",
+        "dismissalReview": "Two consecutive completed graded terms below3.0, anytermGPA below2.0, or third failed course attempt",
+        "automaticDismissal": false,
+        "existingRegistrations": "Do not silently drop or remove; formal authorized decision required"
+      },
+      "scope": "Separate Masters/PhD standing records and effective applicability",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G10",
+      "decision": "Prerequisites and corequisites",
+      "proposedValue": {
+        "defaultMastersGrade": "C(2.0)",
+        "defaultPhDGrade": "B(3.0)",
+        "unknown": "review-required; never inferred none",
+        "corequisite": "Completed approvedcourse or concurrently enrolled exact course; paired drop protected",
+        "knownOfficialRules": "Retain exact scoped official rule as evidence; conflicts require explicit decision"
+      },
+      "scope": "Exact programme/course/version/term",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "Five retained Bannersection responses specifyCfor listedFAprerequisites; seven no-information responses are unresolved",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G11",
+      "decision": "Registration and drop calendar",
+      "proposedValue": {
+        "timezone": "America/New_York",
+        "Spring2027opens": "2026-10-20T00:00:00",
+        "fullAndAclose": "2027-01-31T23:59:59",
+        "Bclose": "2027-03-28T23:59:59",
+        "Fall2026": "Closed now",
+        "drop": "Same approvedwindow; no retrospectivewithdrawal/deletion; recordedgrades/attendance/history/receipts protect enrollment",
+        "holds": "Existingholdblocksadd; doesnot newlyblockeligibleungradeddrop",
+        "future": "No inferred futuredates"
+      },
+      "scope": "Existing current/next term only",
+      "existingApproved": "config/registration-windows.php alreadyapproved and includesGraduateOct20; retain, do not seek same approval again",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "Academic assignment/policy/meeting gate still applies toadd/drop/swap",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G12",
+      "decision": "Research/capstone/clinical approval",
+      "proposedValue": {
+        "course": "Approvedcurriculumcourse plus minimumgrade/CRrule",
+        "evidence": "Append-only milestone: exactstudent/assignment/program/version/artifacthash/author/decision/time",
+        "review": "Assignedfull-timeFacultyrecommendation plus WriteAdminrecordedfinalapproval; no new Admin tier",
+        "selfApproval": "Student cannot approve own milestone; clinical supervisor evidence where required"
+      },
+      "scope": "Programme-specific milestones; real grading windows remain separate",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G13",
+      "decision": "Completion and time limits",
+      "proposedValue": {
+        "semester": "Approved exactdatedterm end AND registrar-reviewed completion evidence; no clock-only promotion of current grades",
+        "MastersFTYears": 3,
+        "MastersPTYears": 6,
+        "PhDFTYears": 6,
+        "PhDPTYears": 8,
+        "leave": "Only approvedleave pauses limit",
+        "limitExceeded": "Review, not automatic academic-record alteration"
+      },
+      "scope": "Prospective approved assignments; grandfathering needs separate review",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G14",
+      "decision": "Version transitions",
+      "proposedValue": {
+        "existing": "Retain original effectiveprogramme/curriculum binding",
+        "transition": "Owner-approved version-specific request, reviewed equivalency/difference report, immutable approval and new effective assignment",
+        "retroactive": false,
+        "undergraduate": "Never use graduate registry asUGmajor"
+      },
+      "scope": "All programme transitions",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G15",
+      "decision": "Formal graduation clearance",
+      "proposedValue": {
+        "academic": "All approved course/elective/credit/residency/GPA requirements satisfied",
+        "milestones": "All required capstone/thesis/clinical/research approvals satisfied",
+        "clearance": "Graduation application plus authorized WriteAdmin/registrarattestation; outstandingrelevant holds and unrecognized evidence require review",
+        "automaticAward": false
+      },
+      "scope": "Separate Masters/PhD approval/evidence",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "Registrarcurrentpage separates application, completion and ceremony; exactFAclearance authority unverified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G16",
+      "decision": "PhD entry and qualifying exam",
+      "proposedValue": {
+        "entry": "RelevantMasterdegree only in initialscope; no automatic credit transfer",
+        "qualifying": "After minimum18doctoralcourseworkcredits atBminimum andGPA3.0; before researchcandidacy",
+        "examAttempts": 2,
+        "secondFailure": "Standing/dismissalreview, no automatic deletion",
+        "evidence": "Committee examination result and recorded approval"
+      },
+      "scope": "Northbridge-designed doctoral proposals only",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G17",
+      "decision": "PhD dissertation and committee",
+      "proposedValue": {
+        "totalCredits": 72,
+        "coursework": 36,
+        "researchDissertation": 36,
+        "repeatableResearchCap": 36,
+        "grading": "ApprovedresearchCR/NC; notGPA",
+        "committee": "Atleast3reviewedmembers; supervisorfulltimeappropriateappointment; externalsunsupporteduntilreview",
+        "milestones": [
+          "supervisorapproval",
+          "qualifyingexam",
+          "researchproposal",
+          "ethicsrevieworrecordednotapplicable",
+          "candidacy",
+          "supervisedresearch",
+          "dissertation",
+          "defense",
+          "finaldeposit",
+          "formalclearance"
+        ]
+      },
+      "scope": "Northbridge PhD only; notOldWestbury",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    },
+    {
+      "id": "G18",
+      "decision": "Graduate year semantics",
+      "proposedValue": {
+        "Student.student_Year": "Institutionalgraduatecareeracademicyear atreviewedcensus",
+        "graduateSubtype.year": "Academicprogressionyear incurrentexactgraduateprogramme",
+        "count": "Oneplusnumberofapprovedactiveacademiccycles afterentry; Fall/Spring academiccycle, approvedleaveexcluded; noFT/PT multiplication",
+        "difference": "Maypersist ifdifferententry/programme dates evidenced; no assumption that538differences wrong",
+        "firstYear": "New first-year approvedaccounts year1inboth asalreadyaccepted"
+      },
+      "scope": "Existing1138per-recordreview required",
+      "existingApproved": "None approved for graduate academic activation",
+      "officialEvidence": "No applicable complete2026\u20132027rule verified",
+      "effect": "GPA/credit/audit/registration/clearance remain gated until exact approval",
+      "approvalStatus": "proposal",
+      "neededApproval": "Owner approval of exact Northbridge project rule; programme exceptions separately reviewed",
+      "remainsDisabled": "Real graduate academic activation and record mutation"
+    }
+  ],
+  "calculationPolicyProposals": {
+    "Masters": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      }
+    },
+    "PhD": {
+      "degreeLevel": "PhD",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 3.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": false,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": false,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": false,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      }
+    }
+  },
+  "masters": [
+    {
+      "programCode": "NB-MS-DS",
+      "programName": "Data Science, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 1,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/data-science-masters-degree",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 36,
+      "proposedCredits": 36,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Internship and two-semester project capstone; detailed course/elective list unresolved.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 24,
+        "electives": 6,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "project approval as individually specified",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MS-IN",
+      "programName": "Integrative Neuroscience, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 4,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/integrative-neuroscience-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 48,
+      "proposedCredits": 48,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Four-semester sample plan; thesis research across two semesters and four elective slots.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 30,
+        "electives": 12,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "thesis/research",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MA-LS",
+      "programName": "Liberal Studies, M.A.",
+      "award": "MA",
+      "degreeLevel": "Masters",
+      "departmentProposal": 7,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/liberal-studies-ma",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 30,
+      "proposedCredits": 30,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Interdisciplinary seminar, advised area of study, capstone thesis or internship.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 6,
+        "electives": 18,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "thesis/research",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MS-MHC",
+      "programName": "Mental Health Counseling, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 7,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/mental-health-counseling-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 60,
+      "proposedCredits": 60,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "60 credits supported by January 2025 handbook, not yet confirmed against 2026\u20132027 catalog.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 42,
+        "electives": 6,
+        "supervisedOrResearch": 12
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "Psychology \u2014 current official programme page; edition/local mapping unapproved"
+    },
+    {
+      "programCode": "NB-MS-ACCT",
+      "programName": "Accounting, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 2,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/accounting-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": null,
+      "proposedCredits": 30,
+      "creditProposalAuthority": "Northbridge project proposal; exact entry track/edition unresolved",
+      "recordedSupportingFacts": "Online page describes 30/62-credit entry tracks; traditional-track totals require edition confirmation.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 24,
+        "electives": 6,
+        "supervisedOrResearch": 0
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "project approval as individually specified",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "trackProposal": "30-credit accounting-background entry only; non-accounting/foundation or62-credit pathway not included or approved",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "OW-FA-MS",
+      "programName": "Forensic Accounting, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 2,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/forensic-accounting",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 30,
+      "proposedCredits": 30,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Nine required courses and one elective on separate curriculum page; research capstone.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 27,
+        "electives": 3,
+        "supervisedOrResearch": 0
+      },
+      "blockAuthority": "Current official webpage structure; no edition certification",
+      "requiredCourses": [
+        {
+          "code": "BU7555",
+          "credits": 3,
+          "title": "Accounting Information Systems"
+        },
+        {
+          "code": "BU7556",
+          "credits": 3,
+          "title": "Advanced Auditing and Assurance Services"
+        },
+        {
+          "code": "BU7560",
+          "credits": 3,
+          "title": "Fraud Examination"
+        },
+        {
+          "code": "BU7562",
+          "credits": 3,
+          "title": "Business Valuation for Forensic Accountants"
+        },
+        {
+          "code": "BU7563",
+          "credits": 3,
+          "title": "Fraudulent Financial Reporting"
+        },
+        {
+          "code": "BU7565",
+          "credits": 3,
+          "title": "Forensic Interviewing, Fraud and the Law"
+        },
+        {
+          "code": "BU7566",
+          "credits": 3,
+          "title": "Criminology/White-Collar Crime"
+        },
+        {
+          "code": "BU7567",
+          "credits": 3,
+          "title": "Computer Forensics"
+        },
+        {
+          "code": "BU7591",
+          "credits": 3,
+          "title": "Forensic & Accounting Research"
+        }
+      ],
+      "electiveCourses": [
+        {
+          "code": "BU7561",
+          "credits": 3,
+          "title": "Case Studies in Forensic Accounting"
+        },
+        {
+          "code": "BU7564",
+          "credits": 3,
+          "title": "Special Topics in Fraud Examination"
+        },
+        {
+          "code": "BU7568",
+          "credits": 3,
+          "title": "Forensic Document Examination"
+        },
+        {
+          "code": "BU7576",
+          "credits": 3,
+          "title": "Specialized Topics: Tax Fraud"
+        }
+      ],
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "code": "BU7591",
+        "requirement": "supervised research project plus reviewed completion approval",
+        "authority": "supporting official curriculum; formal clearance process requires approval"
+      },
+      "officialResponsibleUnitEvidence": "Accounting, Taxation & Business Law \u2014 current official department page; edition/local mapping unapproved"
+    },
+    {
+      "programCode": "NB-MS-HCM",
+      "programName": "Healthcare Management, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 2,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/healthcare-management-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 30,
+      "proposedCredits": 30,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "9 business core + 12 healthcare core + 6 electives + 3 capstone; graduation GPA 3.0; School of Business residency 24 credits.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 21,
+        "electives": 6,
+        "supervisedOrResearch": 3
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "project approval as individually specified",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MS-TAX",
+      "programName": "Taxation, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 2,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/taxation-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 30,
+      "proposedCredits": 30,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Three annual terms; full-time one-year option and part-time study; exact standalone course list unresolved.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 18,
+        "electives": 12,
+        "supervisedOrResearch": 0
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "project approval as individually specified",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MS-SPED",
+      "programName": "Special Education, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/special-education-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 36,
+      "proposedCredits": 36,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "24 core + 12 specialized/research/field experience; part-time only, two courses per semester over three years; fall entry.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 24,
+        "electives": 0,
+        "supervisedOrResearch": 12
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "modeException": "Current supporting page part-time only/fall entry; no FT activation without exact approved exception",
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "Exceptional Education & Learning \u2014 current official programme page; edition/local mapping unapproved"
+    },
+    {
+      "programCode": "NB-MS-LIT",
+      "programName": "Literacy Education, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/literacy-education-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 33,
+      "proposedCredits": 33,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Prior teaching certification; practicum; spring literacy clinic; evening two-course pattern.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 24,
+        "electives": 3,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MS-TESOL",
+      "programName": "Teaching English as a New Language, M.S.",
+      "award": "MS",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/teaching-english-new-language-ms",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 30,
+      "proposedCredits": 30,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Online evening, part-time fall/spring/summer/fall; fall entry; prior education degree and teaching certification.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 24,
+        "electives": 3,
+        "supervisedOrResearch": 3
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MAT-BIO",
+      "programName": "Adolescence Education: Biology (7-12), M.A.T.",
+      "award": "MAT",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/adolescence-education-biology-7-12-mat",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 42,
+      "proposedCredits": 42,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Pedagogy and discipline content cores; initial-certification pathway.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 30,
+        "electives": 6,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MAT-ELA",
+      "programName": "Adolescence Education: English Language Arts (7-12), M.A.T.",
+      "award": "MAT",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/adolescence-education-english-language-arts-7-12-mat",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 42,
+      "proposedCredits": 42,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Pedagogy and discipline content cores; initial-certification pathway.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 30,
+        "electives": 6,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MAT-MATH",
+      "programName": "Adolescence Education: Mathematics (7-12), M.A.T.",
+      "award": "MAT",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": null,
+      "proposedCredits": 42,
+      "creditProposalAuthority": "Northbridge project proposal; exact entry track/edition unresolved",
+      "recordedSupportingFacts": "Current page verifies award, not credit total; older catalogs say 42 but are not current authority.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 30,
+        "electives": 6,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MAT-SOC",
+      "programName": "Adolescence Education: Social Studies (7-12), M.A.T.",
+      "award": "MAT",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 42,
+      "proposedCredits": 42,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Pedagogy and discipline content cores; initial-certification pathway.",
+      "proposedRequirementBlocks": {
+        "requiredCore": 30,
+        "electives": 6,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    },
+    {
+      "programCode": "NB-MAT-SPAN",
+      "programName": "Adolescence Education: Spanish (7-12), M.A.T.",
+      "award": "MAT",
+      "degreeLevel": "Masters",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "source": "https://www.oldwestbury.edu/programs-courses/adolescence-education-spanish-7-12-mat",
+      "sourceEditionVerified": false,
+      "supportingCreditTotal": 42,
+      "proposedCredits": 42,
+      "creditProposalAuthority": "current official supporting page; applicable edition unverified",
+      "recordedSupportingFacts": "Pedagogy and discipline content cores; current requirements link malformed (https://catalog/).",
+      "proposedRequirementBlocks": {
+        "requiredCore": 30,
+        "electives": 6,
+        "supervisedOrResearch": 6
+      },
+      "blockAuthority": "Northbridge-designed planning allocation; NOT official curriculum",
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "requiredEvidence": [
+        "applicable edition or explicit project curriculum approval",
+        "full exact physical course/version grid",
+        "prerequisite/corequisite graph and grade semantics",
+        "local department/parent approval",
+        "program-specific exceptions and completion evidence"
+      ],
+      "coursePhysicalMappings": [],
+      "graduateParentId": null,
+      "assignmentApproved": false,
+      "capstone": {
+        "requirement": "clinical/practicum",
+        "authority": "Northbridge proposal; exact official requirement/source review still needed"
+      },
+      "clinicalException": "Certification/admission/practicum safeguards require programme-specific review; no global default silently replaces them",
+      "officialResponsibleUnitEvidence": "School-level supporting research only; exact official responsible department still requires source review"
+    }
+  ],
+  "doctorates": [
+    {
+      "programCode": "NB-PHD-CS",
+      "programName": "Computer Science, Ph.D.",
+      "degreeLevel": "PhD",
+      "award": "PhD",
+      "departmentProposal": 1,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "sourceAuthority": "Northbridge-designed; not OldWestbury",
+      "proposedCredits": 72,
+      "proposedRequirementBlocks": {
+        "coursework": 36,
+        "researchDissertation": 36
+      },
+      "courseFocus": [
+        "advancedcomputing",
+        "systems",
+        "algorithms",
+        "researchmethods"
+      ],
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "qualifyingExamDecision": "G16",
+      "researchMilestonesDecision": "G17",
+      "minimumGpa": 3.0,
+      "courseMinimumGrade": "B",
+      "transferMaximum": 18,
+      "residentMinimum": 54,
+      "supervisor": "Eligible full-time Faculty with reviewed department appointment; no automatic selection",
+      "standingDecision": "G09",
+      "formalClearanceDecision": "G15",
+      "remaining": [
+        "ownerapproval of programme/department",
+        "exactcoursegrid and reviewedsupervisorycapacity",
+        "milestone authority and standingpolicy",
+        "realadmission/assignment/equivalencyapproval"
+      ]
+    },
+    {
+      "programCode": "NB-PHD-ED",
+      "programName": "Education, Ph.D.",
+      "degreeLevel": "PhD",
+      "award": "PhD",
+      "departmentProposal": 8,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "sourceAuthority": "Northbridge-designed; not OldWestbury",
+      "proposedCredits": 72,
+      "proposedRequirementBlocks": {
+        "coursework": 36,
+        "researchDissertation": 36
+      },
+      "courseFocus": [
+        "educationalresearch",
+        "learningtheory",
+        "policy",
+        "quantitativequalitativemethods"
+      ],
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "qualifyingExamDecision": "G16",
+      "researchMilestonesDecision": "G17",
+      "minimumGpa": 3.0,
+      "courseMinimumGrade": "B",
+      "transferMaximum": 18,
+      "residentMinimum": 54,
+      "supervisor": "Eligible full-time Faculty with reviewed department appointment; no automatic selection",
+      "standingDecision": "G09",
+      "formalClearanceDecision": "G15",
+      "remaining": [
+        "ownerapproval of programme/department",
+        "exactcoursegrid and reviewedsupervisorycapacity",
+        "milestone authority and standingpolicy",
+        "realadmission/assignment/equivalencyapproval"
+      ]
+    },
+    {
+      "programCode": "NB-PHD-NS",
+      "programName": "Natural Sciences, Ph.D.",
+      "degreeLevel": "PhD",
+      "award": "PhD",
+      "departmentProposal": 4,
+      "approvalStatus": "proposal",
+      "academicActivationAllowed": false,
+      "sourceAuthority": "Northbridge-designed; not OldWestbury",
+      "proposedCredits": 72,
+      "proposedRequirementBlocks": {
+        "coursework": 36,
+        "researchDissertation": 36
+      },
+      "courseFocus": [
+        "scientificmethods",
+        "disciplinaryseminars",
+        "quantitativeanalysis",
+        "laboratoryresearch"
+      ],
+      "requiredCourses": null,
+      "electiveCourses": null,
+      "qualifyingExamDecision": "G16",
+      "researchMilestonesDecision": "G17",
+      "minimumGpa": 3.0,
+      "courseMinimumGrade": "B",
+      "transferMaximum": 18,
+      "residentMinimum": 54,
+      "supervisor": "Eligible full-time Faculty with reviewed department appointment; no automatic selection",
+      "standingDecision": "G09",
+      "formalClearanceDecision": "G15",
+      "remaining": [
+        "ownerapproval of programme/department",
+        "exactcoursegrid and reviewedsupervisorycapacity",
+        "milestone authority and standingpolicy",
+        "realadmission/assignment/equivalencyapproval"
+      ]
+    }
+  ],
+  "admissionPackets": [],
+  "studentAssignments": [],
+  "sourceApprovals": [],
+  "note": "Northbridge project proposals awaiting exactowner approval; current official facts remain edition-qualified. No runtime registry consumes this file."
+}

@@ -1,0 +1,2107 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 1,
+  "departmentRecordHash": "7aeaef2578d0674fcccadd642a972fd45d614fe16e85cfa5434eef5d44d7e020",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb136:phd-cs:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-phd-cs",
+    "edition": "NB-2027-136-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-PHD-CS-northbridge136-design",
+          "sha256": "68c40db2a2f39ebbeb0709c4ef09b45b093ff8ec40592ee515e0a0be596cd3a3",
+          "pageHashes": {
+            "1": "68c40db2a2f39ebbeb0709c4ef09b45b093ff8ec40592ee515e0a0be596cd3a3"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "ea16437bd14d02fb8a130ceb164ce38bdfa604e8d8ab7ee23c5392a99500dcf6",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "sbu-cs-handbook-fall2025-rev20260713",
+          "sha256": "3932ad23edda71b33b0a19f80375377b907e9bb70cb84f82923ba7e4ec4eb6f1",
+          "pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "edition": "Fall 2025; revised 2026-07-13",
+          "editionCertifiedSpring2027": false
+        },
+        {
+          "sourceId": "sbu-graduate-courses-spring2025",
+          "sha256": "61dcb50721768ebe9d18b37ace675518411abb7a76c1e34629f1b923bc060b3d",
+          "pages": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "edition": "Spring 2025",
+          "editionCertifiedSpring2027": false
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb136:phd-cs:r1:g01-g18",
+    "degree_Level": "PhD",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-cs:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "PhD",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 3.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": false,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": false,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": false,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": {
+        "nb136:phd-cs:r1:cse593": {
+          "minimum": 1,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 6,
+          "maximumProgramCredits": 12
+        },
+        "nb136:phd-cs:r1:cse600": {
+          "minimum": 0,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": true,
+          "maximumOccurrences": 2,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-cs:r1:cse698": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": true,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse699": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        },
+        "nb136:phd-cs:r1:cse700": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        },
+        "nb136:phd-cs:r1:cse701": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        }
+      }
+    }
+  },
+  "program": {
+    "program_Key": "nb136:phd-cs:r1",
+    "program_Code": "NB-PHD-CS",
+    "program_Name": "Computer Science, PhD",
+    "award": "PhD",
+    "degree_Level": "PhD",
+    "catalog_Version": "NB-2027-136-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-cs:r1:northbridge-design",
+    "policy_Key": "nb136:phd-cs:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 66,
+      "required": [
+        "nb136:phd-cs:r1:cse548",
+        "nb136:phd-cs:r1:cse506",
+        "nb136:phd-cs:r1:cse537"
+      ],
+      "electives": [
+        {
+          "id": "qualifier-additional-two",
+          "courses": [
+            "nb136:phd-cs:r1:cse512",
+            "nb136:phd-cs:r1:cse526",
+            "nb136:phd-cs:r1:cse540",
+            "nb136:phd-cs:r1:cse541",
+            "nb136:phd-cs:r1:cse547",
+            "nb136:phd-cs:r1:cse549",
+            "nb136:phd-cs:r1:cse502",
+            "nb136:phd-cs:r1:cse504",
+            "nb136:phd-cs:r1:cse508",
+            "nb136:phd-cs:r1:cse509",
+            "nb136:phd-cs:r1:cse532",
+            "nb136:phd-cs:r1:cse534",
+            "nb136:phd-cs:r1:cse535",
+            "nb136:phd-cs:r1:cse505",
+            "nb136:phd-cs:r1:cse519",
+            "nb136:phd-cs:r1:cse525",
+            "nb136:phd-cs:r1:cse527",
+            "nb136:phd-cs:r1:cse528",
+            "nb136:phd-cs:r1:cse538",
+            "nb136:phd-cs:r1:cse564"
+          ],
+          "count": 2
+        },
+        {
+          "id": "advanced-coursework-distinct-two",
+          "courses": [
+            "nb136:phd-cs:r1:cse512",
+            "nb136:phd-cs:r1:cse526",
+            "nb136:phd-cs:r1:cse540",
+            "nb136:phd-cs:r1:cse541",
+            "nb136:phd-cs:r1:cse547",
+            "nb136:phd-cs:r1:cse549",
+            "nb136:phd-cs:r1:cse502",
+            "nb136:phd-cs:r1:cse504",
+            "nb136:phd-cs:r1:cse508",
+            "nb136:phd-cs:r1:cse509",
+            "nb136:phd-cs:r1:cse532",
+            "nb136:phd-cs:r1:cse534",
+            "nb136:phd-cs:r1:cse535",
+            "nb136:phd-cs:r1:cse505",
+            "nb136:phd-cs:r1:cse519",
+            "nb136:phd-cs:r1:cse525",
+            "nb136:phd-cs:r1:cse527",
+            "nb136:phd-cs:r1:cse528",
+            "nb136:phd-cs:r1:cse538",
+            "nb136:phd-cs:r1:cse564"
+          ],
+          "count": 2
+        }
+      ],
+      "residentCredits": 54,
+      "residentOnlyCourseKeys": [
+        "nb136:phd-cs:r1:cse593",
+        "nb136:phd-cs:r1:cse600",
+        "nb136:phd-cs:r1:cse698",
+        "nb136:phd-cs:r1:cse699",
+        "nb136:phd-cs:r1:cse700",
+        "nb136:phd-cs:r1:cse701"
+      ],
+      "milestones": [
+        "cs-advisor",
+        "cs-qualifier",
+        "cs-coursework",
+        "cs-rpe",
+        "cs-candidacy-approved",
+        "cs-proposal",
+        "cs-research-progress",
+        "cs-defense",
+        "cs-deposit"
+      ],
+      "researchRequirements": [
+        {
+          "id": "first-year-research-survey",
+          "courses": [
+            "nb136:phd-cs:r1:cse600"
+          ],
+          "minimumCredits": 0,
+          "maximumCredits": 2,
+          "minimumOccurrences": 2
+        },
+        {
+          "id": "teaching-practicum",
+          "courses": [
+            "nb136:phd-cs:r1:cse698"
+          ],
+          "minimumCredits": 0,
+          "maximumCredits": 3,
+          "minimumOccurrences": 1
+        },
+        {
+          "id": "pre-candidacy-research",
+          "courses": [
+            "nb136:phd-cs:r1:cse593"
+          ],
+          "minimumCredits": 8,
+          "maximumCredits": 12,
+          "minimumOccurrences": 2
+        },
+        {
+          "id": "dissertation-research",
+          "courses": [
+            "nb136:phd-cs:r1:cse699",
+            "nb136:phd-cs:r1:cse700",
+            "nb136:phd-cs:r1:cse701"
+          ],
+          "minimumCredits": 32,
+          "maximumCredits": 40,
+          "minimumOccurrences": 4
+        }
+      ],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb136:phd-cs:r1:cse512": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse526": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse540": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse541": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse547": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse548": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse549": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse502": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse504": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse506": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse508": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse509": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse532": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse534": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse535": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse505": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse519": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse525": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse527": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse528": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse537": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse538": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse564": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse593": {
+          "minimum": 1,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 6,
+          "maximumProgramCredits": 12
+        },
+        "nb136:phd-cs:r1:cse600": {
+          "minimum": 0,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": true,
+          "maximumOccurrences": 2,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-cs:r1:cse698": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": true,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-cs:r1:cse699": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        },
+        "nb136:phd-cs:r1:cse700": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        },
+        "nb136:phd-cs:r1:cse701": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb136:phd-cs:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "cs-advisor",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Eligible research advisor appointment and student acceptance by end second semester."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-qualifier",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-cs:r1:cse548",
+            "nb136:phd-cs:r1:cse506",
+            "nb136:phd-cs:r1:cse537"
+          ],
+          "evidenceRequirements": [
+            "Five DISTINCT reviewed qualifier courses at A-minus or higher; one in each of Theory, Systems, Information and Intelligent Systems; at most two reviewed other-area alternatives.",
+            "Exact selected course/version identities; no source-code regex equivalencies."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "minimumGradePoints": 3.7,
+          "requiredCourseCount": 5
+        },
+        {
+          "code": "cs-coursework",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "At least20 distinct qualifying lecture credits; seminar/internship contribution at most5; excluded593/600/698/699 and580\u2013589; never include MS-only522/523/524/599."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-rpe",
+          "dependsOn": [
+            "cs-advisor"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Independent research paper and oral evaluation within two years; three members, at least two core CS; advisor cannot chair; committee by third semester."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-candidacy-approved",
+          "dependsOn": [
+            "cs-qualifier",
+            "cs-coursework",
+            "cs-rpe"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Approved candidacy receipt; one year before final defense."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-proposal",
+          "dependsOn": [
+            "cs-candidacy-approved"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Written thesis proposal and preliminary oral examination; three core/affiliate members including two core, conflict-free member; within two years of candidacy and at least six months before defense."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-research-progress",
+          "dependsOn": [
+            "cs-proposal"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Annual source-bound supervisor and committee research progress receipts; all resident research allocations validated."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-defense",
+          "dependsOn": [
+            "cs-research-progress"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Public defense; four members including an external member; advisor distinct from chair, two core, one conflict-free member.",
+            "Committee request five weeks, announcement four weeks, draft three weeks before defense."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-deposit",
+          "dependsOn": [
+            "cs-defense"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Signed dissertation approval and registrar deposit receipt by published deadline or90days after defense, whichever later."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "cs-domestic-location-and-candidacy-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "cs-instructor-permission",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "cs-international-location-and-candidacy-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "cs-qualifier-foundations-reviewed",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "cs-research-advisor-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "cs-teaching-supervisor-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        }
+      ],
+      "designSequence": [
+        [
+          "nb136:phd-cs:r1:cse548",
+          "nb136:phd-cs:r1:cse506",
+          "nb136:phd-cs:r1:cse600",
+          "nb136:phd-cs:r1:cse593"
+        ],
+        [
+          "nb136:phd-cs:r1:cse537",
+          "nb136:phd-cs:r1:cse512",
+          "nb136:phd-cs:r1:cse600",
+          "nb136:phd-cs:r1:cse593"
+        ],
+        [
+          "nb136:phd-cs:r1:cse526",
+          "nb136:phd-cs:r1:cse540",
+          "nb136:phd-cs:r1:cse541",
+          "nb136:phd-cs:r1:cse698"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ],
+        [
+          "nb136:phd-cs:r1:cse699"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "degree-and-transcripts",
+            "description": "Verified qualifying degree, complete transcripts and person-specific admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "research-fit",
+            "description": "Research statement, academic CV, three recommendations and documented eligible supervisor/research-area fit.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "language-readiness",
+            "description": "Reviewed academic English competence; TOEFL iBT 80 or IELTS 6.5, or separately approved evidence-based waiver. This is a Northbridge project rule, not an external catalogue score claim.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [],
+        "testRequirements": [],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 3.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved review-based standing; no automatic dismissal or registration cancellation.",
+        "residencyExplanation": "At least 54 degree-applicable resident credits; research and supervised practice identified below must be resident. Prior degrees are admission evidence, never automatic transfer credit.",
+        "programOverrides": [
+          {
+            "rule": "Five qualifier courses require A-minus; ordinary required courses minimum B.",
+            "provenance": "northbridge-designed-from-supporting-handbook"
+          },
+          {
+            "rule": "Transfer maximum12 credits, no prior-awarded-degree reuse; all research/teaching resident.",
+            "provenance": "northbridge-designed-from-supporting-handbook"
+          },
+          {
+            "rule": "Source zero-credit survey/teaching occurrences may satisfy noncredit participation, but the Northbridge degree still needs66 credits; additional approved dissertation credit can satisfy a numeric shortfall within caps.",
+            "provenance": "northbridge-designed"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-PHD-CS",
+    "degree": "PhD",
+    "track": "standard",
+    "department": 1,
+    "name": "Computer Science, PhD",
+    "sourceId": "nb136:phd-cs:r1:northbridge-design",
+    "sourceHash": "ec82f303deedd33efb13f6ebf41f413ec7c6fa2c73288d70bf599c6063bd727c"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE512",
+        "dept_ID": 1,
+        "course_Name": "Machine Learning",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE512. Machine Learning: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse512",
+        "relational_Course_ID": "CSE512",
+        "course_Code": "CSE512",
+        "title": "Machine Learning",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE526",
+        "dept_ID": 1,
+        "course_Name": "Principles of Programming Languages",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE526. Principles of Programming Languages: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse526",
+        "relational_Course_ID": "CSE526",
+        "course_Code": "CSE526",
+        "title": "Principles of Programming Languages",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE540",
+        "dept_ID": 1,
+        "course_Name": "Theory of Computation",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE540. Theory of Computation: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse540",
+        "relational_Course_ID": "CSE540",
+        "course_Code": "CSE540",
+        "title": "Theory of Computation",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE541",
+        "dept_ID": 1,
+        "course_Name": "Logic in Computer Science",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE541. Logic in Computer Science: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse541",
+        "relational_Course_ID": "CSE541",
+        "course_Code": "CSE541",
+        "title": "Logic in Computer Science",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE547",
+        "dept_ID": 1,
+        "course_Name": "Discrete Mathematics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE547. Discrete Mathematics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse547",
+        "relational_Course_ID": "CSE547",
+        "course_Code": "CSE547",
+        "title": "Discrete Mathematics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE548",
+        "dept_ID": 1,
+        "course_Name": "Analysis of Algorithms",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE548. Analysis of Algorithms: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse548",
+        "relational_Course_ID": "CSE548",
+        "course_Code": "CSE548",
+        "title": "Analysis of Algorithms",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE549",
+        "dept_ID": 1,
+        "course_Name": "Computational Biology",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE549. Computational Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse549",
+        "relational_Course_ID": "CSE549",
+        "course_Code": "CSE549",
+        "title": "Computational Biology",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE502",
+        "dept_ID": 1,
+        "course_Name": "Computer Architecture",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE502. Computer Architecture: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse502",
+        "relational_Course_ID": "CSE502",
+        "course_Code": "CSE502",
+        "title": "Computer Architecture",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE504",
+        "dept_ID": 1,
+        "course_Name": "Compiler Design",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE504. Compiler Design: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse504",
+        "relational_Course_ID": "CSE504",
+        "course_Code": "CSE504",
+        "title": "Compiler Design",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE506",
+        "dept_ID": 1,
+        "course_Name": "Operating Systems",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE506. Operating Systems: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse506",
+        "relational_Course_ID": "CSE506",
+        "course_Code": "CSE506",
+        "title": "Operating Systems",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE508",
+        "dept_ID": 1,
+        "course_Name": "Network Security",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE508. Network Security: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse508",
+        "relational_Course_ID": "CSE508",
+        "course_Code": "CSE508",
+        "title": "Network Security",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE509",
+        "dept_ID": 1,
+        "course_Name": "Computer System Security",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE509. Computer System Security: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse509",
+        "relational_Course_ID": "CSE509",
+        "course_Code": "CSE509",
+        "title": "Computer System Security",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE532",
+        "dept_ID": 1,
+        "course_Name": "Database Systems",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE532. Database Systems: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse532",
+        "relational_Course_ID": "CSE532",
+        "course_Code": "CSE532",
+        "title": "Database Systems",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE534",
+        "dept_ID": 1,
+        "course_Name": "Fundamentals of Computer Networks",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE534. Fundamentals of Computer Networks: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse534",
+        "relational_Course_ID": "CSE534",
+        "course_Code": "CSE534",
+        "title": "Fundamentals of Computer Networks",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE535",
+        "dept_ID": 1,
+        "course_Name": "Distributed Systems",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE535. Distributed Systems: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse535",
+        "relational_Course_ID": "CSE535",
+        "course_Code": "CSE535",
+        "title": "Distributed Systems",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE505",
+        "dept_ID": 1,
+        "course_Name": "Computing with Logic",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE505. Computing with Logic: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse505",
+        "relational_Course_ID": "CSE505",
+        "course_Code": "CSE505",
+        "title": "Computing with Logic",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE519",
+        "dept_ID": 1,
+        "course_Name": "Data Science Fundamentals",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE519. Data Science Fundamentals: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse519",
+        "relational_Course_ID": "CSE519",
+        "course_Code": "CSE519",
+        "title": "Data Science Fundamentals",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE525",
+        "dept_ID": 1,
+        "course_Name": "Robotics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE525. Robotics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse525",
+        "relational_Course_ID": "CSE525",
+        "course_Code": "CSE525",
+        "title": "Robotics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE527",
+        "dept_ID": 1,
+        "course_Name": "Introduction to Computer Vision",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE527. Introduction to Computer Vision: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse527",
+        "relational_Course_ID": "CSE527",
+        "course_Code": "CSE527",
+        "title": "Introduction to Computer Vision",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE528",
+        "dept_ID": 1,
+        "course_Name": "Computer Graphics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE528. Computer Graphics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse528",
+        "relational_Course_ID": "CSE528",
+        "course_Code": "CSE528",
+        "title": "Computer Graphics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE537",
+        "dept_ID": 1,
+        "course_Name": "Artificial Intelligence",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE537. Artificial Intelligence: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse537",
+        "relational_Course_ID": "CSE537",
+        "course_Code": "CSE537",
+        "title": "Artificial Intelligence",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE538",
+        "dept_ID": 1,
+        "course_Name": "Natural Language Processing",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE538. Natural Language Processing: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse538",
+        "relational_Course_ID": "CSE538",
+        "course_Code": "CSE538",
+        "title": "Natural Language Processing",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE564",
+        "dept_ID": 1,
+        "course_Name": "Visualization",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE564. Visualization: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse564",
+        "relational_Course_ID": "CSE564",
+        "course_Code": "CSE564",
+        "title": "Visualization",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-qualifier-foundations-reviewed"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE593",
+        "dept_ID": 1,
+        "course_Name": "Independent Study in Computer Science",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed CSE593. Independent Study in Computer Science: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse593",
+        "relational_Course_ID": "CSE593",
+        "course_Code": "CSE593",
+        "title": "Independent Study in Computer Science",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-research-advisor-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 6,
+        "maximumProgramCredits": 12
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE600",
+        "dept_ID": 1,
+        "course_Name": "Research in Modern Computer Science",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed CSE600. Research in Modern Computer Science: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse600",
+        "relational_Course_ID": "CSE600",
+        "course_Code": "CSE600",
+        "title": "Research in Modern Computer Science",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-instructor-permission"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": true,
+        "maximumOccurrences": 2,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE698",
+        "dept_ID": 1,
+        "course_Name": "Practicum in Teaching II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSE698. Practicum in Teaching II: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse698",
+        "relational_Course_ID": "CSE698",
+        "course_Code": "CSE698",
+        "title": "Practicum in Teaching II",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-teaching-supervisor-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": true,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE699",
+        "dept_ID": 1,
+        "course_Name": "Dissertation Research on Campus",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed CSE699. Dissertation Research on Campus: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse699",
+        "relational_Course_ID": "CSE699",
+        "course_Code": "CSE699",
+        "title": "Dissertation Research on Campus",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-candidacy-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 40
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE700",
+        "dept_ID": 1,
+        "course_Name": "Dissertation Research Off Campus-Domestic",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed CSE700. Dissertation Research Off Campus-Domestic: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse700",
+        "relational_Course_ID": "CSE700",
+        "course_Code": "CSE700",
+        "title": "Dissertation Research Off Campus-Domestic",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-domestic-location-and-candidacy-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 40
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSE701",
+        "dept_ID": 1,
+        "course_Name": "Dissertation Research Off Campus-International",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed CSE701. Dissertation Research Off Campus-International: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-cs:r1:cse701",
+        "relational_Course_ID": "CSE701",
+        "course_Code": "CSE701",
+        "title": "Dissertation Research Off Campus-International",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-cs:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "cs-international-location-and-candidacy-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 40
+      },
+      "category": "Elective"
+    }
+  ]
+}

@@ -1,0 +1,1898 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 4,
+  "departmentRecordHash": "faf0073506b9d9827baa4a3fd63cda9d9cd09d2064009c3fb5e6232d48c4a4b8",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-phd-mcb",
+    "edition": "NB-2027-136-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-PHD-MCB-northbridge136-design",
+          "sha256": "6b04cc5e31464437d1d9d3654346671753756b5f1ae852d619b05798ecfea7fa",
+          "pageHashes": {
+            "1": "6b04cc5e31464437d1d9d3654346671753756b5f1ae852d619b05798ecfea7fa"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "0f51605e5f00245eff6555b8ef1ae02fed2ee094ebc649d8cd3d8ad847011394",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-02",
+          "sha256": "f88951cb594369d1bc59802d63febaabc056e72c5464b2cb7c5cf467072153e7",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb136:phd-mcb:r1:g01-g18",
+    "degree_Level": "PhD",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "PhD",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 3.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": false,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": false,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": false,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": {
+        "nb136:phd-mcb:r1:mcb690": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 12
+        },
+        "nb136:phd-mcb:r1:mcb699": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        }
+      }
+    }
+  },
+  "program": {
+    "program_Key": "nb136:phd-mcb:r1",
+    "program_Code": "NB-PHD-MCB",
+    "program_Name": "Molecular and Cellular Biology, PhD",
+    "award": "PhD",
+    "degree_Level": "PhD",
+    "catalog_Version": "NB-2027-136-r1",
+    "track": "bmo",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+    "policy_Key": "nb136:phd-mcb:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 69,
+      "required": [
+        "nb136:phd-mcb:r1:mcb503",
+        "nb136:phd-mcb:r1:mcb520",
+        "nb136:phd-mcb:r1:mcb656",
+        "nb136:phd-mcb:r1:mcb509",
+        "nb136:phd-mcb:r1:mcb510",
+        "nb136:phd-mcb:r1:mcb603",
+        "nb136:phd-mcb:r1:mcb604",
+        "nb136:phd-mcb:r1:mcb601",
+        "nb136:phd-mcb:r1:mcb602",
+        "nb136:phd-mcb:r1:grd500",
+        "nb136:phd-mcb:r1:bsb515",
+        "nb136:phd-mcb:r1:com565",
+        "nb136:phd-mcb:r1:bsb512",
+        "nb136:phd-mcb:r1:mcb531",
+        "nb136:phd-mcb:r1:mcb532"
+      ],
+      "electives": [
+        {
+          "id": "bmo-approved-specialist",
+          "courses": [
+            "nb136:phd-mcb:r1:mcb670",
+            "nb136:phd-mcb:r1:mcb672"
+          ],
+          "count": 1
+        }
+      ],
+      "residentCredits": 51,
+      "residentOnlyCourseKeys": [
+        "nb136:phd-mcb:r1:mcb509",
+        "nb136:phd-mcb:r1:mcb510",
+        "nb136:phd-mcb:r1:mcb690",
+        "nb136:phd-mcb:r1:mcb699"
+      ],
+      "milestones": [
+        "mcb-rotations",
+        "mcb-supervisor",
+        "mcb-written-qualifier",
+        "mcb-proposal",
+        "mcb-candidacy-approved",
+        "mcb-teaching",
+        "mcb-annual-review",
+        "mcb-refereed-paper",
+        "mcb-residence",
+        "mcb-defense",
+        "mcb-deposit"
+      ],
+      "researchRequirements": [
+        {
+          "id": "pre-candidacy-laboratory-research",
+          "courses": [
+            "nb136:phd-mcb:r1:mcb690"
+          ],
+          "minimumCredits": 8,
+          "maximumCredits": 12,
+          "minimumOccurrences": 2
+        },
+        {
+          "id": "dissertation-laboratory-research",
+          "courses": [
+            "nb136:phd-mcb:r1:mcb699"
+          ],
+          "minimumCredits": 24,
+          "maximumCredits": 40,
+          "minimumOccurrences": 3
+        }
+      ],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb136:phd-mcb:r1:mcb503": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mcb:r1:mcb520": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mcb:r1:mcb656": {
+          "minimum": 3,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mcb:r1:mcb509": {
+          "minimum": 1,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mcb:r1:mcb510": {
+          "minimum": 1,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mcb:r1:mcb531": {
+          "minimum": 1,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 1
+        },
+        "nb136:phd-mcb:r1:mcb532": {
+          "minimum": 1,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 1
+        },
+        "nb136:phd-mcb:r1:mcb603": {
+          "minimum": 1,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 1
+        },
+        "nb136:phd-mcb:r1:mcb604": {
+          "minimum": 1,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 1
+        },
+        "nb136:phd-mcb:r1:mcb601": {
+          "minimum": 0,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 1
+        },
+        "nb136:phd-mcb:r1:mcb602": {
+          "minimum": 0,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 1
+        },
+        "nb136:phd-mcb:r1:grd500": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mcb:r1:bsb515": {
+          "minimum": 1,
+          "maximum": 1,
+          "default": 1,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 1
+        },
+        "nb136:phd-mcb:r1:com565": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mcb:r1:bsb512": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-mcb:r1:mcb657": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mcb:r1:bge510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mcb:r1:hbp533": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mcb:r1:hbm522": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-mcb:r1:mcb670": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mcb:r1:mcb672": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mcb:r1:mcb674": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mcb:r1:mcb676": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mcb:r1:mcb690": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 12
+        },
+        "nb136:phd-mcb:r1:mcb699": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [
+        "nb136:phd-mcb:r1:mcb657",
+        "nb136:phd-mcb:r1:bge510",
+        "nb136:phd-mcb:r1:hbp533",
+        "nb136:phd-mcb:r1:hbm522",
+        "nb136:phd-mcb:r1:mcb674",
+        "nb136:phd-mcb:r1:mcb676"
+      ],
+      "northbridgeDesignVersion": "nb136:phd-mcb:r1",
+      "selectedAlternative": "bmo",
+      "permissionDefinitions": [
+        {
+          "code": "mcb-rotations",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-mcb:r1:mcb509",
+            "nb136:phd-mcb:r1:mcb510"
+          ],
+          "evidenceRequirements": [
+            "FourDISTINCTlaboratoryrotationreceipts infirstyear, twoassociatedwitheachcourse; biosafety/ethicscleared,eligiblelabsupervisors."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-supervisor",
+          "dependsOn": [
+            "mcb-rotations"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Researchadvisorselectionbyendfirstyear; verifiedlaboratoryappointmentandstudentconsent."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-written-qualifier",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-mcb:r1:mcb503",
+            "nb136:phd-mcb:r1:mcb520",
+            "nb136:phd-mcb:r1:mcb656"
+          ],
+          "evidenceRequirements": [
+            "Writtenqualifyingexamatbeginningfourthsemester; twoattemptsmaximumthenacademicreview,notautomaticdismissal."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-proposal",
+          "dependsOn": [
+            "mcb-supervisor",
+            "mcb-written-qualifier"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Writtenproposal andoraldefensebyendsecondyear; researchadvisorexcludedfromproposalexamassessment; at leastthreeconflict-freeexaminers."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-candidacy-approved",
+          "dependsOn": [
+            "mcb-proposal"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Allbranchformalcourseworkandrequiredactivitiescompleted; authorizedcandidacyreceipt."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-teaching",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Twosupervisedteachingsemesters, normallyconsecutive; appointment,observationsandevaluation."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-annual-review",
+          "dependsOn": [
+            "mcb-proposal"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Thesiscommitteeatleastannually; thirdandsubsequentyearresearchseminars; recordedannualprogressreports."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-refereed-paper",
+          "dependsOn": [
+            "mcb-proposal"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "First-authoredpeer-reviewedresearchpaperpublished,acceptedorinpress; authenticjournalacceptanceandcontributionconfirmationbeforedefense."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-residence",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Twoconsecutivefulltimeresidentsemesters orapprovedequivalent; residentlaboratoryresearchandcreditminimum."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-defense",
+          "dependsOn": [
+            "mcb-candidacy-approved",
+            "mcb-teaching",
+            "mcb-annual-review",
+            "mcb-refereed-paper",
+            "mcb-residence"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Publicseminarandoralexamination; fourmemberexaminingcommitteeincludingexternalmember,advisorandindependentchair."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-deposit",
+          "dependsOn": [
+            "mcb-defense"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Finalsigneddissertation,deposittimestampandregistraracceptance."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mcb-admission-and-laboratory-clearance",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "mcb-supervisor-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        }
+      ],
+      "designSequence": [
+        [
+          "nb136:phd-mcb:r1:mcb503",
+          "nb136:phd-mcb:r1:mcb520",
+          "nb136:phd-mcb:r1:mcb509",
+          "nb136:phd-mcb:r1:grd500",
+          "nb136:phd-mcb:r1:mcb601"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb656",
+          "nb136:phd-mcb:r1:mcb510",
+          "nb136:phd-mcb:r1:mcb531",
+          "nb136:phd-mcb:r1:mcb532",
+          "nb136:phd-mcb:r1:bsb515",
+          "nb136:phd-mcb:r1:com565",
+          "nb136:phd-mcb:r1:mcb602"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb603",
+          "nb136:phd-mcb:r1:bsb512",
+          "nb136:phd-mcb:r1:mcb670",
+          "nb136:phd-mcb:r1:mcb690"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb604",
+          "nb136:phd-mcb:r1:mcb690"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb699"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb699"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb699"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb699"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb699"
+        ],
+        [
+          "nb136:phd-mcb:r1:mcb699"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "degree-and-transcripts",
+            "description": "Verified qualifying degree, complete transcripts and person-specific admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "research-fit",
+            "description": "Research statement, academic CV, three recommendations and documented eligible supervisor/research-area fit.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "language-readiness",
+            "description": "Reviewed academic English competence; TOEFL iBT 80 or IELTS 6.5, or separately approved evidence-based waiver. This is a Northbridge project rule, not an external catalogue score claim.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "mcb-preparation",
+            "description": "Reviewedbiosciencedegree/preparation,calculus,organicchemistrywithlaboratory,physicsandbiologylaboratory; conditionalremediationmustbeexplicitlyapproved,noautomaticwaiver.",
+            "provenance": "northbridge-designed",
+            "required": true
+          }
+        ],
+        "testRequirements": [],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 3.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved review-based standing; no automatic dismissal or registration cancellation.",
+        "residencyExplanation": "At least 51 degree-applicable resident credits; research and supervised practice identified below must be resident. Prior degrees are admission evidence, never automatic transfer credit.",
+        "programOverrides": []
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-PHD-MCB",
+    "degree": "PhD",
+    "track": "bmo",
+    "department": 4,
+    "name": "Molecular and Cellular Biology, PhD",
+    "sourceId": "nb136:phd-mcb:r1:northbridge-design",
+    "sourceHash": "7bfcb854dec012541fc044a50b19df3618675cde54feede501aa05d74c6b9c2e"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB503",
+        "dept_ID": 4,
+        "course_Name": "Molecular Genetics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MCB503. Molecular Genetics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb503",
+        "relational_Course_ID": "MCB503",
+        "course_Code": "MCB503",
+        "title": "Molecular Genetics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB520",
+        "dept_ID": 4,
+        "course_Name": "Graduate Biochemistry I",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MCB520. Graduate Biochemistry I: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb520",
+        "relational_Course_ID": "MCB520",
+        "course_Code": "MCB520",
+        "title": "Graduate Biochemistry I",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB656",
+        "dept_ID": 4,
+        "course_Name": "Cell Biology",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB656. Cell Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb656",
+        "relational_Course_ID": "MCB656",
+        "course_Code": "MCB656",
+        "title": "Cell Biology",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB509",
+        "dept_ID": 4,
+        "course_Name": "Experimental Molecular & Cellular Biology",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB509. Experimental Molecular & Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb509",
+        "relational_Course_ID": "MCB509",
+        "course_Code": "MCB509",
+        "title": "Experimental Molecular & Cellular Biology",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mcb:r1:grd500",
+          "minimumPoints": 3.0
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB510",
+        "dept_ID": 4,
+        "course_Name": "Experimental Molecular & Cellular Biology",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB510. Experimental Molecular & Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb510",
+        "relational_Course_ID": "MCB510",
+        "course_Code": "MCB510",
+        "title": "Experimental Molecular & Cellular Biology",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mcb:r1:mcb509",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB531",
+        "dept_ID": 4,
+        "course_Name": "Graduate Seminar in Molecular & Cellular Biology",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed MCB531. Graduate Seminar in Molecular & Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb531",
+        "relational_Course_ID": "MCB531",
+        "course_Code": "MCB531",
+        "title": "Graduate Seminar in Molecular & Cellular Biology",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 1
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB532",
+        "dept_ID": 4,
+        "course_Name": "Graduate Seminar in Molecular & Cellular Biology",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed MCB532. Graduate Seminar in Molecular & Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb532",
+        "relational_Course_ID": "MCB532",
+        "course_Code": "MCB532",
+        "title": "Graduate Seminar in Molecular & Cellular Biology",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 1
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB603",
+        "dept_ID": 4,
+        "course_Name": "Student Seminar in Molecular and Cellular Biology",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed MCB603. Student Seminar in Molecular and Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb603",
+        "relational_Course_ID": "MCB603",
+        "course_Code": "MCB603",
+        "title": "Student Seminar in Molecular and Cellular Biology",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 1
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB604",
+        "dept_ID": 4,
+        "course_Name": "Student Seminar in Molecular and Cellular Biology",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed MCB604. Student Seminar in Molecular and Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb604",
+        "relational_Course_ID": "MCB604",
+        "course_Code": "MCB604",
+        "title": "Student Seminar in Molecular and Cellular Biology",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 1
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB601",
+        "dept_ID": 4,
+        "course_Name": "Colloquium in Molecular and Cellular Biology",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed MCB601. Colloquium in Molecular and Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb601",
+        "relational_Course_ID": "MCB601",
+        "course_Code": "MCB601",
+        "title": "Colloquium in Molecular and Cellular Biology",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 1
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB602",
+        "dept_ID": 4,
+        "course_Name": "Colloquium in Molecular and Cellular Biology",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed MCB602. Colloquium in Molecular and Cellular Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb602",
+        "relational_Course_ID": "MCB602",
+        "course_Code": "MCB602",
+        "title": "Colloquium in Molecular and Cellular Biology",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 1
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "GRD500",
+        "dept_ID": 4,
+        "course_Name": "Responsible Conduct of Research and Scholarship",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed GRD500. Responsible Conduct of Research and Scholarship: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:grd500",
+        "relational_Course_ID": "GRD500",
+        "course_Code": "GRD500",
+        "title": "Responsible Conduct of Research and Scholarship",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BSB515",
+        "dept_ID": 4,
+        "course_Name": "Computational Methods in Biochemistry and Structural Biology",
+        "course_Credits": 1,
+        "course_DSC": "Northbridge-designed BSB515. Computational Methods in Biochemistry and Structural Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:bsb515",
+        "relational_Course_ID": "BSB515",
+        "course_Code": "BSB515",
+        "title": "Computational Methods in Biochemistry and Structural Biology",
+        "credits": 1,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 1,
+        "default": 1,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 1
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "COM565",
+        "dept_ID": 4,
+        "course_Name": "Foundations of Science Communication",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed COM565. Foundations of Science Communication: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:com565",
+        "relational_Course_ID": "COM565",
+        "course_Code": "COM565",
+        "title": "Foundations of Science Communication",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BSB512",
+        "dept_ID": 4,
+        "course_Name": "Structural Biology and Spectroscopy",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed BSB512. Structural Biology and Spectroscopy: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:bsb512",
+        "relational_Course_ID": "BSB512",
+        "course_Code": "BSB512",
+        "title": "Structural Biology and Spectroscopy",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-admission-and-laboratory-clearance"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB657",
+        "dept_ID": 4,
+        "course_Name": "Principles of Development",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MCB657. Principles of Development: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb657",
+        "relational_Course_ID": "MCB657",
+        "course_Code": "MCB657",
+        "title": "Principles of Development",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BGE510",
+        "dept_ID": 4,
+        "course_Name": "Graduate Genetics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BGE510. Graduate Genetics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:bge510",
+        "relational_Course_ID": "BGE510",
+        "course_Code": "BGE510",
+        "title": "Graduate Genetics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "HBP533",
+        "dept_ID": 4,
+        "course_Name": "Immunology",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed HBP533. Immunology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:hbp533",
+        "relational_Course_ID": "HBP533",
+        "course_Code": "HBP533",
+        "title": "Immunology",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "HBM522",
+        "dept_ID": 4,
+        "course_Name": "Biology of Cancer",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed HBM522. Biology of Cancer: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:hbm522",
+        "relational_Course_ID": "HBM522",
+        "course_Code": "HBM522",
+        "title": "Biology of Cancer",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB670",
+        "dept_ID": 4,
+        "course_Name": "Advanced Proteomics and Molecular Structure",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB670. Advanced Proteomics and Molecular Structure: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb670",
+        "relational_Course_ID": "MCB670",
+        "course_Code": "MCB670",
+        "title": "Advanced Proteomics and Molecular Structure",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb656",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB672",
+        "dept_ID": 4,
+        "course_Name": "Structural Systems Biology",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB672. Structural Systems Biology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb672",
+        "relational_Course_ID": "MCB672",
+        "course_Code": "MCB672",
+        "title": "Structural Systems Biology",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb656",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB674",
+        "dept_ID": 4,
+        "course_Name": "Stem Cells and Developmental Regulation",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB674. Stem Cells and Developmental Regulation: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb674",
+        "relational_Course_ID": "MCB674",
+        "course_Code": "MCB674",
+        "title": "Stem Cells and Developmental Regulation",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb656",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB676",
+        "dept_ID": 4,
+        "course_Name": "Cell Signalling and Genome Dynamics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB676. Cell Signalling and Genome Dynamics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb676",
+        "relational_Course_ID": "MCB676",
+        "course_Code": "MCB676",
+        "title": "Cell Signalling and Genome Dynamics",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb503",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb520",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-mcb:r1:mcb656",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB690",
+        "dept_ID": 4,
+        "course_Name": "Supervised Molecular and Cellular Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB690. Supervised Molecular and Cellular Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb690",
+        "relational_Course_ID": "MCB690",
+        "course_Code": "MCB690",
+        "title": "Supervised Molecular and Cellular Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-supervisor-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 8,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 12
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MCB699",
+        "dept_ID": 4,
+        "course_Name": "Molecular and Cellular Biology Dissertation Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MCB699. Molecular and Cellular Biology Dissertation Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mcb:r1:mcb699",
+        "relational_Course_ID": "MCB699",
+        "course_Code": "MCB699",
+        "title": "Molecular and Cellular Biology Dissertation Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mcb:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mcb-candidacy-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 8,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 40
+      },
+      "category": "Elective"
+    }
+  ]
+}

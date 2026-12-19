@@ -1,0 +1,1386 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 8,
+  "departmentRecordHash": "10c9f604c226ada99216c0f28f7a418b25e1198c2b82ef1807eb80a2c979f374",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb136:phd-stem:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-phd-stem",
+    "edition": "NB-2027-136-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-PHD-STEM-northbridge136-design",
+          "sha256": "d142bc53b8e8e04b09c1927b1dbd507361c13023049790ef926e843805473b86",
+          "pageHashes": {
+            "1": "d142bc53b8e8e04b09c1927b1dbd507361c13023049790ef926e843805473b86"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "e389ce777c49da5181178b09cd1d86a99c304b796ec72a9dabcf6befed27cbe0",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-03",
+          "sha256": "cedc4afc532fe1095b6f3515309ff481323fbaaa0a6865532c973eb3c449da82",
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb136:phd-stem:r1:g01-g18",
+    "degree_Level": "PhD",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-stem:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "PhD",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 3.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": false,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": false,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": false,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": {
+        "nb136:phd-stem:r1:csm699": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 10,
+          "maximumProgramCredits": 32
+        },
+        "nb136:phd-stem:r1:csm700": {
+          "minimum": 1,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 10,
+          "maximumProgramCredits": 32
+        },
+        "nb136:phd-stem:r1:csm690": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 4,
+          "maximumProgramCredits": 12
+        }
+      }
+    }
+  },
+  "program": {
+    "program_Key": "nb136:phd-stem:r1",
+    "program_Code": "NB-PHD-STEM",
+    "program_Name": "STEM Education, PhD",
+    "award": "PhD",
+    "degree_Level": "PhD",
+    "catalog_Version": "NB-2027-136-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-stem:r1:northbridge-design",
+    "policy_Key": "nb136:phd-stem:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 60,
+      "required": [
+        "nb136:phd-stem:r1:csm620",
+        "nb136:phd-stem:r1:csm635",
+        "nb136:phd-stem:r1:csm645",
+        "nb136:phd-stem:r1:csm655"
+      ],
+      "electives": [
+        {
+          "id": "remaining-stem-core",
+          "courses": [
+            "nb136:phd-stem:r1:csm600",
+            "nb136:phd-stem:r1:csm610",
+            "nb136:phd-stem:r1:csm630",
+            "nb136:phd-stem:r1:csm640",
+            "nb136:phd-stem:r1:csm650"
+          ],
+          "count": 4
+        },
+        {
+          "id": "science-education-breadth",
+          "courses": [
+            "nb136:phd-stem:r1:csm660",
+            "nb136:phd-stem:r1:csm661",
+            "nb136:phd-stem:r1:csm662",
+            "nb136:phd-stem:r1:csm663",
+            "nb136:phd-stem:r1:csm664"
+          ],
+          "count": 4
+        }
+      ],
+      "residentCredits": 42,
+      "residentOnlyCourseKeys": [
+        "nb136:phd-stem:r1:csm690",
+        "nb136:phd-stem:r1:csm699",
+        "nb136:phd-stem:r1:csm700"
+      ],
+      "milestones": [
+        "stem-supervisor",
+        "stem-qualifier",
+        "stem-proposal",
+        "stem-candidacy-approved",
+        "stem-teaching",
+        "stem-research-products",
+        "stem-residence",
+        "stem-defense",
+        "stem-deposit"
+      ],
+      "researchRequirements": [
+        {
+          "id": "supervised-preproposal-research",
+          "courses": [
+            "nb136:phd-stem:r1:csm690"
+          ],
+          "minimumCredits": 8,
+          "maximumCredits": 12,
+          "minimumOccurrences": 2
+        },
+        {
+          "id": "dissertation-research",
+          "courses": [
+            "nb136:phd-stem:r1:csm699",
+            "nb136:phd-stem:r1:csm700"
+          ],
+          "minimumCredits": 16,
+          "maximumCredits": 32,
+          "minimumOccurrences": 2
+        }
+      ],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb136:phd-stem:r1:csm600": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm610": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm620": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm630": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm640": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm650": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm635": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm645": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm699": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 10,
+          "maximumProgramCredits": 32
+        },
+        "nb136:phd-stem:r1:csm700": {
+          "minimum": 1,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 10,
+          "maximumProgramCredits": 32
+        },
+        "nb136:phd-stem:r1:csm655": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm660": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm661": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm662": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm663": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm664": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-stem:r1:csm690": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 4,
+          "maximumProgramCredits": 12
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb136:phd-stem:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "stem-supervisor",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Approved STEMeducation faculty primaryadvisor; reviewed entry-route breadth plan."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-qualifier",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-stem:r1:csm620"
+          ],
+          "evidenceRequirements": [
+            "Allfivecorecourses complete; common written corepaper, advisor-defined dissertationtopicpaper, oralpresentation anddefense."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-proposal",
+          "dependsOn": [
+            "stem-qualifier",
+            "stem-supervisor"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Writtenresearchquestions,literaturereview,methods,analysisplan andoralhearing; IRB approval where required before proposaldefense."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-candidacy-approved",
+          "dependsOn": [
+            "stem-proposal"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Allformalcoursework approved; authorized candidacy receipt."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-teaching",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-stem:r1:csm620"
+          ],
+          "evidenceRequirements": [
+            "Onesupervisedteachingperiod in additiontoCSM620, withobservationandfeedback."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-research-products",
+          "dependsOn": [
+            "stem-proposal"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Atleastonesubmittedscholarlyarticle andoneSTEMeducationconferencepresentation; explicitNorthbridgecounts."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-residence",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Twoconsecutivefulltimeresidentsemesters orapprovedPT-equivalentplan."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-defense",
+          "dependsOn": [
+            "stem-candidacy-approved",
+            "stem-teaching",
+            "stem-research-products",
+            "stem-residence"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Publicdissertationseminar andoralexamination; fourmembers includingSTEMeducationanddisciplinarySTEMfaculty,independentchairandexternalmember."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-deposit",
+          "dependsOn": [
+            "stem-defense"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Approveddissertationdepositandregistrarcompletionevidence."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "stem-entry-route-breadth-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "stem-prior-masters-admission",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "stem-supervisor-and-ethics-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        }
+      ],
+      "designSequence": [
+        [
+          "nb136:phd-stem:r1:csm600",
+          "nb136:phd-stem:r1:csm620",
+          "nb136:phd-stem:r1:csm635",
+          "nb136:phd-stem:r1:csm645"
+        ],
+        [
+          "nb136:phd-stem:r1:csm610",
+          "nb136:phd-stem:r1:csm630",
+          "nb136:phd-stem:r1:csm655",
+          "nb136:phd-stem:r1:csm660"
+        ],
+        [
+          "nb136:phd-stem:r1:csm640",
+          "nb136:phd-stem:r1:csm661",
+          "nb136:phd-stem:r1:csm662",
+          "nb136:phd-stem:r1:csm690"
+        ],
+        [
+          "nb136:phd-stem:r1:csm663",
+          "nb136:phd-stem:r1:csm690"
+        ],
+        [
+          "nb136:phd-stem:r1:csm699"
+        ],
+        [
+          "nb136:phd-stem:r1:csm699"
+        ],
+        [
+          "nb136:phd-stem:r1:csm699"
+        ],
+        [
+          "nb136:phd-stem:r1:csm699"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "masters",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "degree-and-transcripts",
+            "description": "Verified qualifying degree, complete transcripts and person-specific admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "research-fit",
+            "description": "Research statement, academic CV, three recommendations and documented eligible supervisor/research-area fit.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "language-readiness",
+            "description": "Reviewed academic English competence; TOEFL iBT 80 or IELTS 6.5, or separately approved evidence-based waiver. This is a Northbridge project rule, not an external catalogue score claim.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "stem-entry-degrees",
+            "description": "VerifiedSTEMbachelors andscience/STEM/educationmasters; scienceMSentrants require breadth beyond prior specialty; educationMSentrants require depth inselectedscientificfield.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "source-supported-northbridge-design"
+          }
+        ],
+        "foundationRequirements": [],
+        "testRequirements": [],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 3.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved review-based standing; no automatic dismissal or registration cancellation.",
+        "residencyExplanation": "At least 42 degree-applicable resident credits; research and supervised practice identified below must be resident. Prior degrees are admission evidence, never automatic transfer credit.",
+        "programOverrides": []
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-PHD-STEM",
+    "degree": "PhD",
+    "track": "standard",
+    "department": 8,
+    "name": "STEM Education, PhD",
+    "sourceId": "nb136:phd-stem:r1:northbridge-design",
+    "sourceHash": "75f1f7b7cfe730da867af1e99eec5b1f01aef29f28b25d8e27012a29e214d219"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM600",
+        "dept_ID": 8,
+        "course_Name": "History and Philosophy of STEM Education",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM600. History and Philosophy of STEM Education: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm600",
+        "relational_Course_ID": "CSM600",
+        "course_Code": "CSM600",
+        "title": "History and Philosophy of STEM Education",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-prior-masters-admission"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM610",
+        "dept_ID": 8,
+        "course_Name": "The Nature and Practice of Science",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM610. The Nature and Practice of Science: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm610",
+        "relational_Course_ID": "CSM610",
+        "course_Code": "CSM610",
+        "title": "The Nature and Practice of Science",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-prior-masters-admission"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM620",
+        "dept_ID": 8,
+        "course_Name": "STEM Teacher Education",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM620. STEM Teacher Education: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm620",
+        "relational_Course_ID": "CSM620",
+        "course_Code": "CSM620",
+        "title": "STEM Teacher Education",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-prior-masters-admission"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM630",
+        "dept_ID": 8,
+        "course_Name": "STEM Education Research Seminar",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM630. STEM Education Research Seminar: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm630",
+        "relational_Course_ID": "CSM630",
+        "course_Code": "CSM630",
+        "title": "STEM Education Research Seminar",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-stem:r1:csm600",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM640",
+        "dept_ID": 8,
+        "course_Name": "Directed Study in STEM Education",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM640. Directed Study in STEM Education: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm640",
+        "relational_Course_ID": "CSM640",
+        "course_Code": "CSM640",
+        "title": "Directed Study in STEM Education",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-stem:r1:csm600",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM650",
+        "dept_ID": 8,
+        "course_Name": "Introduction to Measurement and Assessment in Science Education",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM650. Introduction to Measurement and Assessment in Science Education: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm650",
+        "relational_Course_ID": "CSM650",
+        "course_Code": "CSM650",
+        "title": "Introduction to Measurement and Assessment in Science Education",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-prior-masters-admission"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM635",
+        "dept_ID": 8,
+        "course_Name": "Qualitative Research Methods in STEM Education",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM635. Qualitative Research Methods in STEM Education: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm635",
+        "relational_Course_ID": "CSM635",
+        "course_Code": "CSM635",
+        "title": "Qualitative Research Methods in STEM Education",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-prior-masters-admission"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM645",
+        "dept_ID": 8,
+        "course_Name": "Introduction to Quantitative Research Methods",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM645. Introduction to Quantitative Research Methods: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm645",
+        "relational_Course_ID": "CSM645",
+        "course_Code": "CSM645",
+        "title": "Introduction to Quantitative Research Methods",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-prior-masters-admission"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM699",
+        "dept_ID": 8,
+        "course_Name": "Dissertation Research on Campus",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed CSM699. Dissertation Research on Campus: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm699",
+        "relational_Course_ID": "CSM699",
+        "course_Code": "CSM699",
+        "title": "Dissertation Research on Campus",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-candidacy-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 10,
+        "maximumProgramCredits": 32
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM700",
+        "dept_ID": 8,
+        "course_Name": "Dissertation Research Off Campus-Domestic",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed CSM700. Dissertation Research Off Campus-Domestic: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm700",
+        "relational_Course_ID": "CSM700",
+        "course_Code": "CSM700",
+        "title": "Dissertation Research Off Campus-Domestic",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-candidacy-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 10,
+        "maximumProgramCredits": 32
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM655",
+        "dept_ID": 8,
+        "course_Name": "Mixed Methods and Research Design in STEM Education",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM655. Mixed Methods and Research Design in STEM Education: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm655",
+        "relational_Course_ID": "CSM655",
+        "course_Code": "CSM655",
+        "title": "Mixed Methods and Research Design in STEM Education",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-stem:r1:csm635",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-stem:r1:csm645",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM660",
+        "dept_ID": 8,
+        "course_Name": "Advanced Scientific Concepts for STEM Educators",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM660. Advanced Scientific Concepts for STEM Educators: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm660",
+        "relational_Course_ID": "CSM660",
+        "course_Code": "CSM660",
+        "title": "Advanced Scientific Concepts for STEM Educators",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-entry-route-breadth-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM661",
+        "dept_ID": 8,
+        "course_Name": "Computational Modelling in STEM Learning",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM661. Computational Modelling in STEM Learning: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm661",
+        "relational_Course_ID": "CSM661",
+        "course_Code": "CSM661",
+        "title": "Computational Modelling in STEM Learning",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-entry-route-breadth-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM662",
+        "dept_ID": 8,
+        "course_Name": "Laboratory Inquiry and Scientific Practices",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM662. Laboratory Inquiry and Scientific Practices: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm662",
+        "relational_Course_ID": "CSM662",
+        "course_Code": "CSM662",
+        "title": "Laboratory Inquiry and Scientific Practices",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-entry-route-breadth-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM663",
+        "dept_ID": 8,
+        "course_Name": "Interdisciplinary STEM Systems",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM663. Interdisciplinary STEM Systems: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm663",
+        "relational_Course_ID": "CSM663",
+        "course_Code": "CSM663",
+        "title": "Interdisciplinary STEM Systems",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-entry-route-breadth-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM664",
+        "dept_ID": 8,
+        "course_Name": "Advanced Disciplinary Theory for Educators",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CSM664. Advanced Disciplinary Theory for Educators: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm664",
+        "relational_Course_ID": "CSM664",
+        "course_Code": "CSM664",
+        "title": "Advanced Disciplinary Theory for Educators",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "stem-entry-route-breadth-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CSM690",
+        "dept_ID": 8,
+        "course_Name": "Supervised STEM Education Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed CSM690. Supervised STEM Education Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-stem:r1:csm690",
+        "relational_Course_ID": "CSM690",
+        "course_Code": "CSM690",
+        "title": "Supervised STEM Education Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-stem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-stem:r1:csm635",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-stem:r1:csm645",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "stem-supervisor-and-ethics-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 8,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 4,
+        "maximumProgramCredits": 12
+      },
+      "category": "Elective"
+    }
+  ]
+}

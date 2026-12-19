@@ -1,0 +1,110 @@
+-- PROPOSED FINAL RELEASE152 WEB RUNTIME PRIVILEGES; source-only, not executed.
+-- Derived from accepted151 object/column grants; schema identities match deploy/schema151.sql.
+-- Validate and substitute DATABASE, WEB_USER and WEB_HOST before installation.
+-- Use fresh previously unprivileged principals with no inherited/default roles; provision credentials privately.
+-- Adding GRANTs never removes old privileges. Existing principals require separately approved SHOW GRANTS review/convergence.
+-- This file never creates users, changes credentials or revokes privileges.
+-- Apply only to the separately owner-approved deployment target. Literal placeholders are not installable values.
+-- No global/schema-wide privilege, DDL, GRANT OPTION, password or test-only mailbox identity access.
+-- Database grants never replace application role/ownership/CSRF/evidence/transaction checks.
+-- Preserve all immutable ledger guards and compatible correction-aware readers/writers.
+-- Narrowed from151: omit unused LOCK TABLES; account delivery outcomes are SELECT-only here.
+-- Only the separate worker writes mail delivery outcomes; ordinary web recovery only enqueues.
+
+GRANT SELECT, INSERT (`admin_ID`, `security_Level`) ON `{{DATABASE}}`.`Admin` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`date_Of_Appnt`, `faculty_ID`, `student_ID`), DELETE ON `{{DATABASE}}`.`Advisor` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `Present_Absent`, `attendance_Date`, `course_ID`, `student_ID`) ON `{{DATABASE}}`.`Attendance` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Bldg_ID`, `Bldg_Name`, `building_Usage`), UPDATE (`Bldg_Name`, `building_Usage`) ON `{{DATABASE}}`.`Building` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`course_ID`, `min_Grade_Req`, `prerequisite_course_ID`) ON `{{DATABASE}}`.`Course_Prerequisite` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `admin_ID`, `after_Data`, `before_Data`) ON `{{DATABASE}}`.`Course_Section_Update_Log` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `available_Seats`, `course_ID`, `faculty_ID`, `room_ID`, `section_No`, `semester_ID`, `time_Slot_ID`), UPDATE (`available_Seats`, `course_ID`, `faculty_ID`, `room_ID`, `section_No`, `time_Slot_ID`) ON `{{DATABASE}}`.`Course_Section` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`course_Credits`, `course_DSC`, `course_ID`, `course_Name`, `course_Type`, `dept_ID`) ON `{{DATABASE}}`.`Course` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Day` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Email`, `Phone_No`, `chair_ID`, `dept_ID`, `dept_Manager`, `dept_Name`, `office_ID`), UPDATE (`Email`, `Phone_No`, `chair_ID`, `dept_Manager`, `dept_Name`, `office_ID`) ON `{{DATABASE}}`.`Department` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `Grade`, `semester_ID`, `student_ID`), UPDATE (`Grade`), DELETE ON `{{DATABASE}}`.`Enrollment` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`date_Of_Appointment`, `dept_ID`, `faculty_ID`, `percent_Time`) ON `{{DATABASE}}`.`Faculty_Department` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Specialty`, `faculty_ID`, `faculty_Rank`, `faculty_Type`, `office_ID`) ON `{{DATABASE}}`.`Faculty` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`faculty_ID`, `no_of_Classes`), UPDATE (`no_of_Classes`) ON `{{DATABASE}}`.`Full_Time_Faculty` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Thesis`, `credits_Earned`, `student_ID`, `year`), UPDATE (`credits_Earned`) ON `{{DATABASE}}`.`Full_Time_Graduate` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Status`, `credits_Earned`, `max_Credits`, `min_Credits`, `student_ID`), UPDATE (`credits_Earned`) ON `{{DATABASE}}`.`Full_Time_Undergraduate` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Program`, `dept_ID`, `graduate_Student_Type`, `student_ID`) ON `{{DATABASE}}`.`Graduate_Student` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Hold` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`lab_ID`, `no_Of_Workstations`) ON `{{DATABASE}}`.`Lab` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`avail_Seats`, `lecture_ID`) ON `{{DATABASE}}`.`Lecture` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`lock_var`, `no_Of_Tries`, `user_Email`, `user_ID`, `user_Password`, `user_Type`), UPDATE (`lock_var`, `no_Of_Tries`, `user_Email`, `user_Password`) ON `{{DATABASE}}`.`Login` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`dept_ID`, `major_ID`, `major_Name`) ON `{{DATABASE}}`.`Major` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`admin_ID`, `schedule_Data`, `semester_ID`), UPDATE (`admin_ID`, `saved_At`, `schedule_Data`) ON `{{DATABASE}}`.`Master_Schedule` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`dept_ID`, `minor_ID`, `minor_Name`) ON `{{DATABASE}}`.`Minor` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`course_ID`, `definition_JSON`, `properties_JSON`, `rule_JSON`, `version_Key`) ON `{{DATABASE}}`.`NB_AcademicCourse` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `day_Of_Week`, `end_Date`, `end_Time`, `ordinal`, `start_Date`, `start_Time`) ON `{{DATABASE}}`.`NB_AcademicMeeting` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`NB_AcademicProgram` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`NB_AcademicRebuild` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `delivery_Group`, `official_CRN`, `source_JSON`, `source_Section`, `source_Term`) ON `{{DATABASE}}`.`NB_AcademicSection` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`profile_JSON`, `student_ID`), UPDATE (`profile_JSON`) ON `{{DATABASE}}`.`NB_AcademicStudent` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`security_Cause`, `security_CredentialHash`, `updated_At`, `user_ID`), UPDATE (`revision`, `security_Cause`, `security_CredentialHash`, `updated_At`) ON `{{DATABASE}}`.`NB_AccountAccess` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_AccountNotification` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`NB_AccountNotificationDelivery` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_AccountSecurityEvent` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `admin_ID`, `corrected_At`, `corrected_Grade`, `correction_ID`, `course_ID`, `manual_Case`, `original_Grade`, `payload_Hash`, `payload_JSON`, `previous_ID`, `receipt_ID`, `request_Key`, `revision_No`, `semester_ID`, `student_ID`) ON `{{DATABASE}}`.`NB_AdminGradeCorrection` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`action_ID`, `admin_ID`, `declared_At`, `effective_Semester_ID`, `effective_Term`, `major_ID`, `minor_ID`, `package_Key`, `payload_Hash`, `payload_JSON`, `request_Key`, `revision_No`, `student_ID`) ON `{{DATABASE}}`.`NB_AdminProgramDeclaration` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`admin_ID`, `after_JSON`, `before_JSON`, `change_ID`, `changed_At`, `operation`, `student_ID`) ON `{{DATABASE}}`.`NB_AdvisorAssignmentChange` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`NB_AttendanceReview` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`base_Course_ID`, `catalog_Version`, `course_Code`, `degree_Level`, `dept_ID`, `draft_ID`, `payload_JSON`, `revision`), UPDATE (`dept_ID`, `payload_JSON`, `published_Course_ID`, `revision`, `state`) ON `{{DATABASE}}`.`NB_CourseDraft` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`action`, `actor_ID`, `draft_ID`, `payload_JSON`, `revision`) ON `{{DATABASE}}`.`NB_CourseDraftRevision` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`actor_ID`, `after_Hash`, `before_Hash`, `dept_ID`, `evidence_JSON`, `receipt_ID`, `request_Hash`, `source_SHA256`) ON `{{DATABASE}}`.`NB_DepartmentCreationReceipt` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Bldg_ID`, `actor_ID`, `after_JSON`, `before_JSON`, `change_ID`, `operation`, `predecessor_ID`, `room_ID`) ON `{{DATABASE}}`.`NB_FacilityChange` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_FacultyCreationReceipt` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`receipt_ID`, `release_Kind`, `released_At`) ON `{{DATABASE}}`.`NB_FacultyGradeRelease` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `Grade`, `course_ID`, `evidence_JSON`, `faculty_ID`, `receipt_ID`, `semester_ID`, `student_ID`, `submitted_At`, `window_Hash`) ON `{{DATABASE}}`.`NB_FacultyGradeSubmission` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`approval_Status`, `effective_Term`, `evidence_JSON`, `program_Key`, `student_ID`) ON `{{DATABASE}}`.`NB_GraduateAssignment` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_GraduateAttemptCredit` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`NB_GraduateClearance` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`catalog_Version`, `corequisites_JSON`, `course_Code`, `course_Key`, `credits`, `degree_Level`, `first_Term`, `last_Term`, `prerequisites_JSON`, `relational_Course_ID`, `review_Status`, `source_ID`, `title`) ON `{{DATABASE}}`.`NB_GraduateCourseVersion` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_GraduateEnrollmentCredit` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`NB_GraduateEquivalency` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_GraduateMetadataRevision` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_GraduateMilestoneEvidence` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_GraduateOfferingReceipt` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_GraduateOriginalTransition` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`degree_Level`, `policy_JSON`, `policy_Key`, `review_Status`, `source_ID`) ON `{{DATABASE}}`.`NB_GraduatePolicyVersion` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`category`, `course_Key`, `program_Key`) ON `{{DATABASE}}`.`NB_GraduateProgramCourse` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`approved_By`, `degree_Level`, `dept_ID`, `evidence_JSON`, `identity_Key`, `major_ID`, `program_Code`, `source_ID`, `track`) ON `{{DATABASE}}`.`NB_GraduateProgramIdentity` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`approved_By`, `evidence_JSON`, `major_ID`, `mapping_ID`, `program_Key`, `source_ID`) ON `{{DATABASE}}`.`NB_GraduateProgramIdentityVersion` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`award`, `catalog_Version`, `degree_Level`, `policy_Key`, `program_Code`, `program_Key`, `program_Name`, `requirements_JSON`, `review_Status`, `source_ID`, `track`) ON `{{DATABASE}}`.`NB_GraduateProgramVersion` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`actor_ID`, `assignment_ID`, `evidence_JSON`, `mapping_ID`, `receipt_ID`, `request_Hash`, `student_ID`) ON `{{DATABASE}}`.`NB_GraduateProvisioningReceipt` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_GraduateSectionCredit` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`authority`, `edition`, `evidence_JSON`, `review_Status`, `source_ID`, `source_URL`) ON `{{DATABASE}}`.`NB_GraduateSource` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`NB_NotificationDelivery` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_NotificationOutbox` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`action`, `actor_ID`, `amendment_ID`, `catalog_Edition`, `department_ID`, `effective_Semester_ID`, `effective_Term`, `event_ID`, `evidence_JSON`, `legacy_publication_ID`, `major_ID`, `minor_ID`, `package_Key`, `payload_JSON`, `predecessor_event_ID`, `publication_predecessor_ID`, `revision`) ON `{{DATABASE}}`.`NB_ProgramAmendment` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`before_JSON`, `new_Major_ID`, `new_Minor_ID`, `old_Major_ID`, `old_Minor_ID`, `program_Kind`, `request_Action`, `student_ID`, `student_Reason`, `submitted_At`), UPDATE (`after_JSON`, `decision_Note`, `reviewed_At`, `reviewed_By`, `status`) ON `{{DATABASE}}`.`NB_ProgramChangeRequest` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`catalog_Edition`, `draft_ID`, `payload_JSON`, `program_Kind`, `program_Name`, `revision`, `state`), UPDATE (`payload_JSON`, `revision`, `state`) ON `{{DATABASE}}`.`NB_ProgramDraft` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`action`, `actor_ID`, `draft_ID`, `payload_JSON`, `revision`) ON `{{DATABASE}}`.`NB_ProgramDraftRevision` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_SectionCancellation` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`employment_Status`, `previous_ID`, `review_ID`, `review_Status`, `reviewed_At`, `reviewed_By`, `security_Level`, `source_Reference`, `stat_Member_ID`) ON `{{DATABASE}}`.`NB_StatisticsAccess` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`after_JSON`, `before_JSON`, `change_ID`, `operation`, `previous_ID`, `stat_Member_ID`) ON `{{DATABASE}}`.`NB_StatisticsAccountChange` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`payload_Hash`, `payload_JSON`, `policy_Hash`, `published_By`, `reason`, `request_Key`, `semester_ID`, `source_Hash`, `summary_ID`) ON `{{DATABASE}}`.`NB_StatisticsSummary` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`approved_By`, `catalog_Edition`, `course_Code`, `course_ID`, `draft_ID`, `draft_Revision`, `effective_Semester_ID`, `effective_Term`, `evidence_JSON`, `predecessor_ID`) ON `{{DATABASE}}`.`NB_UndergraduateCoursePublication` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`action`, `approved_By`, `binding_ID`, `effective_Semester_ID`, `effective_Term`, `evidence_JSON`, `major_ID`, `minor_ID`, `package_Key`, `predecessor_ID`, `request_ID`, `student_ID`) ON `{{DATABASE}}`.`NB_UndergraduateProgramCatalogBinding` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`catalog_Edition`, `draft_ID`, `draft_Revision`, `effective_Semester_ID`, `effective_Term`, `evidence_JSON`, `major_ID`, `minor_ID`, `package_Key`, `predecessor_ID`, `publication_ID`, `published_By`) ON `{{DATABASE}}`.`NB_UndergraduateProgramPublication` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`catalog_Edition`, `definition_JSON`, `package_Key`) ON `{{DATABASE}}`.`NB_UndergraduateRequirementPackage` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`No_Of_Desks`, `office_ID`) ON `{{DATABASE}}`.`Office` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`DOA`, `faculty_ID`, `no_of_Classes`), UPDATE (`no_of_Classes`) ON `{{DATABASE}}`.`Part_Time_Faculty` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Thesis`, `credits_Earned`, `student_ID`, `year`), UPDATE (`credits_Earned`) ON `{{DATABASE}}`.`Part_Time_Graduate` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Status`, `credits_Earned`, `max_Credits`, `min_Credits`, `student_ID`), UPDATE (`credits_Earned`) ON `{{DATABASE}}`.`Part_Time_Undergraduate` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`code_Hash`, `created_At`, `credential_Hash`, `email_Hash`, `expires_At`, `ip_Hash`, `request_ID`, `user_ID`), UPDATE (`attempts`, `code_Hash`, `consumed_At`, `expires_At`, `grant_Hash`, `verified_At`) ON `{{DATABASE}}`.`Password_Reset` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Period` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`Bldg_ID`, `room_ID`, `room_Number`, `room_Type`) ON `{{DATABASE}}`.`Room` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Semester` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT (`stat_Member_ID`), INSERT (`stat_Member_ID`) ON `{{DATABASE}}`.`Stat_Dept_Member` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`CRN`, `Grade`, `course_ID`, `semester_ID`, `student_ID`), UPDATE (`Grade`) ON `{{DATABASE}}`.`Student_History` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Student_Hold` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`date_Of_Choice`, `major_ID`, `student_ID`), DELETE ON `{{DATABASE}}`.`Student_Major` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`date_Of_Choice`, `minor_ID`, `student_ID`), DELETE ON `{{DATABASE}}`.`Student_Minor` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`major_ID`, `student_ID`, `student_Type`, `student_Year`), UPDATE (`major_ID`, `student_Year`) ON `{{DATABASE}}`.`Student` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Time_Slot_Day` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Time_Slot_Period` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.`Time_Slot` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`dept_ID`, `student_ID`, `undergraduate_student_Type`), UPDATE (`dept_ID`) ON `{{DATABASE}}`.`Undergraduate` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`admin_ID`, `after_Data`, `before_Data`, `request_Note`, `user_ID`) ON `{{DATABASE}}`.`User_Update_Log` TO '{{WEB_USER}}'@'{{WEB_HOST}}';
+GRANT SELECT, INSERT (`DOB`, `city`, `first_Name`, `gender`, `last_Name`, `middle_Name`, `state`, `street`, `user_ID`, `user_Type`, `zip_Code`), UPDATE (`DOB`, `city`, `first_Name`, `gender`, `last_Name`, `middle_Name`, `state`, `street`, `zip_Code`) ON `{{DATABASE}}`.`User` TO '{{WEB_USER}}'@'{{WEB_HOST}}';

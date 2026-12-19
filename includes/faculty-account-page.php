@@ -1,0 +1,18 @@
+<?php
+declare(strict_types=1);require_once __DIR__.'/layout.php';require_role(['Faculty']);require_once __DIR__.'/faculty-account.php';header('Cache-Control: no-store, private');header('X-Robots-Tag: noindex, nofollow');
+if(!isset($accountMode)||!in_array($accountMode,['password','address'],true))throw new LogicException('Invalid account page.');if(!in_array($_SERVER['REQUEST_METHOD'],['GET','POST'],true)){http_response_code(405);header('Allow: GET, POST');exit('Unsupported request.');}
+$service=new FacultyAccount($pdo,(int)$_SESSION['user_id']);$error='';$notice='';$_SESSION['faculty_account_csrf']??=bin2hex(random_bytes(32));
+try{
+ if($_SERVER['REQUEST_METHOD']==='POST'){
+  $token=$_POST['csrf']??null;$nonce=$_POST['nonce']??null;$expected=$_SESSION['faculty_account_nonce'][$accountMode]??'';unset($_SESSION['faculty_account_nonce'][$accountMode]);
+  if(!is_string($token)||!hash_equals($_SESSION['faculty_account_csrf'],$token)||!is_string($nonce)||$expected===''||!hash_equals($expected,$nonce))throw new DomainException('This form expired or was already submitted. Reload before saving.');
+  $version=$_POST['version']??null;if(!is_string($version)||!preg_match('/^[a-f0-9]{64}$/D',$version))throw new DomainException('Reload before saving.');$fields=$_POST;unset($fields['csrf'],$fields['nonce'],$fields['version']);$service->update($accountMode,$version,$fields);
+  if($accountMode==='password'){session_regenerate_id(true);$_SESSION['faculty_account_csrf']=bin2hex(random_bytes(32));$_SESSION['faculty_account_nonce']=[];}$notice=$accountMode==='password'?'Password updated. Other sessions must sign in again.':'Address updated.';
+ }
+ $row=$service->snapshot();
+}catch(DomainException$e){http_response_code(409);$error=$e->getMessage();try{$row=$service->snapshot();}catch(DomainException){http_response_code(403);$error='Your Faculty access changed. Please sign in again.';$row=null;}}catch(Throwable$e){http_response_code(503);$error='The update could not be confirmed. Reload and check your account before trying again.';$row=null;}
+$nonce=bin2hex(random_bytes(32));$_SESSION['faculty_account_nonce'][$accountMode]=$nonce;$title=$accountMode==='password'?'Update Password':'Update Address';page_start($title,'Faculty','faculty/update-'.$accountMode.'.php');?>
+<?php if($error):?><p id="account-error" role="alert" tabindex="-1" autofocus><?=e($error)?></p><?php endif;?><?php if($notice):?><p role="status"><?=e($notice)?></p><?php endif;?>
+<?php if($row):?><form method="post"><input type="hidden" name="csrf" value="<?=e($_SESSION['faculty_account_csrf'])?>"><input type="hidden" name="nonce" value="<?=e($nonce)?>"><input type="hidden" name="version" value="<?=e(FacultyAccount::version($row))?>">
+<?php if($accountMode==='password'):foreach(['current_password'=>['Current password','current-password'],'password'=>['New password','new-password'],'confirmation'=>['Confirm new password','new-password']]as$key=>[$label,$autocomplete]):?><label for="<?=e($key)?>"><?=e($label)?></label><input type="password" id="<?=e($key)?>" name="<?=e($key)?>" autocomplete="<?=e($autocomplete)?>" maxlength="72"<?=$key!=='current_password'?' minlength="12"':''?> required><?php endforeach;?>
+<?php else:foreach(['street'=>['Street address',100],'city'=>['City',50],'state'=>['State / region',50],'zip_Code'=>['ZIP / postal code',10]]as$key=>[$label,$max]):?><label for="<?=e($key)?>"><?=e($label)?></label><input id="<?=e($key)?>" name="<?=e($key)?>" value="<?=e($row[$key])?>" maxlength="<?=e($max)?>" required><?php endforeach;endif;?><button type="submit">Save <?=e($accountMode)?></button></form><?php endif;page_end();?>

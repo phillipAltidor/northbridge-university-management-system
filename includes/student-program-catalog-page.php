@@ -1,0 +1,59 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__.'/layout.php';require_role(['Student']);
+if(!in_array($_SERVER['REQUEST_METHOD'],['GET','HEAD'],true)){http_response_code(405);header('Allow: GET, HEAD');exit('Program catalog views are read-only.');}
+require_once __DIR__.'/student-program-catalog.php';require_once __DIR__.'/student-program-requirements.php';
+if(!isset($programKind,$programMode)||!in_array($programMode,['list','requirements','add'],true))throw new LogicException('Invalid program page.');StudentPrograms::kind($programKind);
+$programMode=$programMode==='requirements'?'requirements':'list';$plural=$programKind==='major'?'Majors':'Minors';$path='student/'.($programMode==='list'?strtolower($plural):$programKind.'-requirements').'.php';$title=$programMode==='list'?$plural:ucfirst($programKind).' Requirements';
+header('Cache-Control: no-store, private');header('X-Robots-Tag: noindex, nofollow');
+$view=$_GET['view']??'current';$id=$_GET['id']??null;$query=$_GET['q']??'';$page=$_GET['page']??'1';
+if(!is_string($view)||!in_array($view,['current','all'],true)||!is_string($query)||strlen($query)>120||preg_match('/[\x00-\x1f\x7f]/',$query)||!is_string($page)||!preg_match('/^[1-9][0-9]{0,5}$/D',$page)||($id!==null&&(!is_string($id)||!preg_match('/^[1-9][0-9]{0,8}$/D',$id)))){http_response_code(400);exit('Invalid program catalog selection.');}
+$query=trim($query);$student=null;$declared=[];$catalog=[];$selected=null;$details=null;$requirementHTML='';$error='';$catalogReview=false;$graduateMetadata=null;$conflicts=[];$term=null;
+try{
+ $pdo->exec('SET TRANSACTION READ ONLY');$pdo->beginTransaction();$reader=new StudentProgramCatalog($pdo,(int)$_SESSION['user_id']);$student=$reader->student();
+ if(!$student){http_response_code(404);$error='Your student record could not be found.';}
+ else{
+  $declared=$reader->declarations($programKind);
+  if($student['student_Type']==='Graduate')$graduateMetadata=student_profile_graduate_metadata($pdo,(int)$student['student_ID']);
+  elseif($student['student_Type']==='Undergraduate'){
+   $conflicts=(new StudentPrograms($pdo,(int)$student['student_ID']))->conflicts();
+   try{$term=StudentProgramCatalog::term();$directory=$reader->directory($programKind);foreach($directory as$row)$catalog[]=$reader->rights($row,$programKind,$term);}catch(Throwable $catalogError){$catalogReview=true;}
+   if($id===null){$preferred=$programKind==='major'?(int)$student['major_ID']:(int)($declared[0]['id']??0);foreach($catalog as$row)if((int)$row['id']===$preferred){$id=(string)$row['id'];break;}if($id===null)foreach($catalog as$row)if($row['definition']!==null){$id=(string)$row['id'];break;}}
+   if($id!==null&&!$catalogReview){foreach($catalog as$row)if((int)$row['id']===(int)$id){$selected=$row;break;}if(!$selected){http_response_code(404);$error='The selected undergraduate program could not be found.';}}
+   if($selected){$legacy=[];$details=$selected['rights']?new StudentProgramCatalogCourses($pdo,$selected['rights']):null;
+    ob_start();try{require __DIR__.'/student-program-requirements-panel.php';$requirementHTML=ob_get_clean();}catch(Throwable $renderEvidence){ob_end_clean();$requirementHTML='<p class="program-notice" role="note">Requirements need advisor review. The recorded program remains available.</p>';}
+   }
+  }else $catalogReview=true;
+ }
+}catch(Throwable $factsError){http_response_code(503);$error='Program records are temporarily unavailable. Please contact the registrar.';}
+finally{if($pdo->inTransaction())$pdo->rollBack();}
+$rows=array_values(array_filter($catalog,fn($p)=>empty($p['historicalOnly'])&&($view==='all'||$p['definition']!==null)&&($query===''||stripos($p['displayName'].' '.$p['name'].' '.$p['displayDepartment'],$query)!==false)));
+$total=count($rows);$pages=max(1,(int)ceil($total/25));$page=min((int)$page,$pages);$visible=array_slice($rows,($page-1)*25,25);
+$canRequest=$student&&$student['student_Type']==='Undergraduate'&&$programMode==='list'&&!$catalogReview;
+if($canRequest){$_SESSION['student_programs_csrf']??=bin2hex(random_bytes(32));$nonce=bin2hex(random_bytes(24));$_SESSION['student_programs_nonces'][$nonce]=$programKind;while(count($_SESSION['student_programs_nonces'])>10)array_shift($_SESSION['student_programs_nonces']);}
+$flash=$_SESSION['student_programs_flash']??'';unset($_SESSION['student_programs_flash']);page_start($title,'Student',$path);
+?>
+<link rel="stylesheet" href="<?=e(app_url('assets/css/student-programs.css'))?>">
+<div class="student-programs">
+<?php if($error):?><p class="error-message" role="alert"><?=e($error)?></p><?php endif;?>
+<?php if($flash):?><p class="program-success" role="status"><?=e($flash)?></p><?php endif;?>
+<?php if($student):?>
+<section class="program-panel" data-program-student="<?=e($student['student_ID'])?>" aria-label="Recorded student programs"><h2><?=e(implode(' ',array_filter([$student['first_Name'],$student['middle_Name'],$student['last_Name']])))?></h2>
+<?php if($student['student_Type']==='Graduate'):?>
+<dl class="program-facts"><div><dt>Recorded degree</dt><dd><?=e(in_array($student['graduate_Degree'],["Master's",'PhD'],true)?$student['graduate_Degree']:'Graduate — classification requires review')?></dd></div><div><dt>Recorded department</dt><dd><?=e($student['dept_Name']??'Requires review')?></dd></div><div><dt>Graduate program</dt><dd><?=e($graduateMetadata['program']['program_Name']??'Approved program assignment requires advisor review')?></dd></div></dl>
+<?php if($declared):?><details><summary>Recorded legacy <?=e(strtolower($plural))?> relationships</summary><ul><?php foreach($declared as$own):?><li data-declared-program="<?=e($own['id'])?>"><?=e($own['name'])?> · Recorded <?=e($own['date_Of_Choice'])?></li><?php endforeach;?></ul><p>These records do not establish an approved graduate curriculum.</p></details><?php endif;?>
+</section><section class="program-panel" data-graduate-program-state="<?= $programKind==='minor'||($graduateMetadata['reviewRequired']??true)?'review-required':'available' ?>"><h2><?= $programKind==='minor'?'Graduate minors':'Graduate program requirements' ?></h2><p class="program-notice" role="note"><?php if($programKind==='minor'):?>No reviewed graduate minor definitions are available for this account. Undergraduate minor requirements are not applied to your degree.<?php else:?>Undergraduate majors are not graduate degree definitions. Graduate requirements need an approved program version and applicable academic evidence.<?php endif;?></p><p>Your recorded degree and program relationships remain unchanged.</p><a href="<?=e(app_url('student/graduate-program.php'))?>">View graduate program information</a></section>
+<?php else:?>
+<h3>Your declared <?=e(strtolower($plural))?></h3><?php if(!$declared):?><p>No <?=e($programKind)?> declarations are recorded.</p><?php else:?><ul><?php foreach($declared as$own):?><li data-declared-program="<?=e($own['id'])?>"><?=e($own['name'])?><?= $programKind==='major'&&(int)$own['id']===(int)$student['major_ID']?' · Primary major':'' ?> · <a href="<?=e(app_url($path).'?'.http_build_query(['view'=>$view,'id'=>$own['id']]).'#program-requirements')?>">Requirements</a></li><?php endforeach;?></ul><?php endif;?>
+<details class="program-management"><summary>Manage <?=e(ucfirst($programKind))?></summary><div class="program-management-options"><a href="<?=e(app_url('student/program-change.php').'?kind='.$programKind.($programKind==='major'&&$student['major_ID']===null?'&operation=add':''))?>"><?= $programKind==='major'&&$student['major_ID']===null?'Select Major':'Change '.e(ucfirst($programKind)) ?></a><?php if(($programKind==='major'&&count($declared)>=2)||($programKind==='minor'&&$declared)):?><a href="<?=e(app_url('student/program-change.php').'?kind='.$programKind.'&operation=remove')?>">Remove <?=e(ucfirst($programKind))?></a><?php else:?><span class="program-management-disabled" aria-disabled="true">Remove <?=e(ucfirst($programKind))?></span><?php endif;?><a href="<?=e(app_url('student/program-change.php').'?kind='.$programKind.'#program-change-history')?>">View Program History</a></div></details><p><a href="<?=e(app_url('student/degree-audit.php'))?>">View your degree audit</a></p></section>
+<?php foreach($conflicts as$conflict):?><p class="program-notice" role="note"><?=e('Program conflict in '.$conflict['subject'].'. Contact the registrar before requesting a change.')?></p><?php endforeach;?>
+<?php if($catalogReview):?><p class="program-notice" role="note" data-catalog-state="review-required">Catalog information requires academic review. Your recorded declarations remain available.</p><?php else:?>
+<form method="get" class="program-picker"><label>Programs to display<select name="view"><option value="current"<?=$view==='current'?' selected':''?>>Reviewed requirements for your catalog rights</option><option value="all"<?=$view==='all'?' selected':''?>>All recorded undergraduate programs</option></select></label><label>Search programs<input name="q" type="search" maxlength="120" value="<?=e($query)?>"></label><button type="submit">Search</button><a href="<?=e(app_url($path))?>">Clear filters</a></form>
+<p data-catalog-count="<?=e($total)?>"><?=e($total)?> <?=e(strtolower($plural))?> · As of <?=e($term)?><?php if($total):?> · Showing <?=e(($page-1)*25+1)?>–<?=e(min($total,$page*25))?><?php endif;?></p>
+<?php if(!$rows):?><p class="program-notice" role="status" data-program-empty="true"><?= $query!==''?'No matching programs. Clear filters to see other programs.':'No reviewed programs are available in this view. Recorded declarations remain unchanged; contact your advisor for requirements.' ?></p><?php else:?>
+<div class="program-table-scroll" id="program-catalog"><table class="program-table"><caption><?=e($plural)?> and catalog applicability</caption><thead><tr><th scope="col"><?=e(ucfirst($programKind))?></th><th scope="col">Department</th><th scope="col">Requirements</th><?php if($canRequest):?><th scope="col">Declaration</th><?php endif;?></tr></thead><tbody><?php foreach($visible as$row):?><tr data-catalog-program="<?=e($row['id'])?>"><td><?=e($row['displayName'])?></td><td><?=e($row['displayDepartment']??'Requires review')?></td><td><a href="<?=e(app_url($path).'?'.http_build_query(['view'=>$view,'q'=>$query,'id'=>$row['id']]).'#program-requirements')?>"><?= $row['definition']?'View catalog requirements':'Requirements need review' ?></a></td><?php if($canRequest):?><td><form method="post" action="<?=e(app_url('student/'.strtolower($plural).'.php').'?'.http_build_query(['view'=>$view,'id'=>$row['id']]))?>"><input type="hidden" name="csrf" value="<?=e($_SESSION['student_programs_csrf'])?>"><input type="hidden" name="nonce" value="<?=e($nonce)?>"><input type="hidden" name="program_id" value="<?=e($row['id'])?>"><button type="submit"><?= $programKind==='major'?($student['major_ID']===null?'Select Major':'Add Major'):'Add Minor' ?></button></form></td><?php endif;?></tr><?php endforeach;?></tbody></table></div>
+<?php if($pages>1):?><nav aria-label="Program catalog pages"><?php for($n=1;$n<=$pages;$n++):?><a href="<?=e(app_url($path).'?'.http_build_query(['view'=>$view,'q'=>$query,'page'=>$n]))?>"<?=$n===$page?' aria-current="page"':''?>><?=e($n)?></a> <?php endfor;?></nav><?php endif;?>
+<?php endif;?>
+<?php if($selected):?><div data-program-package="<?=e($selected['rights']['key']??'')?>" data-effective-term="<?=e($term)?>" data-explicit-binding="<?=!empty($selected['rights']['explicitBinding'])?'true':'false'?>"><?php if($selected['rights']):?><p role="note"><?= $selected['rights']['explicitBinding']?'Approved student catalog binding':'Accepted baseline catalog rights' ?> · Catalog <?=e($selected['definition']['catalogEdition'])?>. Viewing requirements does not change your declarations or degree-audit binding.</p><?php endif;?><?=$requirementHTML?></div><?php endif;?>
+<?php endif;endif;endif;?></div>
+<?php page_end(); ?>

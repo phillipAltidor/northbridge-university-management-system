@@ -1,0 +1,4 @@
+-- Render validated deployment identifiers; never execute the literal placeholders.
+-- Existing runtime SELECT grants are retained. No UPDATE, DELETE or DDL is granted.
+GRANT INSERT (binding_ID,student_ID,major_ID,minor_ID,package_Key,effective_Semester_ID,effective_Term,action,predecessor_ID,approved_By,request_ID,evidence_JSON)
+ON `${DB_NAME}`.NB_UndergraduateProgramCatalogBinding TO '${DB_USER}'@'${DB_CLIENT_HOST}';

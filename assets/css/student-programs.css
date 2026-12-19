@@ -1,0 +1,31 @@
+.student-programs{max-width:1500px}.program-panel{background:white;border:1px solid #ccd1d8;padding:22px;margin-bottom:22px}.program-panel h2{margin-top:0}.program-panel li{margin:10px 0}.program-table-scroll{overflow-x:auto;background:white}.program-table{border-collapse:collapse;width:100%;min-width:600px}.program-table th,.program-table td{padding:14px;border-bottom:1px solid #ccd1d8;text-align:left;vertical-align:top}.program-table th{background:#e8ebef}.program-table caption{text-align:left;font-weight:bold;padding:16px}.program-requirement{padding:12px 0;border-bottom:1px solid #ddd}.program-requirement .program-requirement{padding-left:18px}.student-programs details{margin:12px 0}.student-programs summary{cursor:pointer;font-weight:bold}.program-picker{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin-bottom:20px}.program-picker label{display:grid;gap:8px}.program-picker select{padding:10px;max-width:100%}.program-facts{margin:14px 0}.program-facts>div{display:grid;grid-template-columns:minmax(150px,1fr) minmax(160px,2fr);gap:18px;padding:6px 0}.program-facts dt{font-weight:600}.program-facts dd{margin:0}.program-selected{background:#f4f7fc}.program-notice{padding:14px;background:#fff4d7}.program-success{padding:14px;background:#e6f3e9;border:1px solid #4e8059}.student-programs button:disabled{opacity:.6;cursor:not-allowed}@media(max-width:700px){.program-facts>div{display:block}.program-facts dd{margin:6px 0}.program-picker select{width:100%}}
+#program-requirements{scroll-margin-top:24px}
+.program-change-form {display:grid;gap:18px;max-width:760px}
+.program-change-form label {display:grid;gap:6px}
+.program-change-form select,.program-change-form textarea {font:inherit;max-width:100%;padding:8px}
+.program-change-form .program-checkbox {display:flex;align-items:flex-start;gap:10px}
+
+details.program-management{margin:20px 0 0}
+.program-management summary{display:inline-block;list-style:none;padding:12px 20px;background:#203456;color:white;border:2px solid #203456;font-weight:600}
+.program-management summary::-webkit-details-marker{display:none}
+.program-management summary::after{content:" ▾"}
+.program-management[open] summary::after{content:" ▴"}
+.program-management summary:focus-visible,.program-management-options a:focus-visible{outline:3px solid #a78610;outline-offset:3px}
+.program-management-options{display:flex;flex-direction:column;align-items:flex-start;gap:4px;border:1px solid #ccd1d8;padding:8px;margin-top:8px;width:fit-content;max-width:100%}
+.program-management-options a{display:block;padding:10px 14px;color:#203456;text-decoration:none}
+.program-management-options a:hover{background:#e8ebef;text-decoration:underline}
+#program-change-history,#program-catalog{scroll-margin-top:24px}
+
+
+.program-management-disabled{display:block;padding:10px 14px;color:#737984;cursor:not-allowed}
+
+.program-feedback{position:static;box-sizing:border-box;width:min(500px,calc(100% - 32px));margin:16px auto;padding:24px;border:1px solid #b4becb;border-radius:10px;background:white;color:#243247}
+.program-feedback:modal{position:fixed;inset:0;max-height:80vh;overflow:auto;box-shadow:0 18px 60px #0003}
+.program-feedback::backdrop{background:#14223599}
+.program-feedback h2{margin-top:0}
+.program-feedback form{text-align:right}
+.program-feedback button{padding:8px 20px}
+.program-course-identity{display:block;white-space:normal;overflow-wrap:anywhere;max-width:18rem;font-size:12px;color:#5b687b;margin-top:4px}
+.student-programs [data-program-package]{overflow-wrap:anywhere}
+/* A concentration is shown only when the selected primary major requires it. */
+.program-change-form [data-concentration-field][hidden] { display: none !important; }

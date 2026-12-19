@@ -1,0 +1,1121 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 8,
+  "departmentRecordHash": "10c9f604c226ada99216c0f28f7a418b25e1198c2b82ef1807eb80a2c979f374",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:mat-chem:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-mat-chem",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MAT-CHEM-northbridge136-design",
+          "sha256": "d1d11054528f44900e8193cc8fb381e517885a41948e5b081f3069008e5b2a3e",
+          "pageHashes": {
+            "1": "d1d11054528f44900e8193cc8fb381e517885a41948e5b081f3069008e5b2a3e"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "4a160de31f166f2c45e15c667131fc272ee3ef2494ada18f1b793143f4d6d632",
+      "externalReferenceFacts": [
+        {
+          "id": "additional-08",
+          "url": "https://www.oldwestbury.edu/school-education",
+          "retrievedAt": "2026-11-22T07:11:28.534758+00:00",
+          "status": 200,
+          "sha256": "d470c3316b430b30dd1cefd5b6f09ce061515122994329e74f57cd61126c9e6e",
+          "bytes": 74155,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Graduate Degrees"
+        },
+        {
+          "id": "additional-09",
+          "url": "https://www.oldwestbury.edu/school-education/adolescence-education",
+          "retrievedAt": "2026-11-22T07:11:28.621884+00:00",
+          "status": 200,
+          "sha256": "afd619e967e6b3ce4acbcbc63f843b363b30072917f8fede7ac0ad5bb9d2c0b8",
+          "bytes": 59372,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Graduate Offerings"
+        },
+        {
+          "id": "curriculum-search-07",
+          "url": "https://www.oldwestbury.edu/school-education/school-education-graduate-programs",
+          "retrievedAt": "2026-11-22T07:12:42.136127+00:00",
+          "status": 200,
+          "sha256": "a65b4b4d6a2ed989ba88b4b48f6c550e197029189ef946ffc8d1c48581af160f",
+          "bytes": 63431,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Master of Arts in Teaching"
+        },
+        {
+          "id": "additional-10",
+          "url": "https://www.oldwestbury.edu/school-education/office-field-experience-and-certification",
+          "retrievedAt": "2026-11-22T07:11:28.688809+00:00",
+          "status": 200,
+          "sha256": "5177493d306e54ff810ee40e52fb168b7c58b8e20e07f5ae43369ba6c1b1f13e",
+          "bytes": 79151,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Graduate MAT certification table"
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:mat-chem:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:mat-chem:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:mat-chem:r1",
+    "program_Code": "NB-MAT-CHEM",
+    "program_Name": "Adolescence Education: Chemistry, M.A.T.",
+    "award": "MAT",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:mat-chem:r1:northbridge-design",
+    "policy_Key": "nb135:mat-chem:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 42,
+      "required": [
+        "nb135:mat-chem:r1:nbc6001",
+        "nb135:mat-chem:r1:nbc6002",
+        "nb135:mat-chem:r1:nbc6003",
+        "nb135:mat-chem:r1:nbc6004",
+        "nb135:mat-chem:r1:nbc6011",
+        "nb135:mat-chem:r1:nbc6012",
+        "nb135:mat-chem:r1:nbc6031",
+        "nb135:mat-chem:r1:nbc6041",
+        "nb135:mat-chem:r1:nbc6042",
+        "nb135:mat-chem:r1:nbc6991"
+      ],
+      "electives": [
+        {
+          "id": "mat-chem-disciplinary-elective",
+          "count": 1,
+          "courses": [
+            "nb135:mat-chem:r1:nbc6101",
+            "nb135:mat-chem:r1:nbc6102"
+          ]
+        }
+      ],
+      "residentCredits": 36,
+      "residentOnlyCourseKeys": [
+        "nb135:mat-chem:r1:nbc6031",
+        "nb135:mat-chem:r1:nbc6041",
+        "nb135:mat-chem:r1:nbc6042",
+        "nb135:mat-chem:r1:nbc6991"
+      ],
+      "capstone": {
+        "courseKey": "nb135:mat-chem:r1:nbc6991",
+        "evidence": "mat-chem-capstone-complete"
+      },
+      "milestones": [
+        "mat-chem-clinical-clearance",
+        "mat-chem-practicum-complete",
+        "mat-chem-teaching-i-complete",
+        "mat-chem-teaching-ii-complete",
+        "mat-chem-capstone-complete"
+      ],
+      "researchRequirements": [],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:mat-chem:r1:nbc6001": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6002": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6003": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6004": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6011": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6012": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6101": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6102": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6031": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6041": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6042": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-chem:r1:nbc6991": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": {
+        "nb135:mat-chem:r1:nbc6031": 3.0,
+        "nb135:mat-chem:r1:nbc6041": 3.0,
+        "nb135:mat-chem:r1:nbc6042": 3.0,
+        "nb135:mat-chem:r1:nbc6991": 3.0
+      },
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:mat-chem:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "mat-chem-clinical-clearance",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:mat-chem:r1:nbc6001",
+            "nb135:mat-chem:r1:nbc6002",
+            "nb135:mat-chem:r1:nbc6011"
+          ],
+          "evidenceRequirements": [
+            "Approved background/safeguarding preparation, placement agreement, current professional scope and qualified school mentor plus Faculty supervisor; no eligibility inferred from a name or department.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-chem-practicum-complete",
+          "dependsOn": [
+            "mat-chem-clinical-clearance"
+          ],
+          "requiredCourses": [
+            "nb135:mat-chem:r1:nbc6031"
+          ],
+          "evidenceRequirements": [
+            "Verified practicum log, lesson portfolio and mentor/supervisor recommendations.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 100,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-chem-teaching-i-complete",
+          "dependsOn": [
+            "mat-chem-practicum-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-chem:r1:nbc6041"
+          ],
+          "evidenceRequirements": [
+            "Verified first-placement log and at least two observed lessons meeting a B-level teaching rubric.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 200,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-chem-teaching-ii-complete",
+          "dependsOn": [
+            "mat-chem-teaching-i-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-chem:r1:nbc6042"
+          ],
+          "evidenceRequirements": [
+            "Verified second-placement log, distinct placement context and final teaching assessment.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 200,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-chem-capstone-complete",
+          "dependsOn": [
+            "mat-chem-teaching-ii-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-chem:r1:nbc6991"
+          ],
+          "evidenceRequirements": [
+            "Written inquiry portfolio and oral defense reviewed by a two-person panel: one reviewed Faculty supervisor and one independently qualified subject/clinical educator.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:mat-chem:r1:nbc6001",
+          "nb135:mat-chem:r1:nbc6002",
+          "nb135:mat-chem:r1:nbc6011"
+        ],
+        [
+          "nb135:mat-chem:r1:nbc6003",
+          "nb135:mat-chem:r1:nbc6004",
+          "nb135:mat-chem:r1:nbc6012",
+          "nb135:mat-chem:r1:nbc6031"
+        ],
+        [
+          "nb135:mat-chem:r1:nbc6101",
+          "nb135:mat-chem:r1:nbc6041"
+        ],
+        [
+          "nb135:mat-chem:r1:nbc6042",
+          "nb135:mat-chem:r1:nbc6991"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "subject-preparation",
+            "description": "BA/BS Chemistry or another bachelor degree with at least 30 reviewed Chemistry credits spanning general, organic, analytical and physical chemistry, plus calculus preparation.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed with current supporting context"
+          },
+          {
+            "id": "references",
+            "description": "Two recommendations, including at least one academic reference.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "purpose-statement",
+            "description": "Written statement on equitable subject teaching and academic goals.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "content-review-note",
+            "description": "These content and 3.0 admission thresholds are Northbridge-designed because the Chemistry page did not establish complete admission rules.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [],
+        "testRequirements": [
+          {
+            "id": "GRE",
+            "required": false,
+            "rule": "No GRE required.",
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G01-G18 review-based standing; no automatic dismissal, account restriction, enrollment removal or degree award.",
+        "residencyExplanation": "At least 36 resident degree credits; all clinical placements and capstone work must be resident. Transfer/equivalency remains person-specific, B minimum and five-year limit, maximum six degree credits.",
+        "programOverrides": [
+          {
+            "courseKey": "NBC6031",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBC6041",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBC6042",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBC6991",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MAT-CHEM",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 8,
+    "name": "Adolescence Education: Chemistry, M.A.T.",
+    "sourceId": "nb135:mat-chem:r1:northbridge-design",
+    "sourceHash": "e1387712acee695c74c3dcf73bd618811b549312c3985372b65326072657a46d"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6001",
+        "dept_ID": 8,
+        "course_Name": "Adolescent Development and Equitable Chemistry Learning",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6001. Critically evaluates adolescent development, identity, motivation and equitable participation through chemistry classroom cases. Candidates design developmentally responsive learning environments and justify decisions using educational research.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6001",
+        "relational_Course_ID": "NBC6001",
+        "course_Code": "NBC6001",
+        "title": "Adolescent Development and Equitable Chemistry Learning",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6002",
+        "dept_ID": 8,
+        "course_Name": "Inclusive Secondary Chemistry Curriculum",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6002. Designs standards-aligned chemistry learning for students with disabilities and multilingual learners. Candidates analyze accessibility, differentiation and collaborative planning without assuming a professional teaching endorsement.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6002",
+        "relational_Course_ID": "NBC6002",
+        "course_Code": "NBC6002",
+        "title": "Inclusive Secondary Chemistry Curriculum",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6003",
+        "dept_ID": 8,
+        "course_Name": "Assessment and Classroom Inquiry in Chemistry",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6003. Develops valid formative and summative assessments of chemistry reasoning. Candidates analyze student work, measurement limitations and feedback, then revise an instructional inquiry plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6003",
+        "relational_Course_ID": "NBC6003",
+        "course_Code": "NBC6003",
+        "title": "Assessment and Classroom Inquiry in Chemistry",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-chem:r1:nbc6001",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6004",
+        "dept_ID": 8,
+        "course_Name": "Educational Research and Ethics for Chemistry Teachers",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6004. Uses qualitative and quantitative classroom inquiry to evaluate chemistry pedagogy. Candidates prepare an ethical research design, data-management plan and practitioner literature review; participant research requires independent permission.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6004",
+        "relational_Course_ID": "NBC6004",
+        "course_Code": "NBC6004",
+        "title": "Educational Research and Ethics for Chemistry Teachers",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-chem:r1:nbc6001",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6011",
+        "dept_ID": 8,
+        "course_Name": "Advanced Chemical Structure and Reactivity for Educators",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6011. Graduate disciplinary study connects advanced chemistry concepts, scholarly evidence and disciplinary ways of knowing to secondary teaching. Assessment requires a research-informed explanatory model and teaching application.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6011",
+        "relational_Course_ID": "NBC6011",
+        "course_Code": "NBC6011",
+        "title": "Advanced Chemical Structure and Reactivity for Educators",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6012",
+        "dept_ID": 8,
+        "course_Name": "Chemical Measurement, Thermodynamics and Evidence",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6012. Extends the preceding disciplinary foundation through advanced chemistry analysis, authentic evidence and competing explanations. Candidates produce a subject-specific curriculum study and defend its scholarly accuracy.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6012",
+        "relational_Course_ID": "NBC6012",
+        "course_Code": "NBC6012",
+        "title": "Chemical Measurement, Thermodynamics and Evidence",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-chem:r1:nbc6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6101",
+        "dept_ID": 8,
+        "course_Name": "Environmental Chemistry and Sustainability",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6101. Advanced elective investigates environmental chemistry and sustainability through current scholarship, original disciplinary analysis and a secondary-school learning design. It is an alternative content specialization, not an extra graduation requirement.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6101",
+        "relational_Course_ID": "NBC6101",
+        "course_Code": "NBC6101",
+        "title": "Environmental Chemistry and Sustainability",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-chem:r1:nbc6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6102",
+        "dept_ID": 8,
+        "course_Name": "Materials Chemistry and Laboratory Inquiry",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6102. Advanced elective investigates materials chemistry and laboratory inquiry through scholarly sources and community-connected inquiry. Candidates produce a rigorous disciplinary project and evidence-based instructional adaptation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6102",
+        "relational_Course_ID": "NBC6102",
+        "course_Code": "NBC6102",
+        "title": "Materials Chemistry and Laboratory Inquiry",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-chem:r1:nbc6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6031",
+        "dept_ID": 8,
+        "course_Name": "Supervised Secondary Chemistry Practicum",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6031. Completes at least 100 documented hours of supervised observation, planning and supported chemistry instruction. A qualified placement mentor and reviewed Faculty supervisor assess a reflective portfolio; the course alone does not certify placement hours.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6031",
+        "relational_Course_ID": "NBC6031",
+        "course_Code": "NBC6031",
+        "title": "Supervised Secondary Chemistry Practicum",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6001",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6002",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6011",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-chem-clinical-clearance"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6003",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6004",
+              "minimumPoints": 2.0
+            }
+          ]
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6041",
+        "dept_ID": 8,
+        "course_Name": "Supervised Chemistry Student Teaching I",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6041. Completes at least 200 documented supervised teaching hours in a first approved secondary chemistry placement, including two formally observed lessons, assessment analysis and mentor feedback. Minimum final grade B.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6041",
+        "relational_Course_ID": "NBC6041",
+        "course_Code": "NBC6041",
+        "title": "Supervised Chemistry Student Teaching I",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6031",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6003",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6012",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-chem-practicum-complete"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6042",
+        "dept_ID": 8,
+        "course_Name": "Supervised Chemistry Student Teaching II",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBC6042. Completes at least 200 additional documented hours in a second approved secondary chemistry placement, with increased instructional responsibility and a second age/grade setting. Minimum final grade B; no automatic professional certification follows.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6042",
+        "relational_Course_ID": "NBC6042",
+        "course_Code": "NBC6042",
+        "title": "Supervised Chemistry Student Teaching II",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6041",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-chem-teaching-i-complete"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBC6991",
+        "dept_ID": 8,
+        "course_Name": "Chemistry Teaching Inquiry Capstone",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed NBC6991. Synthesizes disciplinary preparation and supervised teaching into a chemistry inquiry portfolio, de-identified evidence analysis and oral defense. Two independently qualified reviewers assess the work; completion approval follows the course grade and all clinical evidence.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-chem:r1:nbc6991",
+        "relational_Course_ID": "NBC6991",
+        "course_Code": "NBC6991",
+        "title": "Chemistry Teaching Inquiry Capstone",
+        "credits": 2,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-chem:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6004",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-chem:r1:nbc6041",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-chem:r1:nbc6042",
+          "minimumPoints": 2.0
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Required"
+    }
+  ]
+}

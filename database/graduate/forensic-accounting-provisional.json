@@ -1,0 +1,187 @@
+{
+  "source": {
+    "id": "ow-fa-curriculum-provisional",
+    "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+    "authority": "official",
+    "reviewStatus": "provisional",
+    "edition": "2026-2027-unverified",
+    "evidence": {
+      "publishedStructureVerified": true,
+      "editionVerified": false,
+      "catalogURL": "https://catalog.oldwestbury.edu/index.php?catoid=20",
+      "catalogFetch": "502",
+      "unknown": [
+        "prerequisites",
+        "corequisites",
+        "gradeScale",
+        "minimumGrades",
+        "repeatPolicy",
+        "graduationGpa",
+        "standing",
+        "transfer",
+        "residency",
+        "timeLimits",
+        "offerings",
+        "capstoneEvidenceMethod"
+      ]
+    }
+  },
+  "program": {
+    "key": "ow-fa-ms:2026-2027:provisional",
+    "code": "OW-FA-MS",
+    "name": "Forensic Accounting, M.S.",
+    "award": "MS",
+    "degreeLevel": "Masters",
+    "catalogVersion": "2026-2027",
+    "track": "published-structure-pending-edition",
+    "requirements": {
+      "credits": 30,
+      "required": [
+        "ow-fa:BU7555:2026-2027",
+        "ow-fa:BU7556:2026-2027",
+        "ow-fa:BU7560:2026-2027",
+        "ow-fa:BU7562:2026-2027",
+        "ow-fa:BU7563:2026-2027",
+        "ow-fa:BU7565:2026-2027",
+        "ow-fa:BU7566:2026-2027",
+        "ow-fa:BU7567:2026-2027",
+        "ow-fa:BU7591:2026-2027"
+      ],
+      "electives": [
+        {
+          "count": 1,
+          "courses": [
+            "ow-fa:BU7561:2026-2027",
+            "ow-fa:BU7564:2026-2027",
+            "ow-fa:BU7568:2026-2027",
+            "ow-fa:BU7576:2026-2027"
+          ]
+        }
+      ],
+      "capstone": {
+        "courseKey": "ow-fa:BU7591:2026-2027",
+        "evidence": null
+      },
+      "milestones": []
+    }
+  },
+  "courses": [
+    {
+      "key": "ow-fa:BU7555:2026-2027",
+      "code": "BU7555",
+      "title": "Accounting Information Systems",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7556:2026-2027",
+      "code": "BU7556",
+      "title": "Advanced Auditing and Assurance Services",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7560:2026-2027",
+      "code": "BU7560",
+      "title": "Fraud Examination",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7562:2026-2027",
+      "code": "BU7562",
+      "title": "Business Valuation for Forensic Accountants",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7563:2026-2027",
+      "code": "BU7563",
+      "title": "Fraudulent Financial Reporting",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7565:2026-2027",
+      "code": "BU7565",
+      "title": "Forensic Interviewing, Fraud and the Law",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7566:2026-2027",
+      "code": "BU7566",
+      "title": "Criminology/White-Collar Crime",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7567:2026-2027",
+      "code": "BU7567",
+      "title": "Computer Forensics",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7591:2026-2027",
+      "code": "BU7591",
+      "title": "Forensic & Accounting Research",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Required"
+    },
+    {
+      "key": "ow-fa:BU7561:2026-2027",
+      "code": "BU7561",
+      "title": "Case Studies in Forensic Accounting",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Elective"
+    },
+    {
+      "key": "ow-fa:BU7564:2026-2027",
+      "code": "BU7564",
+      "title": "Special Topics in Fraud Examination",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Elective"
+    },
+    {
+      "key": "ow-fa:BU7568:2026-2027",
+      "code": "BU7568",
+      "title": "Forensic Document Examination",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Elective"
+    },
+    {
+      "key": "ow-fa:BU7576:2026-2027",
+      "code": "BU7576",
+      "title": "Specialized Topics: Tax Fraud",
+      "credits": 3,
+      "prerequisites": null,
+      "corequisites": null,
+      "category": "Elective"
+    }
+  ]
+}

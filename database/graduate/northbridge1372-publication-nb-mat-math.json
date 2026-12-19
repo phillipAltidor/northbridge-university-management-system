@@ -1,0 +1,1099 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 8,
+  "departmentRecordHash": "10c9f604c226ada99216c0f28f7a418b25e1198c2b82ef1807eb80a2c979f374",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:mat-math:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-mat-math",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MAT-MATH-northbridge136-design",
+          "sha256": "e53d81cf0f7d08128d0cd774d10c77ca547b57bf14384f9d0e737b17efb8d492",
+          "pageHashes": {
+            "1": "e53d81cf0f7d08128d0cd774d10c77ca547b57bf14384f9d0e737b17efb8d492"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "81e0f5ae3d91a0ecd521ce0049bcb0c12b7eafd305fa95b9a7eb6dfc91a55197",
+      "externalReferenceFacts": [
+        {
+          "id": "education-04",
+          "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat",
+          "retrievedAt": "2026-11-22T07:08:24.178142+00:00",
+          "status": 200,
+          "sha256": "a6667bb7f0a9a99073487e220601d38cc4a1fa4d7362cc5753adeef04fe17c89",
+          "bytes": 52421,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Degree Type, Department, program description"
+        },
+        {
+          "id": "support-03",
+          "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat/admissions-requirements",
+          "retrievedAt": "2026-11-22T07:13:54.520595+00:00",
+          "status": 200,
+          "sha256": "40c12fbad57fd61832b986bc9e84757b461e7a3b3f7c7f9ec14280c85149e84f",
+          "bytes": 47714,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Admissions Requirements"
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:mat-math:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:mat-math:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:mat-math:r1",
+    "program_Code": "NB-MAT-MATH",
+    "program_Name": "Adolescence Education: Mathematics, M.A.T.",
+    "award": "MAT",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:mat-math:r1:northbridge-design",
+    "policy_Key": "nb135:mat-math:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 42,
+      "required": [
+        "nb135:mat-math:r1:nbm6001",
+        "nb135:mat-math:r1:nbm6002",
+        "nb135:mat-math:r1:nbm6003",
+        "nb135:mat-math:r1:nbm6004",
+        "nb135:mat-math:r1:nbm6011",
+        "nb135:mat-math:r1:nbm6012",
+        "nb135:mat-math:r1:nbm6031",
+        "nb135:mat-math:r1:nbm6041",
+        "nb135:mat-math:r1:nbm6042",
+        "nb135:mat-math:r1:nbm6991"
+      ],
+      "electives": [
+        {
+          "id": "mat-math-disciplinary-elective",
+          "count": 1,
+          "courses": [
+            "nb135:mat-math:r1:nbm6101",
+            "nb135:mat-math:r1:nbm6102"
+          ]
+        }
+      ],
+      "residentCredits": 36,
+      "residentOnlyCourseKeys": [
+        "nb135:mat-math:r1:nbm6031",
+        "nb135:mat-math:r1:nbm6041",
+        "nb135:mat-math:r1:nbm6042",
+        "nb135:mat-math:r1:nbm6991"
+      ],
+      "capstone": {
+        "courseKey": "nb135:mat-math:r1:nbm6991",
+        "evidence": "mat-math-capstone-complete"
+      },
+      "milestones": [
+        "mat-math-clinical-clearance",
+        "mat-math-practicum-complete",
+        "mat-math-teaching-i-complete",
+        "mat-math-teaching-ii-complete",
+        "mat-math-capstone-complete"
+      ],
+      "researchRequirements": [],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:mat-math:r1:nbm6001": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6002": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6003": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6004": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6011": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6012": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6101": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6102": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6031": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6041": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6042": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-math:r1:nbm6991": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": {
+        "nb135:mat-math:r1:nbm6031": 3.0,
+        "nb135:mat-math:r1:nbm6041": 3.0,
+        "nb135:mat-math:r1:nbm6042": 3.0,
+        "nb135:mat-math:r1:nbm6991": 3.0
+      },
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:mat-math:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "mat-math-clinical-clearance",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:mat-math:r1:nbm6001",
+            "nb135:mat-math:r1:nbm6002",
+            "nb135:mat-math:r1:nbm6011"
+          ],
+          "evidenceRequirements": [
+            "Approved background/safeguarding preparation, placement agreement, current professional scope and qualified school mentor plus Faculty supervisor; no eligibility inferred from a name or department.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-math-practicum-complete",
+          "dependsOn": [
+            "mat-math-clinical-clearance"
+          ],
+          "requiredCourses": [
+            "nb135:mat-math:r1:nbm6031"
+          ],
+          "evidenceRequirements": [
+            "Verified practicum log, lesson portfolio and mentor/supervisor recommendations.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 100,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-math-teaching-i-complete",
+          "dependsOn": [
+            "mat-math-practicum-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-math:r1:nbm6041"
+          ],
+          "evidenceRequirements": [
+            "Verified first-placement log and at least two observed lessons meeting a B-level teaching rubric.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 200,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-math-teaching-ii-complete",
+          "dependsOn": [
+            "mat-math-teaching-i-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-math:r1:nbm6042"
+          ],
+          "evidenceRequirements": [
+            "Verified second-placement log, distinct placement context and final teaching assessment.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 200,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-math-capstone-complete",
+          "dependsOn": [
+            "mat-math-teaching-ii-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-math:r1:nbm6991"
+          ],
+          "evidenceRequirements": [
+            "Written inquiry portfolio and oral defense reviewed by a two-person panel: one reviewed Faculty supervisor and one independently qualified subject/clinical educator.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:mat-math:r1:nbm6001",
+          "nb135:mat-math:r1:nbm6002",
+          "nb135:mat-math:r1:nbm6011"
+        ],
+        [
+          "nb135:mat-math:r1:nbm6003",
+          "nb135:mat-math:r1:nbm6004",
+          "nb135:mat-math:r1:nbm6012",
+          "nb135:mat-math:r1:nbm6031"
+        ],
+        [
+          "nb135:mat-math:r1:nbm6101",
+          "nb135:mat-math:r1:nbm6041"
+        ],
+        [
+          "nb135:mat-math:r1:nbm6042",
+          "nb135:mat-math:r1:nbm6991"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "subject-preparation",
+            "description": "BA/BS Mathematics or another bachelor degree with at least 30 reviewed Mathematics credits; calculus sequence and logic/discrete mathematics preparation; cumulative GPA at least 3.0.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed with current supporting context"
+          },
+          {
+            "id": "references",
+            "description": "Two recommendations, including at least one academic reference.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "purpose-statement",
+            "description": "Written statement on equitable subject teaching and academic goals.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "content-review-note",
+            "description": "Northbridge content review additionally verifies algebraic reasoning and proof preparation; deficiencies must be completed before degree-candidate admission, not waived or counted as graduate credit.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [],
+        "testRequirements": [
+          {
+            "id": "GRE",
+            "required": false,
+            "rule": "No GRE required.",
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G01-G18 review-based standing; no automatic dismissal, account restriction, enrollment removal or degree award.",
+        "residencyExplanation": "At least 36 resident degree credits; all clinical placements and capstone work must be resident. Transfer/equivalency remains person-specific, B minimum and five-year limit, maximum six degree credits.",
+        "programOverrides": [
+          {
+            "courseKey": "NBM6031",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBM6041",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBM6042",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBM6991",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MAT-MATH",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 8,
+    "name": "Adolescence Education: Mathematics, M.A.T.",
+    "sourceId": "nb135:mat-math:r1:northbridge-design",
+    "sourceHash": "3e1cb470c126d328d8b4f2dffbc06c906b9a2400a4dccc5ec9052bf5f721b62c"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6001",
+        "dept_ID": 8,
+        "course_Name": "Adolescent Development and Equitable Mathematics Learning",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6001. Critically evaluates adolescent development, identity, motivation and equitable participation through mathematics classroom cases. Candidates design developmentally responsive learning environments and justify decisions using educational research.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6001",
+        "relational_Course_ID": "NBM6001",
+        "course_Code": "NBM6001",
+        "title": "Adolescent Development and Equitable Mathematics Learning",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6002",
+        "dept_ID": 8,
+        "course_Name": "Inclusive Secondary Mathematics Curriculum",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6002. Designs standards-aligned mathematics learning for students with disabilities and multilingual learners. Candidates analyze accessibility, differentiation and collaborative planning without assuming a professional teaching endorsement.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6002",
+        "relational_Course_ID": "NBM6002",
+        "course_Code": "NBM6002",
+        "title": "Inclusive Secondary Mathematics Curriculum",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6003",
+        "dept_ID": 8,
+        "course_Name": "Assessment and Classroom Inquiry in Mathematics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6003. Develops valid formative and summative assessments of mathematics reasoning. Candidates analyze student work, measurement limitations and feedback, then revise an instructional inquiry plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6003",
+        "relational_Course_ID": "NBM6003",
+        "course_Code": "NBM6003",
+        "title": "Assessment and Classroom Inquiry in Mathematics",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-math:r1:nbm6001",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6004",
+        "dept_ID": 8,
+        "course_Name": "Educational Research and Ethics for Mathematics Teachers",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6004. Uses qualitative and quantitative classroom inquiry to evaluate mathematics pedagogy. Candidates prepare an ethical research design, data-management plan and practitioner literature review; participant research requires independent permission.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6004",
+        "relational_Course_ID": "NBM6004",
+        "course_Code": "NBM6004",
+        "title": "Educational Research and Ethics for Mathematics Teachers",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-math:r1:nbm6001",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6011",
+        "dept_ID": 8,
+        "course_Name": "Mathematical Reasoning, Algebra and Proof for Educators",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6011. Graduate disciplinary study connects advanced mathematics concepts, scholarly evidence and disciplinary ways of knowing to secondary teaching. Assessment requires a research-informed explanatory model and teaching application.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6011",
+        "relational_Course_ID": "NBM6011",
+        "course_Code": "NBM6011",
+        "title": "Mathematical Reasoning, Algebra and Proof for Educators",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6012",
+        "dept_ID": 8,
+        "course_Name": "Geometry, Modeling and Data Analysis for Educators",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6012. Extends the preceding disciplinary foundation through advanced mathematics analysis, authentic evidence and competing explanations. Candidates produce a subject-specific curriculum study and defend its scholarly accuracy.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6012",
+        "relational_Course_ID": "NBM6012",
+        "course_Code": "NBM6012",
+        "title": "Geometry, Modeling and Data Analysis for Educators",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-math:r1:nbm6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6101",
+        "dept_ID": 8,
+        "course_Name": "Discrete Mathematics and Computational Inquiry",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6101. Advanced elective investigates discrete mathematics and computational inquiry through current scholarship, original disciplinary analysis and a secondary-school learning design. It is an alternative content specialization, not an extra graduation requirement.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6101",
+        "relational_Course_ID": "NBM6101",
+        "course_Code": "NBM6101",
+        "title": "Discrete Mathematics and Computational Inquiry",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-math:r1:nbm6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6102",
+        "dept_ID": 8,
+        "course_Name": "Advanced Functions and Mathematical Modeling",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6102. Advanced elective investigates advanced functions and mathematical modeling through scholarly sources and community-connected inquiry. Candidates produce a rigorous disciplinary project and evidence-based instructional adaptation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6102",
+        "relational_Course_ID": "NBM6102",
+        "course_Code": "NBM6102",
+        "title": "Advanced Functions and Mathematical Modeling",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-math:r1:nbm6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6031",
+        "dept_ID": 8,
+        "course_Name": "Supervised Secondary Mathematics Practicum",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6031. Completes at least 100 documented hours of supervised observation, planning and supported mathematics instruction. A qualified placement mentor and reviewed Faculty supervisor assess a reflective portfolio; the course alone does not certify placement hours.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6031",
+        "relational_Course_ID": "NBM6031",
+        "course_Code": "NBM6031",
+        "title": "Supervised Secondary Mathematics Practicum",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6001",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6002",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6011",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-math-clinical-clearance"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6003",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6004",
+              "minimumPoints": 2.0
+            }
+          ]
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6041",
+        "dept_ID": 8,
+        "course_Name": "Supervised Mathematics Student Teaching I",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6041. Completes at least 200 documented supervised teaching hours in a first approved secondary mathematics placement, including two formally observed lessons, assessment analysis and mentor feedback. Minimum final grade B.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6041",
+        "relational_Course_ID": "NBM6041",
+        "course_Code": "NBM6041",
+        "title": "Supervised Mathematics Student Teaching I",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6031",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6003",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6012",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-math-practicum-complete"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6042",
+        "dept_ID": 8,
+        "course_Name": "Supervised Mathematics Student Teaching II",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBM6042. Completes at least 200 additional documented hours in a second approved secondary mathematics placement, with increased instructional responsibility and a second age/grade setting. Minimum final grade B; no automatic professional certification follows.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6042",
+        "relational_Course_ID": "NBM6042",
+        "course_Code": "NBM6042",
+        "title": "Supervised Mathematics Student Teaching II",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6041",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-math-teaching-i-complete"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBM6991",
+        "dept_ID": 8,
+        "course_Name": "Mathematics Teaching Inquiry Capstone",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed NBM6991. Synthesizes disciplinary preparation and supervised teaching into a mathematics inquiry portfolio, de-identified evidence analysis and oral defense. Two independently qualified reviewers assess the work; completion approval follows the course grade and all clinical evidence.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-math:r1:nbm6991",
+        "relational_Course_ID": "NBM6991",
+        "course_Code": "NBM6991",
+        "title": "Mathematics Teaching Inquiry Capstone",
+        "credits": 2,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-math:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6004",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-math:r1:nbm6041",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-math:r1:nbm6042",
+          "minimumPoints": 2.0
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Required"
+    }
+  ]
+}

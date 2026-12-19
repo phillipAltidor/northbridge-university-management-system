@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "kind": "computing-source-review-only",
+  "academicActivationAllowed": false,
+  "ownerDirection": "Northbridge-specific Computer Science curricula proposed for approval; no Data Science substitution",
+  "legacyMajorId": 1,
+  "officialComputerScienceMastersEstablished": false,
+  "officialComputerSciencePhDEstablished": false,
+  "officialRelatedProgram": {
+    "name": "Data Science",
+    "award": "MS",
+    "department": "Mathematics, Computer & Information Science",
+    "currentPageCredits": 36,
+    "edition2026Verified": false,
+    "currentWebCurriculum": "7 core plus5 culminating courses;12 total; no elective pool listed",
+    "historicalEdition": "2020-2022",
+    "historicalApplicabilityToOriginalStudentsApproved": false
+  },
+  "sources": [
+    {
+      "id": "program",
+      "url": "https://www.oldwestbury.edu/programs-courses/data-science-masters-degree",
+      "finalURL": "https://www.oldwestbury.edu/programs-courses/data-science-masters-degree",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "program.html",
+      "sha256": "564d44ece540674d31e77e29378adc72b025ef7b36ad281d59a3ff8b64e69188",
+      "editionVerified": false
+    },
+    {
+      "id": "admissions",
+      "url": "https://www.oldwestbury.edu/programs-courses/data-science-ms/admissions-requirements",
+      "finalURL": "https://www.oldwestbury.edu/programs-courses/data-science-ms/admissions-requirements",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "admissions.html",
+      "sha256": "4ac6178cf2d370a05d4b963440db3a08df8cace46dbb1bc143d1d1f24c93df1d",
+      "editionVerified": false
+    },
+    {
+      "id": "department",
+      "url": "https://www.oldwestbury.edu/school-arts-and-sciences/mathematics-computer-information-science",
+      "finalURL": "https://www.oldwestbury.edu/school-arts-and-sciences/mathematics-computer-information-science",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "department.html",
+      "sha256": "d197afbf01c7e09c9aa026dd64f628277c9897766455109dd9c8f94bfc0fac72",
+      "editionVerified": false
+    },
+    {
+      "id": "advising",
+      "url": "https://www.oldwestbury.edu/school-arts-and-sciences/mathematics-computer-information-science/advising-resources-current-0",
+      "finalURL": "https://www.oldwestbury.edu/school-arts-and-sciences/mathematics-computer-information-science/advising-resources-current-0",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "advising.html",
+      "sha256": "ba18461b1ceb7b4326beca106099916d7a36f623c5688ef04e1625e4660e292a",
+      "editionVerified": false
+    },
+    {
+      "id": "offerings",
+      "url": "https://www.oldwestbury.edu/degrees-programs",
+      "finalURL": "https://www.oldwestbury.edu/degrees-programs",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "offerings.html",
+      "sha256": "f5d9428e2ce86e7cf8de218fb7099622a7e839ff4129ff62d67aeedb1938c4ca",
+      "editionVerified": false
+    },
+    {
+      "id": "catalog-index",
+      "url": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+      "finalURL": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "catalog-index.html",
+      "sha256": "5d48468328f21bb02df200be50605f7dfc4e567a6c2f5e32d4705f55113ffefd",
+      "editionVerified": false
+    },
+    {
+      "id": "catalog-2026",
+      "url": "https://catalog.oldwestbury.edu/index.php?catoid=20",
+      "retrieved": "2026-11-21",
+      "status": "unavailable",
+      "error": "URLError"
+    },
+    {
+      "id": "historical-pdf",
+      "url": "https://www.oldwestbury.edu/sites/default/files/2021-06/graduate-catalog-2020-2022.pdf",
+      "finalURL": "https://www.oldwestbury.edu/sites/default/files/2021-06/graduate-catalog-2020-2022.pdf",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "historical-pdf.pdf",
+      "sha256": "3e9219c76d5404bdfc6bb9b59b624fa8a9f401ec23ada54f891697ab3dec1251",
+      "editionVerified": false
+    },
+    {
+      "id": "advising-pdf",
+      "url": "https://www.oldwestbury.edu/sites/default/files/2024-10/MSDS%20Advising%20Sheet.pdf",
+      "finalURL": "https://www.oldwestbury.edu/sites/default/files/2024-10/MSDS%20Advising%20Sheet.pdf",
+      "retrieved": "2026-11-21",
+      "httpStatus": 200,
+      "file": "advising-pdf.pdf",
+      "sha256": "5f9944e104671388b3c2cd476aaee67289c965f8f52ae1dba935e8595bfcb264",
+      "editionVerified": false
+    }
+  ],
+  "conflicts": [
+    {
+      "kind": "edition",
+      "detail": "Current program curriculum link uses catoid9; official2026 index uses catoid20 and was inaccessible. Do not infer editions."
+    },
+    {
+      "kind": "sequence",
+      "detail": "Advising sample labels CS6120 as Data Analytics I; requirement list distinguishes CS6110/CS6120. Sample is not offering authority."
+    },
+    {
+      "kind": "grade-scale",
+      "detail": "Historical catalog lists B+=3.5 and C+=2.5; approved Northbridge G01 uses3.3/2.3. Preserve project policy and distinguish authorities."
+    },
+    {
+      "kind": "residency",
+      "detail": "Advising worksheet24 credits; historical general rule30 except program variation. No automatic selection for Computer Science."
+    },
+    {
+      "kind": "doctoral",
+      "detail": "No standalone Computer Science PhD definition established in reviewed official offerings; Northbridge-specific approval required."
+    }
+  ],
+  "officialToLegacyCourseMappings": [],
+  "bindingAuthority": null
+}

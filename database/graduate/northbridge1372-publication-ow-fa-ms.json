@@ -1,0 +1,1139 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 11,
+  "departmentRecordHash": "c93b7ae92bcd589f2ad4ee2a8d1aaa01d65742b9467d26f7cbae48a11f6a9705",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:fa-ms:r2:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "OW-FA-MS-northbridge136-design",
+          "sha256": "844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54",
+          "pageHashes": {
+            "1": "844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-10",
+          "sha256": "ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:fa-ms:r2:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:fa-ms:r2:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:fa-ms:r2",
+    "program_Code": "OW-FA-MS",
+    "program_Name": "Forensic Accounting, M.S.",
+    "award": "MS",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:fa-ms:r2:northbridge-design",
+    "policy_Key": "nb135:fa-ms:r2:g01-g18",
+    "requirements_JSON": {
+      "credits": 30,
+      "required": [
+        "nb135:fa-ms:r2:bu7555",
+        "nb135:fa-ms:r2:bu7556",
+        "nb135:fa-ms:r2:bu7560",
+        "nb135:fa-ms:r2:bu7562",
+        "nb135:fa-ms:r2:bu7563",
+        "nb135:fa-ms:r2:bu7565",
+        "nb135:fa-ms:r2:bu7566",
+        "nb135:fa-ms:r2:bu7567",
+        "nb135:fa-ms:r2:bu7591"
+      ],
+      "electives": [
+        {
+          "id": "approved-forensic-elective",
+          "count": 1,
+          "courses": [
+            "nb135:fa-ms:r2:bu7561",
+            "nb135:fa-ms:r2:bu7564",
+            "nb135:fa-ms:r2:bu7568",
+            "nb135:fa-ms:r2:bu7576"
+          ]
+        }
+      ],
+      "residentCredits": 24,
+      "residentOnlyCourseKeys": [
+        "nb135:fa-ms:r2:bu7591"
+      ],
+      "milestones": [
+        "fa-research-proposal",
+        "fa-research-complete"
+      ],
+      "researchRequirements": [],
+      "capstone": {
+        "courseKey": "nb135:fa-ms:r2:bu7591",
+        "evidence": "fa-research-complete"
+      },
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:fa-ms:r2:bu7555": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7556": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7560": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7562": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7563": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7565": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7566": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7567": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7591": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7561": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7564": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7568": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7576": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:fa-ms:r2",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "fa-tax-foundation",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Exact person-specific federal taxation preparation review required only when BU7576 is selected"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": false,
+          "provenance": "northbridge-designed",
+          "appliesWhenSelectedCourses": [
+            "nb135:fa-ms:r2:bu7576"
+          ]
+        },
+        {
+          "code": "fa-research-proposal",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:fa-ms:r2:bu7555",
+            "nb135:fa-ms:r2:bu7556",
+            "nb135:fa-ms:r2:bu7560",
+            "nb135:fa-ms:r2:bu7562",
+            "nb135:fa-ms:r2:bu7563",
+            "nb135:fa-ms:r2:bu7565",
+            "nb135:fa-ms:r2:bu7566",
+            "nb135:fa-ms:r2:bu7567"
+          ],
+          "evidenceRequirements": [
+            "Approved forensic research proposal, lawful evidence access, methodology, resident supervisor and source-bound Faculty recommendation"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "fa-research-complete",
+          "dependsOn": [
+            "fa-research-proposal"
+          ],
+          "requiredCourses": [
+            "nb135:fa-ms:r2:bu7591"
+          ],
+          "evidenceRequirements": [
+            "Documented progress, defended final report, evidence handling review and authorized approval"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "nb135-shared-bu7556-entry",
+          "requiredCourses": [],
+          "dependsOn": [],
+          "evidenceRequirements": [
+            "Exact person, programme and immutable shared-course-version review before registration.",
+            "Every preserved programme-specific prior course must be completed with its original minimum grade; original admission/preparation authority remains required.",
+            "Faculty recommendation and authorized Write Admin review; no automatic permission from a shared code or another programme."
+          ],
+          "priorCourseGraph": {
+            "type": "none",
+            "provenance": "northbridge-designed",
+            "meaning": "Explicit Northbridge design: no additional graduate-course prerequisite beyond the reviewed admission packet."
+          },
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "scope": "programme-specific-evidence-for-shared-course-entry",
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "nb135-shared-bu7560-entry",
+          "requiredCourses": [],
+          "dependsOn": [],
+          "evidenceRequirements": [
+            "Exact person, programme and immutable shared-course-version review before registration.",
+            "Every preserved programme-specific prior course must be completed with its original minimum grade; original admission/preparation authority remains required.",
+            "Faculty recommendation and authorized Write Admin review; no automatic permission from a shared code or another programme."
+          ],
+          "priorCourseGraph": {
+            "type": "none",
+            "provenance": "northbridge-designed",
+            "meaning": "Explicit Northbridge design: no additional graduate-course prerequisite beyond the reviewed admission packet."
+          },
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "scope": "programme-specific-evidence-for-shared-course-entry",
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "nb135-shared-bu7576-entry",
+          "requiredCourses": [
+            "nb135:fa-ms:r2:bu7560"
+          ],
+          "dependsOn": [
+            "fa-tax-foundation"
+          ],
+          "evidenceRequirements": [
+            "Exact person, programme and immutable shared-course-version review before registration.",
+            "Every preserved programme-specific prior course must be completed with its original minimum grade; original admission/preparation authority remains required.",
+            "Faculty recommendation and authorized Write Admin review; no automatic permission from a shared code or another programme."
+          ],
+          "priorCourseGraph": {
+            "type": "all",
+            "items": [
+              {
+                "type": "course",
+                "courseKey": "BU7560",
+                "minimumPoints": 2,
+                "provenance": "northbridge-designed"
+              },
+              {
+                "type": "permission",
+                "code": "fa-tax-foundation",
+                "provenance": "northbridge-designed"
+              }
+            ],
+            "provenance": "northbridge-designed"
+          },
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "scope": "programme-specific-evidence-for-shared-course-entry",
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:fa-ms:r2:bu7555",
+          "nb135:fa-ms:r2:bu7556",
+          "nb135:fa-ms:r2:bu7560"
+        ],
+        [
+          "nb135:fa-ms:r2:bu7562",
+          "nb135:fa-ms:r2:bu7563",
+          "nb135:fa-ms:r2:bu7565",
+          "nb135:fa-ms:r2:bu7566",
+          "nb135:fa-ms:r2:bu7567"
+        ],
+        [
+          "nb135:fa-ms:r2:bu7561",
+          "nb135:fa-ms:r2:bu7591"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "reviewed-application",
+            "description": "Accredited bachelor degree, complete transcripts, statement of purpose, two recommendations including one academic recommendation, verified identity and a person-specific authorized admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "accounting-foundation",
+            "description": "Reviewed bachelor-level accounting preparation at C or better: financial and intermediate accounting, cost accounting, federal income tax, auditing, commercial law, statistics/quantitative methods, finance, macroeconomics and microeconomics. Any deficiency requires explicit foundation completion before the graduate admission packet; no automatic graduate equivalency.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed",
+            "noAutomaticEquivalency": true
+          },
+          {
+            "id": "tax-fraud-specialist-preparation",
+            "description": "For BU7576 selection, person-specific reviewed federal taxation preparation is required by the fa-tax-foundation permission; it is not a fabricated BU7570 graduate equivalency.",
+            "kind": "evidence",
+            "required": false,
+            "provenance": "northbridge-designed",
+            "noAutomaticEquivalency": true,
+            "appliesWhenSelectedCourses": [
+              "BU7576"
+            ]
+          }
+        ],
+        "testRequirements": [
+          {
+            "id": "gmat",
+            "required": false,
+            "rule": "GMAT optional under explicit Northbridge design; person-specific admission and foundation review remain mandatory.",
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G09 review-based probation/dismissal triggers; no automatic dismissal, enrollment deletion or degree award.",
+        "residencyExplanation": "At least 24 degree credits resident; capstone, thesis and clinical work must be resident. Maximum six individually approved transfer credits under G06.",
+        "programOverrides": []
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "OW-FA-MS",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 11,
+    "name": "Forensic Accounting, M.S.",
+    "sourceId": "nb135:fa-ms:r2:northbridge-design",
+    "sourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f"
+  },
+  "courses": [
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "1c218089bb495d19e3207c0d5621c88b4605e9d164dfe4731813d6070cc20bd5",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7555",
+        "dept_ID": 11,
+        "course_Name": "Accounting Information Systems",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7555",
+        "relational_Course_ID": "BU7555",
+        "course_Code": "BU7555",
+        "title": "Accounting Information Systems",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "0ec3aec19803a8cb0fafe03e7c662cd9fc181ed5db1352b0924200e521a66335",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7556",
+        "dept_ID": 11,
+        "course_Name": "Advanced Auditing and Assurance Services",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7556",
+        "relational_Course_ID": "BU7556",
+        "course_Code": "BU7556",
+        "title": "Advanced Auditing and Assurance Services",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "nb135-shared-bu7556-entry"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "89a876192c682b0a020b05cd6eba46ff3ff873cf32b357b8875c5c7049848c87",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7560",
+        "dept_ID": 11,
+        "course_Name": "Fraud Examination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7560",
+        "relational_Course_ID": "BU7560",
+        "course_Code": "BU7560",
+        "title": "Fraud Examination",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "nb135-shared-bu7560-entry"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "91e12174b1a041942ec53b2303115543c262e5c919f83ec71f1766887df4e1dc",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7562",
+        "dept_ID": 11,
+        "course_Name": "Business Valuation for Forensic Accountants",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7562",
+        "relational_Course_ID": "BU7562",
+        "course_Code": "BU7562",
+        "title": "Business Valuation for Forensic Accountants",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:fa-ms:r2:bu7560",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "de7d4ecc85eef720a7f0286d0ad089486c0a20c4bbd5d12ab3af0af6a65be668",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7563",
+        "dept_ID": 11,
+        "course_Name": "Fraudulent Financial Reporting",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7563",
+        "relational_Course_ID": "BU7563",
+        "course_Code": "BU7563",
+        "title": "Fraudulent Financial Reporting",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:fa-ms:r2:bu7560",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "977e1957a9057f689ee9c1f678182e800a62c823dd7951716fe822524d981938",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7565",
+        "dept_ID": 11,
+        "course_Name": "Forensic Interviewing, Fraud and the Law",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7565",
+        "relational_Course_ID": "BU7565",
+        "course_Code": "BU7565",
+        "title": "Forensic Interviewing, Fraud and the Law",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:fa-ms:r2:bu7560",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "e029515fa58349be09883fc7657ddde5743ad274484e1a1bc8781c7be04483e9",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7566",
+        "dept_ID": 11,
+        "course_Name": "Criminology/White-Collar Crime",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7566",
+        "relational_Course_ID": "BU7566",
+        "course_Code": "BU7566",
+        "title": "Criminology/White-Collar Crime",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:fa-ms:r2:bu7560",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "7bd421e0aa99c31b792000b20e8660f9e612db61d77d4a39426b193b03f7219b",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7567",
+        "dept_ID": 11,
+        "course_Name": "Computer Forensics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7567",
+        "relational_Course_ID": "BU7567",
+        "course_Code": "BU7567",
+        "title": "Computer Forensics",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7555",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7560",
+              "minimumPoints": 2.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "9eb8c5dcb1f1acfa01252d1f5ebe7a3d1cd587301ca408487baa833a9eab43c8",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7591",
+        "dept_ID": 11,
+        "course_Name": "Forensic & Accounting Research",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7591",
+        "relational_Course_ID": "BU7591",
+        "course_Code": "BU7591",
+        "title": "Forensic & Accounting Research",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7555",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7556",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7560",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7562",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7563",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7565",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7566",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:fa-ms:r2:bu7567",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "fa-research-proposal"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "2e68c865b2a623cc5f55951d9b1ea030f81f12864e809d229c3f35c1474d6703",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7561",
+        "dept_ID": 11,
+        "course_Name": "Case Studies in Forensic Accounting",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7561",
+        "relational_Course_ID": "BU7561",
+        "course_Code": "BU7561",
+        "title": "Case Studies in Forensic Accounting",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:fa-ms:r2:bu7560",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "4a6ed8e6ad6f9066e44c8b019d36a373af45ad33d29df240d24127eaaa8dd4ba",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7564",
+        "dept_ID": 11,
+        "course_Name": "Special Topics in Fraud Examination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7564",
+        "relational_Course_ID": "BU7564",
+        "course_Code": "BU7564",
+        "title": "Special Topics in Fraud Examination",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:fa-ms:r2:bu7560",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "0b58519e97246018ca9ad1944e8d4243a564e5125e693ca13d592f734f6bbc08",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7568",
+        "dept_ID": 11,
+        "course_Name": "Forensic Document Examination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7568",
+        "relational_Course_ID": "BU7568",
+        "course_Code": "BU7568",
+        "title": "Forensic Document Examination",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:fa-ms:r2:bu7560",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "approvedPhysicalHash": "f82907d661c0a187c8780175e4dae4875c8955ec460085ec548eef6b6ec17451",
+      "approvedPhysicalDepartment": 11,
+      "physical": {
+        "course_ID": "BU7576",
+        "dept_ID": 11,
+        "course_Name": "Specialized Topics: Tax Fraud",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "versionAction": "create-new",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7576",
+        "relational_Course_ID": "BU7576",
+        "course_Code": "BU7576",
+        "title": "Specialized Topics: Tax Fraud",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "nb135-shared-bu7576-entry"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    }
+  ]
+}

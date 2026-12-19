@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "kind": "northbridge-computer-science-proposal",
+  "status": "owner-review-required",
+  "executable": false,
+  "academicActivationAllowed": false,
+  "sourceAuthority": "Northbridge project proposal, NOT official Old Westbury Computer Science curriculum",
+  "programs": [
+    {
+      "proposedCode": "NB-MS-CS",
+      "degreeLevel": "Masters",
+      "proposedName": "Computer Science, M.S.",
+      "departmentProposal": 1,
+      "departmentApproval": null,
+      "creditsProposal": 32,
+      "allListedRequiredProposal": true,
+      "electiveCreditsProposal": 0,
+      "courseGrid": [
+        {
+          "physicalCourseId": "CS1501",
+          "title": "Advanced Algorithms",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1502",
+          "title": "Distributed Systems",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1503",
+          "title": "Machine Learning",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1504",
+          "title": "Advanced Cybersecurity",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1505",
+          "title": "Advanced Database Research",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1506",
+          "title": "Software Architecture",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-MS-P1",
+          "title": "Computer Science Project I",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-MS-P2",
+          "title": "Computer Science Project II",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        }
+      ],
+      "effectiveTerm": null,
+      "versionKey": null,
+      "versionHash": null,
+      "legacyTransitionApproval": null,
+      "legacyStudentBindings": [],
+      "residencyProposal": 26,
+      "residencyAuthority": "G07 derived minimum if32credit MS approved; doctoral54 separately proposed, not active",
+      "completionProposal": [
+        "two resident supervised project courses and approved completion evidence"
+      ],
+      "completionAuthoritiesApproved": false,
+      "policyFramework": "approved G01-G18; no new approved values",
+      "minimumCoursePoints": 2,
+      "minimumCareerAndDegreeGpa": 3,
+      "prerequisiteCorequisiteGraphsApproved": false,
+      "courseGridApproval": null
+    },
+    {
+      "proposedCode": "NB-PHD-CS",
+      "degreeLevel": "PhD",
+      "proposedName": "Computer Science, Ph.D.",
+      "departmentProposal": 1,
+      "departmentApproval": null,
+      "creditsProposal": 72,
+      "allListedRequiredProposal": true,
+      "electiveCreditsProposal": 0,
+      "courseGrid": [
+        {
+          "physicalCourseId": "CS1501",
+          "title": "Advanced Algorithms",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1502",
+          "title": "Distributed Systems",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1503",
+          "title": "Machine Learning",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1504",
+          "title": "Advanced Cybersecurity",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1505",
+          "title": "Advanced Database Research",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "physicalCourseId": "CS1506",
+          "title": "Software Architecture",
+          "credits": 4,
+          "identityStatus": "recorded legacy fact; graduate version/applicability approval pending",
+          "prerequisites": null,
+          "corequisites": null,
+          "equivalencyApproved": false
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-RM",
+          "title": "Computing Research Methods",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-TA",
+          "title": "Advanced Computing Theory",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-RS",
+          "title": "Computing Research Seminar",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R1",
+          "title": "Doctoral Research Unit 1",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R2",
+          "title": "Doctoral Research Unit 2",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R3",
+          "title": "Doctoral Research Unit 3",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R4",
+          "title": "Doctoral Research Unit 4",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R5",
+          "title": "Doctoral Research Unit 5",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R6",
+          "title": "Doctoral Research Unit 6",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R7",
+          "title": "Dissertation Research Unit 1",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R8",
+          "title": "Dissertation Research Unit 2",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        },
+        {
+          "proposedSymbol": "PROPOSED-CS-PHD-R9",
+          "title": "Dissertation Research Unit 3",
+          "credits": 4,
+          "identityStatus": "proposal only; physical identity absent/not allocated",
+          "prerequisites": null,
+          "corequisites": null
+        }
+      ],
+      "effectiveTerm": null,
+      "versionKey": null,
+      "versionHash": null,
+      "legacyTransitionApproval": null,
+      "legacyStudentBindings": [],
+      "residencyProposal": 54,
+      "residencyAuthority": "G07 derived minimum if32credit MS approved; doctoral54 separately proposed, not active",
+      "completionProposal": [
+        "qualifying examination",
+        "reviewed committee and proposal",
+        "research approvals",
+        "dissertation",
+        "defense",
+        "deposit"
+      ],
+      "completionAuthoritiesApproved": false,
+      "policyFramework": "approved G01-G18; no new approved values",
+      "minimumCoursePoints": 3,
+      "minimumCareerAndDegreeGpa": 3,
+      "prerequisiteCorequisiteGraphsApproved": false,
+      "courseGridApproval": null
+    }
+  ],
+  "originalStudentsChanged": 0
+}

@@ -1,0 +1,1200 @@
+{
+  "version": 1,
+  "kind": "review-only-forensic-rule-evidence",
+  "baseline": "_120/5d1ec59",
+  "status": "owner-review-required",
+  "academicActivationAllowed": false,
+  "programVersion": "nb-fa-ms:2026-2027:project-r1",
+  "programHash": "bbb707217d96ded7888b10d93f3b87bd7a1af552ffe3697aaba122b589aee6f2",
+  "departmentId": 11,
+  "graduateParentId": 113,
+  "identityKey": "b773e8646d065d167a06f2690b2962f0b656028652d14ef10f16fc3da915541b",
+  "firstTerm": 4054,
+  "rulesImportedIntoDatabase": false,
+  "courses": [
+    {
+      "physicalCourseId": "BU7555",
+      "title": "Accounting Information Systems",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7555:2026-2027:project-r1",
+      "courseVersionHash": "6fe1e3fb91dd5fde618acc563a388f8dbb2577a567f43c6a7e4f10c12e4dac15",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7555-202702-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20914",
+          "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+          "term": "202702",
+          "sourceCRN": "20914",
+          "statementAvailable": false,
+          "noInformationIsNotNone": true
+        },
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [
+            "BU4510"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 81,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 81
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7555-202702-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=20914",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202702",
+          "sourceCRN": "20914",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7556",
+      "title": "Advanced Auditing and Assurance Services",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7556:2026-2027:project-r1",
+      "courseVersionHash": "b9b5e8cdbb937cc7a3a953f69c05d2b5869b9cb7d5cee5d952c922f9e33fb6e9",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7556-202702-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21179",
+          "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+          "term": "202702",
+          "sourceCRN": "21179",
+          "statementAvailable": false,
+          "noInformationIsNotNone": true
+        },
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [
+            "BU5550"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 81,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 81
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7556-202702-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21179",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202702",
+          "sourceCRN": "21179",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7560",
+      "title": "Fraud Examination",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7560:2026-2027:project-r1",
+      "courseVersionHash": "f22ad1d25030b3f68d9dc59789fbb4a7d3da0e79bcac50d44b472aa06dd63f32",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7560-202702-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20915",
+          "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+          "term": "202702",
+          "sourceCRN": "20915",
+          "statementAvailable": false,
+          "noInformationIsNotNone": true
+        },
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [
+            "BU5550"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 81,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 81
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7560-202702-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=20915",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202702",
+          "sourceCRN": "20915",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7561",
+      "title": "Case Studies in Forensic Accounting",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7561:2026-2027:project-r1",
+      "courseVersionHash": "f6031509734a06ff281c59bf8968b3e5201f6f8e5f2d5024ff00a1a8f8ce8579",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Partial",
+        "currentSectionEvidence": {
+          "sourceId": "BU7561-202702-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21123",
+          "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+          "term": "202702",
+          "sourceCRN": "21123",
+          "statementAvailable": true,
+          "noInformationIsNotNone": false
+        },
+        "termSupportedCandidate": {
+          "codes": [
+            "BU7560"
+          ],
+          "operator": "all",
+          "minimumLetter": "C",
+          "northbridgeMinimumPointsIfApproved": 2.0,
+          "scope": "observed official section; Northbridge project adoption not approved"
+        },
+        "historicalCandidate": {
+          "codes": [
+            "BU7560"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 81,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 82
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7561-202702-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21123",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202702",
+          "sourceCRN": "21123",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7562",
+      "title": "Business Valuation for Forensic Accountants",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7562:2026-2027:project-r1",
+      "courseVersionHash": "a558d9b25e45a7723625ad642fa0b650d054a6b9bc4b158406b69e4abdae2deb",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Partial",
+        "currentSectionEvidence": {
+          "sourceId": "BU7562-202702-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21079",
+          "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+          "term": "202702",
+          "sourceCRN": "21079",
+          "statementAvailable": true,
+          "noInformationIsNotNone": false
+        },
+        "termSupportedCandidate": {
+          "codes": [
+            "BU7560"
+          ],
+          "operator": "all",
+          "minimumLetter": "C",
+          "northbridgeMinimumPointsIfApproved": 2.0,
+          "scope": "observed official section; Northbridge project adoption not approved"
+        },
+        "historicalCandidate": {
+          "codes": [
+            "BU7560"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 82,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 82
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7562-202702-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21079",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202702",
+          "sourceCRN": "21079",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7563",
+      "title": "Fraudulent Financial Reporting",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7563:2026-2027:project-r1",
+      "courseVersionHash": "0191f58c83f54dd26a0baefdccf1af019465420d08a57d5c493e6d892a8b7c16",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Partial",
+        "currentSectionEvidence": {
+          "sourceId": "BU7563-202702-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21326",
+          "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+          "term": "202702",
+          "sourceCRN": "21326",
+          "statementAvailable": true,
+          "noInformationIsNotNone": false
+        },
+        "termSupportedCandidate": {
+          "codes": [
+            "BU7560"
+          ],
+          "operator": "all",
+          "minimumLetter": "C",
+          "northbridgeMinimumPointsIfApproved": 2.0,
+          "scope": "observed official section; Northbridge project adoption not approved"
+        },
+        "historicalCandidate": {
+          "codes": [
+            "BU7560"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 82,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 82
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7563-202702-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21326",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202702",
+          "sourceCRN": "21326",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7564",
+      "title": "Special Topics in Fraud Examination",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7564:2026-2027:project-r1",
+      "courseVersionHash": "3e366fdf5eaee05e22cd6cfee436d622958ddb0a2bd1392ca4be35e5f04c41bd",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [
+            "BU7560"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 82,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 82
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7565",
+      "title": "Forensic Interviewing, Fraud and the Law",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7565:2026-2027:project-r1",
+      "courseVersionHash": "d47c22c15b3c85da448f525cc4139e7427e5ca07e76804299658afc14df812d8",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [],
+          "explicitNone": true,
+          "equivalentsMentioned": false,
+          "minimumGrade": null,
+          "pageIndex": 82,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 82
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7566",
+      "title": "Criminology/White-Collar Crime",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7566:2026-2027:project-r1",
+      "courseVersionHash": "3043a26448be922cd3c16011f681d1ddf5b2fc2fd0f079b2612eaacb99725d24",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7566-202609-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91779",
+          "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+          "term": "202609",
+          "sourceCRN": "91779",
+          "statementAvailable": false,
+          "noInformationIsNotNone": true
+        },
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [],
+          "explicitNone": true,
+          "equivalentsMentioned": false,
+          "minimumGrade": null,
+          "pageIndex": 82,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 82
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7566-202609-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202609&courseReferenceNumber=91779",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202609",
+          "sourceCRN": "91779",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7567",
+      "title": "Computer Forensics",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7567:2026-2027:project-r1",
+      "courseVersionHash": "f97d83cbd3fa57f2e121017825e2070261ff7fa0cd1e721e214142b4a27ee4ab",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Partial",
+        "currentSectionEvidence": {
+          "sourceId": "BU7567-202702-prerequisite",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21080",
+          "sha256": "a59252e23275cce3572104cc5b5e25031223b455590ef02015ba793bafe151cd",
+          "term": "202702",
+          "sourceCRN": "21080",
+          "statementAvailable": true,
+          "noInformationIsNotNone": false
+        },
+        "termSupportedCandidate": {
+          "codes": [
+            "BU7555",
+            "BU7560"
+          ],
+          "operator": "all",
+          "minimumLetter": "C",
+          "northbridgeMinimumPointsIfApproved": 2.0,
+          "scope": "observed official section; Northbridge project adoption not approved"
+        },
+        "historicalCandidate": {
+          "codes": [
+            "BU7560",
+            "BU7555"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 82,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 83
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": {
+          "sourceId": "BU7567-202702-corequisites-observed",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21080",
+          "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+          "term": "202702",
+          "sourceCRN": "21080",
+          "responseMeans": "information unavailable; not an approved none"
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7568",
+      "title": "Forensic Document Examination",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7568:2026-2027:project-r1",
+      "courseVersionHash": "e442bfcb56359a49d5a92be435236b01987a1e353898e086c2a9d74bd7332701",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [
+            "BU7560",
+            "BU7565"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 83,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 83
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7576",
+      "title": "Specialized Topics: Tax Fraud",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7576:2026-2027:project-r1",
+      "courseVersionHash": "2a631326fffc63f54ce57f1b527b8e3cf73448f9f6e1733d6739230b1c51e729",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [
+            "BU7560",
+            "BU7570"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 83,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 83
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    },
+    {
+      "physicalCourseId": "BU7591",
+      "title": "Forensic & Accounting Research",
+      "departmentId": 11,
+      "degreeLevel": "Masters",
+      "courseVersion": "nb-fa-ms:BU7591:2026-2027:project-r1",
+      "courseVersionHash": "17b41727402e94796862d8087488062af7c2b3c68c6423e47ee099824235711a",
+      "programVersion": "nb-fa-ms:2026-2027:project-r1",
+      "firstTerm": 4054,
+      "lastTerm": null,
+      "identityStatus": "Verified",
+      "sourceEditionCertified": false,
+      "publishedPrerequisitesRemainNull": true,
+      "publishedCorequisitesRemainNull": true,
+      "prerequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "termSupportedCandidate": null,
+        "historicalCandidate": {
+          "codes": [
+            "BU7560",
+            "BU7562",
+            "BU7563",
+            "BU7565"
+          ],
+          "explicitNone": false,
+          "equivalentsMentioned": true,
+          "minimumGrade": null,
+          "pageIndex": 84,
+          "sourceId": "historical-catalog",
+          "edition": "2020-2022",
+          "applicableToSpring2027Verified": false,
+          "equivalencyApproved": false,
+          "rulePageIndex": 84
+        },
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "corequisite": {
+        "status": "Policy-Blocked",
+        "currentSectionEvidence": null,
+        "operationalGraph": null,
+        "activationApproved": false
+      },
+      "operationStatus": "Policy-Blocked"
+    }
+  ],
+  "sources": [
+    {
+      "id": "current-curriculum",
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+      "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "143f8ae26aacffa87d15611d368fcf14edb7e74c94989c41bfe80aa37f63f7c5",
+      "bytes": 49776,
+      "file": "current-curriculum.html",
+      "retrievedUTC": "2026-11-21T19:12:31.942482+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials"
+    },
+    {
+      "id": "current-admissions",
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/admissions-costs",
+      "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting/admissions-costs",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "e4a8552c61f271add79f0f5faee08b0308135ee55b6b6e046e3e13044fd820e0",
+      "bytes": 51078,
+      "file": "current-admissions.html",
+      "retrievedUTC": "2026-11-21T19:12:31.963484+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials"
+    },
+    {
+      "id": "general-admissions",
+      "url": "https://www.oldwestbury.edu/admissions/graduate-students",
+      "result": "200 https://www.oldwestbury.edu/admissions/graduate-students",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "0b08c1d5be805225498296511b6806317c432c63a8c676ca85db8f9368c3c35a",
+      "bytes": 79518,
+      "file": "general-admissions.html",
+      "retrievedUTC": "2026-11-21T19:12:31.963117+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials"
+    },
+    {
+      "id": "historical-catalog",
+      "url": "https://www.oldwestbury.edu/sites/default/files/2021-06/graduate-catalog-2020-2022.pdf",
+      "result": "200 https://www.oldwestbury.edu/sites/default/files/2021-06/graduate-catalog-2020-2022.pdf",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "3e9219c76d5404bdfc6bb9b59b624fa8a9f401ec23ada54f891697ab3dec1251",
+      "bytes": 1489289,
+      "file": "historical-catalog.pdf",
+      "retrievedUTC": "2026-11-21T19:12:32.359263+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials"
+    },
+    {
+      "id": "catalog-course-search-new-route",
+      "url": "http://catalog.oldwestbury.edu/search_advanced.php?catoid=20",
+      "result": "202 http://catalog.oldwestbury.edu/search_advanced.php?catoid=20",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "file": "catalog-course-search-new-route.html",
+      "retrievedUTC": "2026-11-21T19:12:32.152380+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials"
+    },
+    {
+      "id": "legacy-catalog-probe",
+      "url": "https://owsis.oldwestbury.edu/pls/prod/bwckctlg.p_disp_course_detail?cat_term_in=202702&subj_code_in=BU&crse_numb_in=7555",
+      "result": "404 https://owsis.oldwestbury.edu/pls/prod/bwckctlg.p_disp_course_detail?cat_term_in=202702&subj_code_in=BU&crse_numb_in=7555",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "270d2fb55aa801662897590a27ec1c152407fa36be1d6678c27fd8c1859239e4",
+      "bytes": 431,
+      "file": "legacy-catalog-probe.html",
+      "retrievedUTC": "2026-11-21T19:12:32.103128+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials"
+    },
+    {
+      "id": "BU7555-202702-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20914",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20914",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "bytes": 167,
+      "file": "BU7555-202702-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.329906+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7555",
+      "term": "202702",
+      "sourceCRN": "20914",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7555-202702-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=20914",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=20914",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7555-202702-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.452108+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7555",
+      "term": "202702",
+      "sourceCRN": "20914",
+      "kind": "corequisite"
+    },
+    {
+      "id": "BU7556-202702-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21179",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21179",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "bytes": 167,
+      "file": "BU7556-202702-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.483518+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7556",
+      "term": "202702",
+      "sourceCRN": "21179",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7556-202702-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21179",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21179",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7556-202702-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.634836+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7556",
+      "term": "202702",
+      "sourceCRN": "21179",
+      "kind": "corequisite"
+    },
+    {
+      "id": "BU7560-202702-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20915",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20915",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "bytes": 167,
+      "file": "BU7560-202702-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.590245+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7560",
+      "term": "202702",
+      "sourceCRN": "20915",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7560-202702-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=20915",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=20915",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7560-202702-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.623117+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7560",
+      "term": "202702",
+      "sourceCRN": "20915",
+      "kind": "corequisite"
+    },
+    {
+      "id": "BU7561-202702-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21123",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21123",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+      "bytes": 1168,
+      "file": "BU7561-202702-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.792275+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7561",
+      "term": "202702",
+      "sourceCRN": "21123",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7561-202702-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21123",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21123",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7561-202702-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.999081+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7561",
+      "term": "202702",
+      "sourceCRN": "21123",
+      "kind": "corequisite"
+    },
+    {
+      "id": "BU7566-202609-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91779",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91779",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "bytes": 167,
+      "file": "BU7566-202609-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.835554+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7566",
+      "term": "202609",
+      "sourceCRN": "91779",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7566-202609-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202609&courseReferenceNumber=91779",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202609&courseReferenceNumber=91779",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7566-202609-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:32.946570+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7566",
+      "term": "202609",
+      "sourceCRN": "91779",
+      "kind": "corequisite"
+    },
+    {
+      "id": "BU7562-202702-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21079",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21079",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+      "bytes": 1168,
+      "file": "BU7562-202702-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:33.072173+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7562",
+      "term": "202702",
+      "sourceCRN": "21079",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7562-202702-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21079",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21079",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7562-202702-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:33.322577+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7562",
+      "term": "202702",
+      "sourceCRN": "21079",
+      "kind": "corequisite"
+    },
+    {
+      "id": "BU7563-202702-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21326",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21326",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+      "bytes": 1168,
+      "file": "BU7563-202702-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:33.227155+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7563",
+      "term": "202702",
+      "sourceCRN": "21326",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7563-202702-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21326",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21326",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7563-202702-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:33.322801+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7563",
+      "term": "202702",
+      "sourceCRN": "21326",
+      "kind": "corequisite"
+    },
+    {
+      "id": "BU7567-202702-prerequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21080",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21080",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "a59252e23275cce3572104cc5b5e25031223b455590ef02015ba793bafe151cd",
+      "bytes": 1644,
+      "file": "BU7567-202702-prerequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:33.572737+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7567",
+      "term": "202702",
+      "sourceCRN": "21080",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "BU7567-202702-corequisite",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21080",
+      "result": "404 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionCorequisites?term=202702&courseReferenceNumber=21080",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "6257947950f3a7c16ce34f7ea095e4e8ebd8d05f13742bcb381786972d211c0e",
+      "bytes": 4954,
+      "file": "BU7567-202702-corequisite.html",
+      "retrievedUTC": "2026-11-21T19:12:33.572908+00:00",
+      "transport": "normal curl certificate validation, public GET, no retries or credentials",
+      "code": "BU7567",
+      "term": "202702",
+      "sourceCRN": "21080",
+      "kind": "corequisite"
+    },
+    {
+      "code": "BU7555",
+      "term": "202702",
+      "sourceCRN": "20914",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=20914",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=20914",
+      "exitCode": 0,
+      "file": "BU7555-202702-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:28.791700+00:00",
+      "id": "BU7555-202702-corequisites-observed"
+    },
+    {
+      "code": "BU7556",
+      "term": "202702",
+      "sourceCRN": "21179",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21179",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21179",
+      "exitCode": 0,
+      "file": "BU7556-202702-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:28.793260+00:00",
+      "id": "BU7556-202702-corequisites-observed"
+    },
+    {
+      "code": "BU7560",
+      "term": "202702",
+      "sourceCRN": "20915",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=20915",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=20915",
+      "exitCode": 0,
+      "file": "BU7560-202702-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:28.798723+00:00",
+      "id": "BU7560-202702-corequisites-observed"
+    },
+    {
+      "code": "BU7561",
+      "term": "202702",
+      "sourceCRN": "21123",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21123",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21123",
+      "exitCode": 0,
+      "file": "BU7561-202702-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:29.212149+00:00",
+      "id": "BU7561-202702-corequisites-observed"
+    },
+    {
+      "code": "BU7566",
+      "term": "202609",
+      "sourceCRN": "91779",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202609&courseReferenceNumber=91779",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202609&courseReferenceNumber=91779",
+      "exitCode": 0,
+      "file": "BU7566-202609-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:29.123285+00:00",
+      "id": "BU7566-202609-corequisites-observed"
+    },
+    {
+      "code": "BU7562",
+      "term": "202702",
+      "sourceCRN": "21079",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21079",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21079",
+      "exitCode": 0,
+      "file": "BU7562-202702-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:29.211844+00:00",
+      "id": "BU7562-202702-corequisites-observed"
+    },
+    {
+      "code": "BU7563",
+      "term": "202702",
+      "sourceCRN": "21326",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21326",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21326",
+      "exitCode": 0,
+      "file": "BU7563-202702-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:29.602728+00:00",
+      "id": "BU7563-202702-corequisites-observed"
+    },
+    {
+      "code": "BU7567",
+      "term": "202702",
+      "sourceCRN": "21080",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21080",
+      "result": "200 https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getCorequisites?term=202702&courseReferenceNumber=21080",
+      "exitCode": 0,
+      "file": "BU7567-202702-corequisites-observed.html",
+      "sha256": "7abc7a20dce1c661d2857dd4916526e929466b810dbf86c1380aa713cac3a6f2",
+      "text": "Corequisites No corequisite course information available.",
+      "routeEvidence": "banner-class-search.html#coReqs data-endpoint",
+      "retrievedUTC": "2026-11-21T19:17:29.602530+00:00",
+      "id": "BU7567-202702-corequisites-observed"
+    }
+  ],
+  "summary": {
+    "versionBindingsVerified": 13,
+    "termSupportedPrerequisitesPartial": 4,
+    "historicalOnlyPrerequisitesPolicyBlocked": 9,
+    "historicalStatementsReviewed": 13,
+    "newHistoricallyExplicitNone": 2,
+    "corequisitesPolicyBlocked": 13,
+    "corequisiteUnavailableResponses": 8,
+    "corequisiteWithoutApplicableSection": 5,
+    "springGraphsNewlyApproved": 0,
+    "operationalActivation": false
+  },
+  "newDependencies": {
+    "externalUndergraduateQualifications": [
+      "BU4510",
+      "BU5550"
+    ],
+    "additionalGraduateReference": "BU7570",
+    "additionalGraduateReferenceUsedBy": "BU7576",
+    "additionalGraduateIdentityApproved": false,
+    "additionalGraduatePhysicalCourseExists": false,
+    "legacyEquivalenciesApproved": false
+  },
+  "historicalCodeConflict": {
+    "curriculumTable": "BU7651",
+    "courseDescription": "BU7561",
+    "resolution": "Do not infer equivalence or change finalized BU7561; retain source discrepancy"
+  }
+}

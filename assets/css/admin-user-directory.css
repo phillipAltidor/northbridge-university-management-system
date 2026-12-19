@@ -1,0 +1,19 @@
+.portal-ui .content .users-directory-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+}
+.portal-ui .users-directory-filters .portal-field { flex: 1 1 170px; min-width: 0; }
+.portal-ui .users-directory-filters .users-search-field { flex: 2 1 260px; }
+.portal-ui .users-directory-filters :is(input,select) { width: 100%; min-width: 0; }
+.portal-ui .users-directory-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding-top: 28px; }
+.portal-ui .users-directory-filters [hidden] { display: none !important; }
+.users-directory-table { min-width: 960px; }
+.users-directory-email { min-width: 210px; overflow-wrap: anywhere; }
+.users-directory-departments { margin: 0; padding-left: 18px; }
+.users-directory-table td { vertical-align: top; }
+@media (max-width: 600px) {
+    .portal-ui .users-directory-filters .portal-field { flex-basis: 100%; }
+    .portal-ui .users-directory-actions { padding-top: 0; width: 100%; }
+}

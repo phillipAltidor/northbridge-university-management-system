@@ -1,0 +1,134 @@
+{
+  "baseline": "_55",
+  "unresolvedTerms": {
+    "BS2200": {
+      "202202": "unresolved-catalog-identity-or-credit-difference",
+      "202409": "unresolved-catalog-identity-or-credit-difference",
+      "202402": "unresolved-catalog-identity-or-credit-difference",
+      "202209": "unresolved-catalog-identity-or-credit-difference",
+      "202602": "unresolved-catalog-identity-or-credit-difference",
+      "202302": "unresolved-catalog-identity-or-credit-difference",
+      "202509": "unresolved-catalog-identity-or-credit-difference",
+      "202502": "unresolved-catalog-identity-or-credit-difference",
+      "202309": "unresolved-catalog-identity-or-credit-difference"
+    },
+    "MD1112": {
+      "202402": "unresolved-no-term-catalog-entry",
+      "202409": "unresolved-no-term-catalog-entry",
+      "202309": "unresolved-no-term-catalog-entry",
+      "202102": "unresolved-no-term-catalog-entry",
+      "202302": "unresolved-no-term-catalog-entry"
+    },
+    "PH3325": {
+      "202502": "unresolved-no-term-catalog-entry",
+      "202302": "unresolved-no-term-catalog-entry",
+      "202402": "unresolved-no-term-catalog-entry",
+      "202409": "unresolved-no-term-catalog-entry"
+    },
+    "VA3350": {
+      "202402": "unresolved-catalog-identity-or-credit-difference"
+    },
+    "MC3700": {
+      "202409": "unresolved-no-term-catalog-entry",
+      "202302": "unresolved-no-term-catalog-entry",
+      "202509": "unresolved-no-term-catalog-entry",
+      "202502": "unresolved-no-term-catalog-entry",
+      "202309": "unresolved-no-term-catalog-entry"
+    },
+    "MC4802": {
+      "202402": "unresolved-no-term-catalog-entry",
+      "202209": "unresolved-no-term-catalog-entry",
+      "202409": "unresolved-no-term-catalog-entry",
+      "202109": "unresolved-no-term-catalog-entry",
+      "202309": "unresolved-no-term-catalog-entry",
+      "202302": "unresolved-no-term-catalog-entry",
+      "202509": "unresolved-no-term-catalog-entry"
+    },
+    "MC4722": {
+      "202409": "unresolved-no-term-catalog-entry",
+      "202609": "unresolved-catalog-identity-or-credit-difference",
+      "202402": "unresolved-no-term-catalog-entry",
+      "202509": "unresolved-no-term-catalog-entry",
+      "202309": "unresolved-no-term-catalog-entry",
+      "202702": "unresolved-catalog-identity-or-credit-difference",
+      "202502": "unresolved-no-term-catalog-entry"
+    },
+    "PX3700": {
+      "202402": "unresolved-no-term-catalog-entry"
+    },
+    "BU5180": {
+      "202309": "unresolved-no-term-catalog-entry",
+      "202402": "unresolved-no-term-catalog-entry"
+    },
+    "MC3712": {
+      "202309": "unresolved-no-term-catalog-entry",
+      "202502": "unresolved-no-term-catalog-entry",
+      "202602": "unresolved-no-term-catalog-entry",
+      "202409": "unresolved-no-term-catalog-entry"
+    },
+    "PX3100": {
+      "202409": "unresolved-no-term-catalog-entry",
+      "202402": "unresolved-no-term-catalog-entry",
+      "202302": "unresolved-no-term-catalog-entry"
+    },
+    "MC5200": {
+      "202502": "unresolved-no-term-catalog-entry",
+      "202309": "unresolved-no-term-catalog-entry",
+      "202509": "unresolved-no-term-catalog-entry",
+      "202402": "unresolved-no-term-catalog-entry",
+      "202602": "unresolved-no-term-catalog-entry"
+    },
+    "MC3852": {
+      "202509": "unresolved-no-term-catalog-entry"
+    },
+    "MC4442": {
+      "202602": "unresolved-no-term-catalog-entry",
+      "202402": "unresolved-no-term-catalog-entry",
+      "202509": "unresolved-no-term-catalog-entry",
+      "202302": "unresolved-no-term-catalog-entry",
+      "202502": "unresolved-no-term-catalog-entry"
+    },
+    "MA4030": {
+      "202402": "unresolved-no-term-catalog-entry"
+    },
+    "BU4180": {
+      "202309": "unresolved-no-term-catalog-entry",
+      "202302": "unresolved-no-term-catalog-entry"
+    },
+    "PY5404": {
+      "202409": "unresolved-catalog-identity-or-credit-difference",
+      "202509": "unresolved-catalog-identity-or-credit-difference",
+      "202502": "unresolved-catalog-identity-or-credit-difference",
+      "202702": "unresolved-catalog-identity-or-credit-difference"
+    },
+    "MC3842": {
+      "202509": "unresolved-no-term-catalog-entry",
+      "202309": "unresolved-no-term-catalog-entry",
+      "202409": "unresolved-no-term-catalog-entry",
+      "202602": "unresolved-no-term-catalog-entry"
+    },
+    "MA4920": {
+      "202602": "unresolved-catalog-identity-or-credit-difference",
+      "202702": "unresolved-catalog-identity-or-credit-difference",
+      "202509": "unresolved-catalog-identity-or-credit-difference"
+    },
+    "MC3822": {
+      "202302": "unresolved-no-term-catalog-entry",
+      "202502": "unresolved-no-term-catalog-entry",
+      "202409": "unresolved-no-term-catalog-entry",
+      "202602": "unresolved-no-term-catalog-entry",
+      "202209": "unresolved-no-term-catalog-entry",
+      "202402": "unresolved-no-term-catalog-entry"
+    },
+    "ML3800": {
+      "202502": "unresolved-catalog-identity-or-credit-difference",
+      "202702": "unresolved-catalog-identity-or-credit-difference",
+      "202309": "unresolved-catalog-identity-or-credit-difference",
+      "202609": "unresolved-catalog-identity-or-credit-difference",
+      "202602": "unresolved-catalog-identity-or-credit-difference"
+    },
+    "MC3745": {
+      "202209": "unresolved-no-term-catalog-entry"
+    }
+  }
+}

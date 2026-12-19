@@ -1,0 +1,875 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 8,
+  "departmentRecordHash": "10c9f604c226ada99216c0f28f7a418b25e1198c2b82ef1807eb80a2c979f374",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-ms-tenl",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MS-TENL-northbridge136-design",
+          "sha256": "9b9d3f4390b3af766d584f3b748738c74c4341c8d947e33935f9fff1b67eeae9",
+          "pageHashes": {
+            "1": "9b9d3f4390b3af766d584f3b748738c74c4341c8d947e33935f9fff1b67eeae9"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "0602cf3e6bcc991b9ed436faf9d06bcea3af89683e083c2e111e878a007003b0",
+      "externalReferenceFacts": [
+        {
+          "id": "education-09",
+          "url": "https://www.oldwestbury.edu/programs-courses/teaching-english-new-language-ms",
+          "retrievedAt": "2026-11-22T07:08:24.544267+00:00",
+          "status": 200,
+          "sha256": "1ff8b908a92ebc297fa5462f1dc04334caee724c5d7aa87bfcffc8a41ee46e1e",
+          "bytes": 65718,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Degree Type, Department, program description"
+        },
+        {
+          "id": "additional-08",
+          "url": "https://www.oldwestbury.edu/school-education",
+          "retrievedAt": "2026-11-22T07:11:28.534758+00:00",
+          "status": 200,
+          "sha256": "d470c3316b430b30dd1cefd5b6f09ce061515122994329e74f57cd61126c9e6e",
+          "bytes": 74155,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Coming in Fall2027 headline"
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:ms-tenl:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:ms-tenl:r1",
+    "program_Code": "NB-MS-TENL",
+    "program_Name": "Teaching English as a New Language, M.S.",
+    "award": "MS",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+    "policy_Key": "nb135:ms-tenl:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 30,
+      "required": [
+        "nb135:ms-tenl:r1:nbn6001",
+        "nb135:ms-tenl:r1:nbn6002",
+        "nb135:ms-tenl:r1:nbn6003",
+        "nb135:ms-tenl:r1:nbn6004",
+        "nb135:ms-tenl:r1:nbn6005",
+        "nb135:ms-tenl:r1:nbn6911",
+        "nb135:ms-tenl:r1:nbn6991"
+      ],
+      "electives": [
+        {
+          "id": "tenl-instructional-specialization",
+          "count": 1,
+          "courses": [
+            "nb135:ms-tenl:r1:nbn6101",
+            "nb135:ms-tenl:r1:nbn6102"
+          ]
+        }
+      ],
+      "residentCredits": 24,
+      "residentOnlyCourseKeys": [
+        "nb135:ms-tenl:r1:nbn6911",
+        "nb135:ms-tenl:r1:nbn6991"
+      ],
+      "capstone": {
+        "courseKey": "nb135:ms-tenl:r1:nbn6991",
+        "evidence": "tenl-capstone-complete"
+      },
+      "milestones": [
+        "tenl-clinical-clearance",
+        "tenl-practicum-complete",
+        "tenl-capstone-complete"
+      ],
+      "researchRequirements": [],
+      "firstTerm": 4055,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:ms-tenl:r1:nbn6001": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6002": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6003": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6004": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6005": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6101": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6102": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6911": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-tenl:r1:nbn6991": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": {
+        "nb135:ms-tenl:r1:nbn6911": 3.0,
+        "nb135:ms-tenl:r1:nbn6991": 3.0
+      },
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:ms-tenl:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "tenl-clinical-clearance",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:ms-tenl:r1:nbn6003",
+            "nb135:ms-tenl:r1:nbn6004"
+          ],
+          "evidenceRequirements": [
+            "Reviewed teaching credential outside ENL, school placement, safeguarding and independently qualified ENL mentor/Faculty supervisor before registration.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "tenl-practicum-complete",
+          "dependsOn": [
+            "tenl-clinical-clearance"
+          ],
+          "requiredCourses": [
+            "nb135:ms-tenl:r1:nbn6911"
+          ],
+          "evidenceRequirements": [
+            "Verified ENL teaching-hour log, instructional observations and action-inquiry portfolio at B minimum.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 120,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "tenl-capstone-complete",
+          "dependsOn": [
+            "tenl-practicum-complete"
+          ],
+          "requiredCourses": [
+            "nb135:ms-tenl:r1:nbn6991"
+          ],
+          "evidenceRequirements": [
+            "Final teaching portfolio and oral defense assessed by Faculty supervisor and a second independently qualified ENL educator.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:ms-tenl:r1:nbn6001",
+          "nb135:ms-tenl:r1:nbn6002"
+        ],
+        [
+          "nb135:ms-tenl:r1:nbn6003",
+          "nb135:ms-tenl:r1:nbn6004",
+          "nb135:ms-tenl:r1:nbn6101"
+        ],
+        [
+          "nb135:ms-tenl:r1:nbn6005",
+          "nb135:ms-tenl:r1:nbn6911"
+        ],
+        [
+          "nb135:ms-tenl:r1:nbn6991"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "education-degree",
+            "description": "Bachelor or graduate Education degree.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "current-official-supporting-page"
+          },
+          {
+            "id": "outside-enl-teaching-certification",
+            "description": "Reviewed teaching certification outside ENL; New York source credential requirements remain recorded supporting facts, and non-New-York credentials need explicit Northbridge compatibility review.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "references-and-essay",
+            "description": "Two recommendations including one academic reference, plus professional purpose essay.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "foreign-language-preparation",
+            "description": "At least12 reviewed foreign-language college credits or separately approved proficiency evidence at an equivalent level.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "reviewed-language-deficiency-plan",
+            "description": "Complete a person-specific foreign-language preparation plan before admission if the12-credit/proficiency threshold is not met; no automatic waiver or graduate degree credit.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "testRequirements": [
+          {
+            "id": "language-evidence-options",
+            "required": true,
+            "rule": "A reviewer may consider the current-source CLEP63(9credits), AP3(8), AP4/5(12), or OPIc+WPT Advanced Low(12) evidence. No automatic equivalency or degree credit; options below12 require additional approved preparation.",
+            "provenance": "current supporting score-equivalency facts; Northbridge12-credit admission threshold designed here."
+          },
+          {
+            "id": "GRE",
+            "required": false,
+            "rule": "No GRE required for the Northbridge design.",
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true,
+        "entrySeason": "Fall",
+        "allowedEntrySeasons": [
+          "Fall"
+        ]
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G01-G18 review-based standing; no automatic dismissal, account restriction, enrollment removal or degree award.",
+        "residencyExplanation": "At least 24 resident degree credits; all clinical placements and capstone work must be resident. Transfer/equivalency remains person-specific, B minimum and five-year limit, maximum six degree credits.",
+        "programOverrides": [
+          {
+            "courseKey": "NBN6911",
+            "minimumPoints": 3.0,
+            "reason": "Supervised clinical/capstone competence.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBN6991",
+            "minimumPoints": 3.0,
+            "reason": "Supervised clinical/capstone competence.",
+            "provenance": "northbridge-designed"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MS-TENL",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 8,
+    "name": "Teaching English as a New Language, M.S.",
+    "sourceId": "nb135:ms-tenl:r1:northbridge-design",
+    "sourceHash": "a3ed53a1a2d8e3647f03eef0463e9858bcdb682fbfd85afa7dcf5a955b2e5a37"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6001",
+        "dept_ID": 8,
+        "course_Name": "Linguistics for Multilingual Education",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6001. Studies phonology, morphology, syntax, semantics and sociolinguistics for equitable English-language education. Candidates analyze learner language and apply linguistic evidence to teaching.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6001",
+        "relational_Course_ID": "NBN6001",
+        "course_Code": "NBN6001",
+        "title": "Linguistics for Multilingual Education",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6002",
+        "dept_ID": 8,
+        "course_Name": "Second Language Acquisition and Bilingual Development",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6002. Critically examines second-language acquisition, bilingual development, identity and language learning environments. The linguistics foundation may be concurrent; candidates produce a research-based learner analysis.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6002",
+        "relational_Course_ID": "NBN6002",
+        "course_Code": "NBN6002",
+        "title": "Second Language Acquisition and Bilingual Development",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-tenl:r1:nbn6001",
+          "minimumPoints": 2.0
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6003",
+        "dept_ID": 8,
+        "course_Name": "Methods for Integrated English Language Instruction",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6003. Designs integrated language/content instruction, scaffolding and communicative assessment across school contexts. Candidates justify pedagogical choices using acquisition research and learner evidence.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6003",
+        "relational_Course_ID": "NBN6003",
+        "course_Code": "NBN6003",
+        "title": "Methods for Integrated English Language Instruction",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-tenl:r1:nbn6002",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6004",
+        "dept_ID": 8,
+        "course_Name": "Language Assessment and Program Evaluation",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6004. Evaluates language assessment validity, equity, progress monitoring and program design. Candidates analyze multilingual learner evidence and prepare a defensible evaluation plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6004",
+        "relational_Course_ID": "NBN6004",
+        "course_Code": "NBN6004",
+        "title": "Language Assessment and Program Evaluation",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-tenl:r1:nbn6001",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-tenl:r1:nbn6002",
+              "minimumPoints": 2.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6005",
+        "dept_ID": 8,
+        "course_Name": "ENL Curriculum, Policy and Family Partnerships",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6005. Examines educational language policy, curriculum integration and reciprocal family/community partnership. Candidates develop an accessible school-based ENL curriculum initiative.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6005",
+        "relational_Course_ID": "NBN6005",
+        "course_Code": "NBN6005",
+        "title": "ENL Curriculum, Policy and Family Partnerships",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-tenl:r1:nbn6002",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6101",
+        "dept_ID": 8,
+        "course_Name": "Literacy for Multilingual Learners",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6101. Elective analyzes multilingual reading/writing development and literacy intervention. Candidates prepare a culturally sustaining literacy unit and evidence-based support plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6101",
+        "relational_Course_ID": "NBN6101",
+        "course_Code": "NBN6101",
+        "title": "Literacy for Multilingual Learners",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-tenl:r1:nbn6002",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6102",
+        "dept_ID": 8,
+        "course_Name": "Digital and Content-Area ENL Learning",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6102. Elective develops digital and content-area language learning with attention to accessibility, disciplinary discourse and equitable participation. Candidates evaluate a technology-supported language-learning design.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6102",
+        "relational_Course_ID": "NBN6102",
+        "course_Code": "NBN6102",
+        "title": "Digital and Content-Area ENL Learning",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-tenl:r1:nbn6003",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6911",
+        "dept_ID": 8,
+        "course_Name": "Supervised ENL Practicum and Action Inquiry",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBN6911. Completes at least120 documented supervised ENL instructional hours and a classroom action-inquiry project. Qualified mentors review language/content teaching, assessment and equitable partnership.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6911",
+        "relational_Course_ID": "NBN6911",
+        "course_Code": "NBN6911",
+        "title": "Supervised ENL Practicum and Action Inquiry",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-tenl:r1:nbn6003",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-tenl:r1:nbn6004",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "tenl-clinical-clearance"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-tenl:r1:nbn6005",
+          "minimumPoints": 2.0
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBN6991",
+        "dept_ID": 8,
+        "course_Name": "ENL Teaching Portfolio and Action Research Capstone",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed NBN6991. Synthesizes supervised teaching and action research into a scholarly portfolio and oral defense. Assessment covers linguistic accuracy, pedagogical evidence, ethical practice and professional reflection.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tenl:r1:nbn6991",
+        "relational_Course_ID": "NBN6991",
+        "course_Code": "NBN6991",
+        "title": "ENL Teaching Portfolio and Action Research Capstone",
+        "credits": 2,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4055,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tenl:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-tenl:r1:nbn6911",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-tenl:r1:nbn6005",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "tenl-practicum-complete"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Required"
+    }
+  ]
+}

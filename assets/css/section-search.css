@@ -1,0 +1,53 @@
+/* Search appears inside existing section dropdowns, using Northbridge colors. */
+[data-section-selection] .section-search-picker { position:relative; }
+.portal-ui .content [data-section-selection] .section-search-trigger,
+.portal-ui .content [data-section-selection] .section-search-trigger:hover {
+ display:flex; align-items:center; justify-content:space-between; gap:12px;
+ width:100%; min-height:44px; margin:0; padding:10px 12px; text-align:left;
+ background:#fff; color:#24334a; border:1px solid #bbc6d4; border-radius:6px;
+ font:inherit; font-weight:400;
+}
+.section-search-trigger span:first-child { min-width:0; overflow-wrap:anywhere; }
+[data-section-selection] .section-search-panel { position:absolute; z-index:30; top:100%; inset-inline:0; margin-top:5px; padding:10px; background:#fff; border:1px solid #bbc6d4; border-radius:6px; box-shadow:0 6px 18px #1f31521a; box-sizing:border-box; }
+.portal-ui .content [data-section-selection] .section-search-panel input { width:100%; min-width:0; box-sizing:border-box; margin:0 0 8px; }
+[data-section-selection] .section-search-results { margin:0; padding:0; max-height:240px; overflow:auto; list-style:none; }
+[data-section-selection] .section-search-results li { padding:10px 12px; cursor:pointer; border-radius:4px; overflow-wrap:anywhere; }
+[data-section-selection] .section-search-results li[aria-selected=true], [data-section-selection] .section-search-results li:hover { background:#e8ebef; }
+.portal-ui .content [data-section-selection] .section-search-feedback { margin:8px 0 0; padding:0; color:#58677a; font-size:.875em; }
+
+/* Two distinct Faculty actions share the existing assignment screen. */
+.faculty-action-switch { display:flex; flex-wrap:wrap; gap:12px; margin:0 0 24px; }
+.portal-ui .content .faculty-action-switch button { margin:0; background:#fff; color:#24334a; border:1px solid #bbc6d4; }
+.portal-ui .content .faculty-action-switch button[aria-pressed="true"] { background:#1f3152; color:#fff; border-color:#1f3152; }
+
+/* Give course titles and meeting times a wider second row on the section form. */
+.portal-ui .content form[data-create-section-picker] {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:start;
+    gap:20px 24px;
+    padding:24px;
+}
+.portal-ui .content [data-create-section-picker] select {
+    height:50px;
+}
+.portal-ui .content [data-create-section-picker] .section-search-trigger {
+    min-height:50px;
+}
+.portal-ui .content [data-create-section-picker] noscript {
+    grid-column:1 / -1;
+}
+[data-create-section-picker] .section-search-results {
+    max-height:min(360px,40vh);
+}
+
+@media (max-width:650px) {
+    .portal-ui .content form[data-create-section-picker] {
+        grid-template-columns:minmax(0,1fr);
+        gap:16px;
+        padding:18px;
+    }
+    .portal-ui .content [data-create-section-picker] noscript {
+        width:100%;
+    }
+}

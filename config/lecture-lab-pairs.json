@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "approvedOn": "2026-11-16",
+  "scope": "Reviewed lecture/lab relationships. Preserve valid standalone PX2200 electives and approved prior completion for PX2201; mandatory course and program requirements remain enforced.",
+  "pairs": {
+    "BS2300": "BS2301",
+    "BS2310": "BS2311",
+    "BS2400": "BS2401",
+    "BS2410": "BS2411",
+    "CP2000": "CP2001",
+    "CP2120": "CP2121",
+    "CP2130": "CP2131",
+    "CP2300": "CP2301",
+    "CP2400": "CP2401",
+    "CP2500": "CP2501",
+    "CP3300": "CP3302",
+    "CP3310": "CP3312",
+    "PX2000": "PX2001",
+    "PX2100": "PX2101",
+    "PX2300": "PX2301",
+    "PX2900": "PX2901",
+    "PX2200": "PX2201"
+  },
+  "catalogOptionalPairs": [
+    "PX2200"
+  ]
+}

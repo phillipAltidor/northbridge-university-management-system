@@ -1,0 +1,32 @@
+.portal-ui .content .program-editor-tabs {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:0 0 24px;
+}
+.portal-ui .program-editor-tabs a {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:44px;
+    padding:12px 20px;
+    border:1px solid var(--nb-border, #cbd2dc);
+    border-radius:6px;
+    background:var(--nb-surface, #fff);
+    color:var(--nb-navy, #203355);
+    font-weight:700;
+    text-decoration:none;
+}
+.portal-ui .program-editor-tabs a[aria-current="page"] {
+    background:var(--nb-navy, #203355);
+    border-color:var(--nb-navy, #203355);
+    color:#fff;
+}
+.portal-ui .program-editor-tabs a:hover { text-decoration:underline; }
+.portal-ui .program-editor-tabs a:focus-visible {
+    outline:3px solid var(--nb-gold, #c9a400);
+    outline-offset:3px;
+}
+@media(max-width:600px) {
+    .portal-ui .program-editor-tabs a { flex:1 1 100%; }
+}

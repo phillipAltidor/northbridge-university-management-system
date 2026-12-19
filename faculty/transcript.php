@@ -1,0 +1,2 @@
+<?php
+declare(strict_types=1);require_once __DIR__.'/../includes/layout.php';require_role(['Faculty']);require_once __DIR__.'/../includes/faculty-access.php';faculty_readonly();require_faculty_identity($pdo);$id=$_GET['student_id']??'';if(!is_string($id)||!preg_match('/^[1-9][0-9]{0,9}$/D',$id)){header('Location: '.app_url('faculty/students.php'));exit;}$recordAudience='Faculty';$recordStudentID=(int)$id;$recordKind='transcript';require __DIR__.'/../includes/student-records-page.php';

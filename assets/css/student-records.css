@@ -1,0 +1,17 @@
+.student-records{max-width:1250px;color:#24344b;line-height:1.5}
+.records-identity,.records-panel,.records-metrics>div{background:#fff;border:1px solid #dce1e8;border-radius:8px}
+.records-identity{padding:22px 25px;border-top:4px solid #243954;margin:0 0 24px}
+.records-identity>strong{font-size:22px}.records-identity dl{display:flex;flex-wrap:wrap;gap:12px 32px;margin:14px 0 0}
+.student-records dl>div{display:flex;gap:10px}.student-records dt{font-weight:650}.student-records dd{margin:0;overflow-wrap:anywhere}
+.records-panel{padding:24px;margin-bottom:24px}.records-panel h2{margin:0 0 16px;font-size:21px}.records-empty{margin:0;padding:15px 0;color:#596779}
+.records-table{width:100%;border-collapse:collapse;min-width:520px}.records-table caption{text-align:left;color:#657080;padding:0 0 10px;font-size:13px}
+.records-table th,.records-table td{text-align:left;padding:14px 12px;border-bottom:1px solid #e2e6ec;vertical-align:top}.records-table th{background:#f1f4f8;font-size:14px}.records-table tbody:last-of-type tr:last-child td{border-bottom:0}
+.records-table td:first-child{white-space:nowrap}.records-term{display:flex;justify-content:space-between;align-items:center;gap:15px}.records-term h2{margin-bottom:0}.records-term>span{font-size:13px;padding:4px 10px;border:1px solid #c9d3df;border-radius:4px}
+.records-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:22px 0}.records-metrics>div{padding:18px}.records-metrics span{display:block;font-size:13px;color:#637084}.records-metrics strong{display:block;font-size:23px;margin-top:6px}
+.records-notice{padding:16px 20px;border-left:4px solid #c3a338;background:#edf1f7}.records-note{font-size:13px;color:#5b687b;margin-bottom:24px}
+.records-advisors{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}.records-advisor{padding:20px;border:1px solid #dce1e8;border-radius:6px}.records-advisor h3{margin:0 0 18px;font-size:20px}.records-advisor dl{display:grid;gap:12px;margin:0}.records-advisor dl>div{display:block}.records-advisor dd{margin-top:3px}
+@media(max-width:600px){.records-identity,.records-panel{padding:18px}.records-identity dl{display:grid;gap:10px}.records-identity dl>div{display:block}.records-term{align-items:flex-start;flex-direction:column}.records-advisors{grid-template-columns:1fr}}
+
+.student-records .records-pair-grades span{display:block;white-space:nowrap}
+
+.records-attempt-identity{display:block;white-space:normal;overflow-wrap:anywhere;max-width:18rem;margin-top:4px;font-size:12px}

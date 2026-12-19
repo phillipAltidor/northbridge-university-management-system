@@ -1,0 +1,1016 @@
+{
+  "reviewDate": "2026-11-17",
+  "candidate": "_73 derived from accepted _72/ae839d8",
+  "scope": "Forensic Accounting MS only; no certificates; no real assignments or course conversion",
+  "edition": "2026-2027 not certified",
+  "sources": {
+    "directory": {
+      "url": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+      "status": "verified-directory",
+      "fact": "Explicitly links 2026-2027 graduate catalog catoid20; directory is not curriculum text"
+    },
+    "catalog": {
+      "url": "https://catalog.oldwestbury.edu/index.php?catoid=20",
+      "status": "unavailable",
+      "result": "Fresh official web retrieval502; no TLS bypass; edition requirements unverified"
+    },
+    "curriculum": {
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+      "status": "verified-current-page/provisional-edition",
+      "facts": [
+        "9 required three-credit courses plus one of4 electives;30credits",
+        "BU7591 supervised research capstone"
+      ],
+      "editionVerified": false
+    },
+    "program": {
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting",
+      "status": "verified-current-page/provisional-edition",
+      "facts": [
+        "Master of Science; FT and PT participation",
+        "Three-semester arc advertised; evening study described; not a term rotation guarantee"
+      ]
+    },
+    "admissions": {
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/admissions-costs",
+      "status": "conflicting-supporting-page",
+      "facts": [
+        "Accounting-equivalent background or additional preparatory undergraduate coursework may be necessary",
+        "Program page says GMAT; general Graduate Admissions says GMAT onlyAccounting; not resolved as a binding2026-2027FA rule"
+      ]
+    },
+    "generalAdmissions": {
+      "url": "https://www.oldwestbury.edu/admissions/graduate-students",
+      "status": "verified-current-page",
+      "facts": [
+        "Completed bachelor degree before program start",
+        "Immunization compliance affects registration; existing recorded holds mechanism retained; no compliance status fabricated"
+      ]
+    },
+    "graduation": {
+      "url": "https://www.oldwestbury.edu/commencement/office-registrar/applying-graduate",
+      "status": "verified-current-process",
+      "facts": [
+        "Final-semester students apply for graduation separately",
+        "Ceremony participation does not establish degree conferral",
+        "Current page lists Fall2026Oct5/Winter2027Nov2; not a verified Spring2027 clearance deadline"
+      ]
+    },
+    "historical": {
+      "url": "https://www.oldwestbury.edu/sites/default/files/2021-06/graduate-catalog-2020-2022.pdf",
+      "status": "historical-only-not-current-policy",
+      "fact": "Earlier grading/repeat/GPA rules cannot be copied into2026-2027. Earlier elective BU7651 differs from current page BU7561; requires edition-specific reconciliation."
+    }
+  },
+  "policies": [
+    {
+      "rule": "requiredCoursesTitlesCredits",
+      "classification": "provisional",
+      "basis": "Verified current curriculum page;2026-2027applicability unverified",
+      "activated": false
+    },
+    {
+      "rule": "electiveMembership",
+      "classification": "provisional",
+      "basis": "Verified current curriculum page;2026-2027applicability unverified",
+      "activated": false
+    },
+    {
+      "rule": "capstoneCourseAndResearch",
+      "classification": "provisional",
+      "basis": "Verified current curriculum page;2026-2027applicability unverified",
+      "activated": false
+    },
+    {
+      "rule": "GpaGradeScale",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "GraduationMinimumGpa",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "CourseMinimumGrade",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "RepeatGpaAndCredit",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "RepeatLimits",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "ProbationAndStanding",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "TransferLimitsGradesAndAge",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "Residency",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "MaximumCompletionTime",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "Corequisites",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "CompletePrerequisiteGraph",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "ProgramAdmissionFoundations",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "CapstoneApprovalMethod",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "FormalClearanceAuthorityAndDeadlines",
+      "classification": "missing-or-incomplete",
+      "basis": "No complete applicable2026-2027ForensicAccounting authority; no inheritance from other programs/UG/historical editions",
+      "activated": false
+    },
+    {
+      "rule": "fullTime16PartTime8Maximum",
+      "classification": "verified-project-policy",
+      "basis": "System Manual and standing owner decision; do not replace with earlier OW12-credit threshold",
+      "activated": "already-accepted-shared-registration-rule"
+    },
+    {
+      "rule": "SeparateGraduationApplication",
+      "classification": "verified-current-process",
+      "basis": "Registrar graduation application page; exact electronic approval requirements still need policy review",
+      "activated": false
+    }
+  ],
+  "courses": [
+    {
+      "code": "BU7555",
+      "title": "Accounting Information Systems",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202609",
+        "202702"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202609",
+          "crn": "90591",
+          "classification": "unresolved",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=90591"
+        },
+        {
+          "term": "202702",
+          "crn": "20914",
+          "classification": "unresolved",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20914"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7556",
+      "title": "Advanced Auditing and Assurance Services",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202609",
+        "202702"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202609",
+          "crn": "90919",
+          "classification": "unresolved",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=90919"
+        },
+        {
+          "term": "202702",
+          "crn": "21179",
+          "classification": "unresolved",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21179"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7560",
+      "title": "Fraud Examination",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202609",
+        "202702"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202609",
+          "crn": "91108",
+          "classification": "unresolved",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91108"
+        },
+        {
+          "term": "202702",
+          "crn": "20915",
+          "classification": "unresolved",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20915"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7562",
+      "title": "Business Valuation for Forensic Accountants",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202702"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202702",
+          "crn": "21079",
+          "classification": "term-section-supporting-evidence-needs-catalog-review",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21079"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7563",
+      "title": "Fraudulent Financial Reporting",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202702"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202702",
+          "crn": "21326",
+          "classification": "term-section-supporting-evidence-needs-catalog-review",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21326"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7565",
+      "title": "Forensic Interviewing, Fraud and the Law",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [],
+      "prerequisiteEvidence": [],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7566",
+      "title": "Criminology/White-Collar Crime",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202609"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202609",
+          "crn": "91779",
+          "classification": "unresolved",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91779"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7567",
+      "title": "Computer Forensics",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202702"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202702",
+          "crn": "21080",
+          "classification": "term-section-supporting-evidence-needs-catalog-review",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21080"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7591",
+      "title": "Forensic & Accounting Research",
+      "credits": 3,
+      "category": "Required",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [],
+      "prerequisiteEvidence": [],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7561",
+      "title": "Case Studies in Forensic Accounting",
+      "credits": 3,
+      "category": "Elective",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [
+        "202609",
+        "202702"
+      ],
+      "prerequisiteEvidence": [
+        {
+          "term": "202609",
+          "crn": "91550",
+          "classification": "term-section-supporting-evidence-needs-catalog-review",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91550"
+        },
+        {
+          "term": "202702",
+          "crn": "21123",
+          "classification": "term-section-supporting-evidence-needs-catalog-review",
+          "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21123"
+        }
+      ],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7564",
+      "title": "Special Topics in Fraud Examination",
+      "credits": 3,
+      "category": "Elective",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [],
+      "prerequisiteEvidence": [],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7568",
+      "title": "Forensic Document Examination",
+      "credits": 3,
+      "category": "Elective",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [],
+      "prerequisiteEvidence": [],
+      "corequisites": "unverified; absent evidence is not none"
+    },
+    {
+      "code": "BU7576",
+      "title": "Specialized Topics: Tax Fraud",
+      "credits": 3,
+      "category": "Elective",
+      "classification": "provisional-edition",
+      "offeredSnapshotTerms": [],
+      "prerequisiteEvidence": [],
+      "corequisites": "unverified; absent evidence is not none"
+    }
+  ],
+  "offerings": [
+    {
+      "path": "database/staging/academic-alignment/official-sections-fall-2026.json",
+      "sha256": "e49e2d23a6c8042aa2b2478d4049611fe154e0987a759e110610b3fd9380dce2",
+      "asOf": "2026-11-07",
+      "source": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search",
+      "term": "202609",
+      "matches": [
+        {
+          "courseReferenceNumber": "90591",
+          "subject": "BU",
+          "courseNumber": "7555",
+          "courseDisplay": "7555",
+          "subjectCourse": "BU7555",
+          "courseTitle": "Adv Accounting Info Systems",
+          "sequenceNumber": "GNE",
+          "term": "202609",
+          "termDesc": "Fall 2026",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "2",
+          "instructionalMethodDescription": "Online",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 25,
+          "meetings": [
+            {
+              "beginTime": null,
+              "endTime": null,
+              "startDate": "08/24/2026",
+              "endDate": "12/16/2026",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "90919",
+          "subject": "BU",
+          "courseNumber": "7556",
+          "courseDisplay": "7556",
+          "subjectCourse": "BU7556",
+          "courseTitle": "Adv Auditing&amp;Assurance Service",
+          "sequenceNumber": "GNE",
+          "term": "202609",
+          "termDesc": "Fall 2026",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "2",
+          "instructionalMethodDescription": "Online",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": null,
+              "endTime": null,
+              "startDate": "08/24/2026",
+              "endDate": "12/16/2026",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "91108",
+          "subject": "BU",
+          "courseNumber": "7560",
+          "courseDisplay": "7560",
+          "subjectCourse": "BU7560",
+          "courseTitle": "Fraud Examination",
+          "sequenceNumber": "GB1",
+          "term": "202609",
+          "termDesc": "Fall 2026",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "5",
+          "instructionalMethodDescription": "Hybrid",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 22,
+          "meetings": [
+            {
+              "beginTime": "1730",
+              "endTime": "2000",
+              "startDate": "08/24/2026",
+              "endDate": "12/16/2026",
+              "monday": false,
+              "tuesday": true,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "91550",
+          "subject": "BU",
+          "courseNumber": "7561",
+          "courseDisplay": "7561",
+          "subjectCourse": "BU7561",
+          "courseTitle": "Case Studies in Forensic Acctg",
+          "sequenceNumber": "GHY",
+          "term": "202609",
+          "termDesc": "Fall 2026",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "5",
+          "instructionalMethodDescription": "Hybrid",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 20,
+          "meetings": [
+            {
+              "beginTime": "2010",
+              "endTime": "2240",
+              "startDate": "08/24/2026",
+              "endDate": "12/16/2026",
+              "monday": false,
+              "tuesday": true,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "91779",
+          "subject": "BU",
+          "courseNumber": "7566",
+          "courseDisplay": "7566",
+          "subjectCourse": "BU7566",
+          "courseTitle": "Criminology/White Collar Crime",
+          "sequenceNumber": "G01",
+          "term": "202609",
+          "termDesc": "Fall 2026",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "4",
+          "instructionalMethodDescription": "Remote",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": "1730",
+              "endTime": "2000",
+              "startDate": "08/24/2026",
+              "endDate": "12/16/2026",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": true,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        }
+      ],
+      "totalSnapshotSections": 913,
+      "noFutureOfferingGuarantee": true
+    },
+    {
+      "path": "database/staging/academic-alignment/official-sections-202702.json",
+      "sha256": "6aee97f4f502f95cf3b41878c0530891688dbc87f716b7fd5287a7c13108af7b",
+      "asOf": "2026-11-07",
+      "source": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search",
+      "term": "202702",
+      "matches": [
+        {
+          "courseReferenceNumber": "20914",
+          "subject": "BU",
+          "courseNumber": "7555",
+          "courseDisplay": "7555",
+          "subjectCourse": "BU7555",
+          "courseTitle": "Adv Accounting Info Systems",
+          "sequenceNumber": "GNE",
+          "term": "202702",
+          "termDesc": "Spring 2027",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "2",
+          "instructionalMethodDescription": "Online",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": null,
+              "endTime": null,
+              "startDate": "01/25/2027",
+              "endDate": "05/18/2027",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "21179",
+          "subject": "BU",
+          "courseNumber": "7556",
+          "courseDisplay": "7556",
+          "subjectCourse": "BU7556",
+          "courseTitle": "Adv Auditing&amp;Assurance Service",
+          "sequenceNumber": "GNE",
+          "term": "202702",
+          "termDesc": "Spring 2027",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "2",
+          "instructionalMethodDescription": "Online",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": null,
+              "endTime": null,
+              "startDate": "01/25/2027",
+              "endDate": "05/18/2027",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "20915",
+          "subject": "BU",
+          "courseNumber": "7560",
+          "courseDisplay": "7560",
+          "subjectCourse": "BU7560",
+          "courseTitle": "Fraud Examination",
+          "sequenceNumber": "GNE",
+          "term": "202702",
+          "termDesc": "Spring 2027",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "2",
+          "instructionalMethodDescription": "Online",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": null,
+              "endTime": null,
+              "startDate": "01/25/2027",
+              "endDate": "05/18/2027",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "21123",
+          "subject": "BU",
+          "courseNumber": "7561",
+          "courseDisplay": "7561",
+          "subjectCourse": "BU7561",
+          "courseTitle": "Case Studies in Forensic Acctg",
+          "sequenceNumber": "HY1",
+          "term": "202702",
+          "termDesc": "Spring 2027",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "5",
+          "instructionalMethodDescription": "Hybrid",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": "1730",
+              "endTime": "2000",
+              "startDate": "01/25/2027",
+              "endDate": "05/18/2027",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": true,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "21079",
+          "subject": "BU",
+          "courseNumber": "7562",
+          "courseDisplay": "7562",
+          "subjectCourse": "BU7562",
+          "courseTitle": "Bus. Val. for Forensic Acct.",
+          "sequenceNumber": "GR1",
+          "term": "202702",
+          "termDesc": "Spring 2027",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "4",
+          "instructionalMethodDescription": "Remote",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": "2010",
+              "endTime": "2240",
+              "startDate": "01/25/2027",
+              "endDate": "05/18/2027",
+              "monday": false,
+              "tuesday": true,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "21326",
+          "subject": "BU",
+          "courseNumber": "7563",
+          "courseDisplay": "7563",
+          "subjectCourse": "BU7563",
+          "courseTitle": "Fraudulent Financial Reporting",
+          "sequenceNumber": "NE1",
+          "term": "202702",
+          "termDesc": "Spring 2027",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "2",
+          "instructionalMethodDescription": "Online",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": null,
+              "endTime": null,
+              "startDate": "01/25/2027",
+              "endDate": "05/18/2027",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        },
+        {
+          "courseReferenceNumber": "21080",
+          "subject": "BU",
+          "courseNumber": "7567",
+          "courseDisplay": "7567",
+          "subjectCourse": "BU7567",
+          "courseTitle": "Computer Forensics",
+          "sequenceNumber": "GNE",
+          "term": "202702",
+          "termDesc": "Spring 2027",
+          "scheduleTypeDescription": "Lecture",
+          "instructionalMethod": "2",
+          "instructionalMethodDescription": "Online",
+          "partOfTerm": "6",
+          "creditHours": null,
+          "creditHourLow": 3,
+          "creditHourHigh": null,
+          "creditHourIndicator": null,
+          "openSection": true,
+          "maximumEnrollment": 30,
+          "meetings": [
+            {
+              "beginTime": null,
+              "endTime": null,
+              "startDate": "01/25/2027",
+              "endDate": "05/18/2027",
+              "monday": false,
+              "tuesday": false,
+              "wednesday": false,
+              "thursday": false,
+              "friday": false,
+              "saturday": false,
+              "sunday": false,
+              "meetingScheduleType": "L",
+              "meetingType": "CLAS",
+              "meetingTypeDescription": "Class"
+            }
+          ]
+        }
+      ],
+      "totalSnapshotSections": 843,
+      "noFutureOfferingGuarantee": true
+    }
+  ],
+  "termPrerequisites": [
+    {
+      "code": "BU7555",
+      "term": "202609",
+      "crn": "90591",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=90591",
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "text": "Catalog Prerequisites No prerequisite information available.",
+      "classification": "unresolved"
+    },
+    {
+      "code": "BU7556",
+      "term": "202609",
+      "crn": "90919",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=90919",
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "text": "Catalog Prerequisites No prerequisite information available.",
+      "classification": "unresolved"
+    },
+    {
+      "code": "BU7560",
+      "term": "202609",
+      "crn": "91108",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91108",
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "text": "Catalog Prerequisites No prerequisite information available.",
+      "classification": "unresolved"
+    },
+    {
+      "code": "BU7561",
+      "term": "202609",
+      "crn": "91550",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91550",
+      "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+      "text": "Catalog Prerequisites And/Or Test Score Subject Course Number Level Grade ( School of Business 7560 Graduate C )",
+      "classification": "term-section-supporting-evidence-needs-catalog-review"
+    },
+    {
+      "code": "BU7566",
+      "term": "202609",
+      "crn": "91779",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202609&courseReferenceNumber=91779",
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "text": "Catalog Prerequisites No prerequisite information available.",
+      "classification": "unresolved"
+    },
+    {
+      "code": "BU7555",
+      "term": "202702",
+      "crn": "20914",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20914",
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "text": "Catalog Prerequisites No prerequisite information available.",
+      "classification": "unresolved"
+    },
+    {
+      "code": "BU7556",
+      "term": "202702",
+      "crn": "21179",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21179",
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "text": "Catalog Prerequisites No prerequisite information available.",
+      "classification": "unresolved"
+    },
+    {
+      "code": "BU7560",
+      "term": "202702",
+      "crn": "20915",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=20915",
+      "sha256": "f97e8b695facf3c88e7b992ecb3d3b8d67ab7307c2946b7ff8af3f38d39b25d1",
+      "text": "Catalog Prerequisites No prerequisite information available.",
+      "classification": "unresolved"
+    },
+    {
+      "code": "BU7561",
+      "term": "202702",
+      "crn": "21123",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21123",
+      "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+      "text": "Catalog Prerequisites And/Or Test Score Subject Course Number Level Grade ( School of Business 7560 Graduate C )",
+      "classification": "term-section-supporting-evidence-needs-catalog-review"
+    },
+    {
+      "code": "BU7562",
+      "term": "202702",
+      "crn": "21079",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21079",
+      "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+      "text": "Catalog Prerequisites And/Or Test Score Subject Course Number Level Grade ( School of Business 7560 Graduate C )",
+      "classification": "term-section-supporting-evidence-needs-catalog-review"
+    },
+    {
+      "code": "BU7563",
+      "term": "202702",
+      "crn": "21326",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21326",
+      "sha256": "dc4fbc03537b06b5a951c906e7659ea9382943b83526fbc975b50da72e887aed",
+      "text": "Catalog Prerequisites And/Or Test Score Subject Course Number Level Grade ( School of Business 7560 Graduate C )",
+      "classification": "term-section-supporting-evidence-needs-catalog-review"
+    },
+    {
+      "code": "BU7567",
+      "term": "202702",
+      "crn": "21080",
+      "url": "https://owsis.oldwestbury.edu/StudentRegistrationSsb/ssb/searchResults/getSectionPrerequisites?term=202702&courseReferenceNumber=21080",
+      "sha256": "a59252e23275cce3572104cc5b5e25031223b455590ef02015ba793bafe151cd",
+      "text": "Catalog Prerequisites And/Or Test Score Subject Course Number Level Grade ( School of Business 7555 Graduate C And School of Business 7560 Graduate C )",
+      "classification": "term-section-supporting-evidence-needs-catalog-review"
+    }
+  ],
+  "activation": "blocked pending edition, complete academic policies, offering/mode decisions and approved real assignment/mapping"
+}

@@ -1,0 +1,591 @@
+/* Shared portal presentation;
+Northbridge's existing colors and Arial family. */
+body.portal-ui{
+    --nb-navy:#1f3152;
+    --nb-gold:#d6a800;
+    --nb-border:#ccd3dd;
+    --nb-muted:#526174;
+    --nb-surface:#fff;
+    background:#f4f4f4;
+    color:#24344b;
+    font-family:Arial,Helvetica,sans-serif;
+    font-size:15px;
+    line-height:1.5
+}
+.portal-ui .topbar{
+    gap:20px;
+    padding:16px 28px
+}
+.portal-ui .brand{
+    min-width:0
+}
+.portal-ui .brand b{
+    font-size:21px;
+    line-height:1.25
+}
+.portal-ui .seal{
+    flex-shrink:0
+}
+.portal-ui .account{
+    min-width:0;
+    gap:16px
+}
+.portal-ui .shell{
+    align-items:stretch
+}
+.portal-ui .sidebar{
+    flex:0 0 240px;
+    width:240px;
+    min-width:0;
+    background:#e8ebef;
+    border-right:1px solid var(--nb-border);
+    padding:16px 0
+}
+.portal-ui .sidebar[hidden]{
+    display:none!important
+}
+.portal-ui .sidebar a,.portal-ui .sidebar summary{
+    font-size:14px;
+    line-height:1.45;
+    padding:12px 20px;
+    min-height:44px;
+    color:#25364d;
+    overflow-wrap:anywhere
+}
+.portal-ui .sidebar .admin-nav-items a{
+    padding:11px 20px 11px 34px
+}
+.portal-ui .sidebar a.active{
+    color:#fff;
+    background:var(--nb-navy)
+}
+.portal-ui .sidebar summary:hover,.portal-ui .sidebar a:hover{
+    background:#d8dde4
+}
+.portal-ui .sidebar a.active:hover{
+    background:#30496f
+}
+.portal-ui .content{
+    min-width:0;
+    padding:28px 32px 48px;
+    max-width:1700px;
+    flex:1
+}
+.portal-ui .content>div,.portal-ui .content>section{
+    max-width:100%
+}
+.portal-ui .content :is(h1,h2,h3){
+    color:var(--nb-navy);
+    line-height:1.3;
+    overflow-wrap:anywhere
+}
+.portal-ui .content h1{
+    font-size:28px;
+    margin:0 0 24px
+}
+.portal-ui .content h2{
+    font-size:21px;
+    margin-bottom:16px
+}
+.portal-ui .content h3{
+    font-size:17px
+}
+.portal-ui .content>.page-heading{
+    border-bottom:2px solid var(--nb-gold);
+    padding-bottom:12px
+}
+.portal-ui .content :is(.student-records,.student-registration,.student-university,.student-programs,.department-page){
+    max-width:none
+}
+.portal-ui .content :is(.records-panel,.records-identity,.registration-summary,.program-panel,.department-card,.faculty-panel){
+    border:1px solid var(--nb-border);
+    border-radius:8px;
+    background:#fff;
+    padding:22px;
+    margin-bottom:24px;
+    box-shadow:none
+}
+.portal-ui .records-identity{
+    border-top:4px solid var(--nb-navy)
+}
+.portal-ui .content label{
+    font-size:14px;
+    font-weight:600;
+    line-height:1.5
+}
+.portal-ui .content :is(input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=submit]),select,textarea){
+    max-width:100%;
+    min-width:0;
+    min-height:44px;
+    padding:10px 12px;
+    border:1px solid #aab6c5;
+    border-radius:4px;
+    background:#fff;
+    color:#24344b;
+    font:inherit;
+    line-height:1.35
+}
+.portal-ui .content textarea{
+    min-height:100px;
+    resize:vertical
+}
+.portal-ui .content :is(input[type=checkbox],input[type=radio]){
+    width:18px;
+    height:18px;
+    vertical-align:middle;
+    accent-color:var(--nb-navy)
+}
+.portal-ui .content :is(button,input[type=submit],.btn){
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:44px;
+    gap:6px;
+    padding:10px 16px;
+    border:1px solid var(--nb-navy);
+    border-radius:4px;
+    background:var(--nb-navy);
+    color:#fff;
+    font:600 14px/1.4 Arial,Helvetica,sans-serif;
+    text-decoration:none;
+    cursor:pointer;
+    white-space:normal
+}
+.portal-ui .content :is(button,.btn):hover{
+    background:#30496f
+}
+.portal-ui .content :is(button:disabled,input:disabled){
+    cursor:not-allowed;
+    background:#e4e8ee;
+    color:#596575;
+    border-color:#b9c2ce;
+    opacity:1
+}
+.portal-ui .content .portal-filters{
+    display:flex;
+    align-items:flex-end;
+    flex-wrap:wrap;
+    gap:16px;
+    padding:18px;
+    margin:0 0 20px;
+    background:#fff;
+    border:1px solid var(--nb-border);
+    border-radius:8px
+}
+.portal-ui .portal-filters>.portal-field,.portal-ui .portal-filters>label,.portal-ui .portal-filters>.form-group{
+    display:grid;
+    align-content:end;
+    gap:6px;
+    flex:1 1 190px;
+    min-width:0;
+    max-width:100%;
+    margin:0
+}
+.portal-ui .portal-filters :is(input,select){
+    width:100%
+}
+.portal-ui .portal-filters>button,.portal-ui .portal-filters>.btn{
+    flex:0 0 auto
+}
+.portal-ui .portal-filters>a{
+    display:inline-flex;
+    align-items:center;
+    min-height:44px;
+    padding:8px 4px
+}
+.portal-ui .portal-field label{
+    display:block
+}
+.portal-ui .portal-table-scroll{
+    max-width:100%;
+    overflow:auto;
+    border:1px solid var(--nb-border);
+    border-radius:6px;
+    background:#fff;
+    margin:16px 0;
+    scrollbar-gutter:stable
+}
+.portal-ui .content table{
+    width:100%;
+    margin:0;
+    border-collapse:collapse;
+    font-size:14px;
+    line-height:1.5
+}
+.portal-ui .content table caption{
+    text-align:left;
+    color:var(--nb-navy);
+    font-size:15px;
+    font-weight:700;
+    padding:16px 18px;
+    background:#fff
+}
+.portal-ui .content table :is(th,td){
+    padding:13px 16px;
+    border-bottom:1px solid #dce1e8;
+    vertical-align:top
+}
+.portal-ui .content table th{
+    background:#e8ebef;
+    color:#25364d;
+    text-align:left;
+    font-size:13px;
+    font-weight:700;
+    vertical-align:bottom
+}
+.portal-ui .content table tbody tr:nth-child(even){
+    background:#fafbfc
+}
+.portal-ui .content table tbody tr:hover{
+    background:#f1f4f8
+}
+.portal-ui .content table .portal-number{
+    text-align:right;
+    font-variant-numeric:tabular-nums
+}
+.portal-ui .content table .portal-center{
+    text-align:center
+}
+.portal-ui .content table td:last-child a{
+    display:inline-block;
+    min-height:32px;
+    padding:4px 0
+}
+.portal-ui .content table form{
+    margin:0
+}
+.portal-ui .content table .registration-action{
+    white-space:nowrap
+}
+.portal-ui :is(.registration-pages,nav[aria-label$="pages"],.portal-pagination){
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:18px 0
+}
+.portal-ui :is(.registration-pages,nav[aria-label$="pages"],.portal-pagination) a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:44px;
+    min-height:44px;
+    padding:8px 14px;
+    background:#fff;
+    border:1px solid var(--nb-border);
+    border-radius:4px
+}
+.portal-ui :is(.registration-pages,nav[aria-label$="pages"],.portal-pagination) [aria-current=page]{
+    background:var(--nb-navy);
+    color:#fff
+}
+.portal-ui :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{
+    outline:3px solid #8b6900;
+    outline-offset:3px
+}
+.portal-ui .portal-table-scroll:focus-visible{
+    outline-offset:2px
+}
+.portal-ui #portal-main:focus{
+    outline:none
+}
+.portal-ui [role=alert]{
+    scroll-margin-top:20px
+}
+.portal-ui .portal-skip-link{
+    position:fixed;
+    left:16px;
+    top:-100px;
+    z-index:1000;
+    padding:12px 18px;
+    background:#fff;
+    color:var(--nb-navy);
+    border:2px solid var(--nb-navy);
+    font-weight:700
+}
+.portal-ui .portal-skip-link:focus{
+    top:12px
+}
+.portal-ui .portal-nav-toggle{
+    display:none
+}
+@media(min-width:1800px){
+    .portal-ui .shell{
+        max-width:1940px;
+        margin:auto
+    }
+    .portal-ui .content{
+        max-width:1700px
+    }
+}
+@media(max-width:1100px){
+    .portal-ui .sidebar{
+        flex-basis:220px;
+        width:220px
+    }
+    .portal-ui .content{
+        padding:24px
+    }
+    .portal-ui .topbar{
+        padding:16px 24px
+    }
+}
+@media(max-width:900px){
+    .portal-ui .shell{
+        display:block
+    }
+    .portal-ui .sidebar{
+        width:100%;
+        border-right:0;
+        border-bottom:1px solid var(--nb-border);
+        padding:0
+    }
+    .portal-ui .content{
+        width:100%;
+        padding:24px 20px
+    }
+    .portal-ui .portal-nav-toggle:not([hidden]){
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        width:100%;
+        padding:12px 20px;
+        min-height:48px;
+        border:0;
+        border-bottom:1px solid var(--nb-border);
+        background:#e8ebef;
+        color:var(--nb-navy);
+        font:700 14px Arial,Helvetica,sans-serif;
+        text-align:left
+    }
+    .portal-ui .portal-nav-toggle:after{
+        content:'+';
+        font-size:22px
+    }
+    .portal-ui .portal-nav-toggle[aria-expanded=true]:after{
+        content:'−'
+    }
+    .portal-ui .sidebar a,.portal-ui .sidebar summary{
+        padding-top:12px;
+        padding-bottom:12px
+    }
+    .portal-ui .content h1{
+        font-size:25px
+    }
+}
+@media(max-width:600px){
+    .portal-ui .topbar{
+        padding:14px 16px;
+        gap:12px;
+        flex-wrap:wrap
+    }
+    .portal-ui .brand b{
+        font-size:19px
+    }
+    .portal-ui .account{
+        margin-left:auto
+    }
+    .portal-ui .admin-profile-name{
+        display:none
+    }
+    .portal-ui .content{
+        padding:20px 16px 36px
+    }
+    .portal-ui .content h1{
+        font-size:24px;
+        margin-bottom:20px
+    }
+    .portal-ui .content h2{
+        font-size:20px
+    }
+    .portal-ui .content :is(.records-panel,.records-identity,.registration-summary,.program-panel,.department-card){
+        padding:18px;
+        margin-bottom:20px
+    }
+    .portal-ui .content .portal-filters{
+        padding:16px;
+        gap:14px
+    }
+    .portal-ui .portal-filters>.portal-field,.portal-ui .portal-filters>label,.portal-ui .portal-filters>.form-group{
+        flex-basis:100%
+    }
+    .portal-ui .content .portal-filters>button{
+        width:100%
+    }
+    .portal-ui .content table :is(th,td){
+        padding:12px
+    }
+    .portal-ui .content table{
+        min-width:560px
+    }
+    .portal-ui .content .registration-table{
+        min-width:1000px
+    }
+    .portal-ui .content input,.portal-ui .content select,.portal-ui .content textarea{
+        font-size:16px
+    }
+    .portal-ui .content .department-workspace{
+        grid-template-columns:minmax(0,1fr)
+    }
+    .portal-ui .content form{
+        max-width:100%
+    }
+}
+@media(prefers-reduced-motion:reduce){
+    .portal-ui *{
+        scroll-behavior:auto!important
+    }
+}
+.portal-ui .content :is(p[role=alert],.error-message,.department-notice.error){
+    padding:14px 16px;
+    border:1px solid #d7b0b0;
+    border-left:4px solid #9d3030;
+    border-radius:4px;
+    background:#fff3f2;
+    color:#742323;
+    margin:16px 0;
+    overflow-wrap:anywhere
+}
+.portal-ui .content :is(.portal-success,.registration-success,.alert.success){
+    padding:14px 16px;
+    border:1px solid #aac7b2;
+    border-left:4px solid #356748;
+    border-radius:4px;
+    background:#edf6ef;
+    color:#254d34;
+    margin:16px 0
+}
+.portal-ui .content .portal-empty-state{
+    padding:24px;
+    border:1px dashed #b9c3d0;
+    border-radius:6px;
+    background:#fff;
+    color:var(--nb-muted)
+}
+.portal-ui .content dialog{
+    max-width:calc(100vw - 32px);
+    border:1px solid #aab6c5;
+    border-radius:8px;
+    padding:24px;
+    color:#24344b;
+    background:#fff
+}
+.portal-ui .content dialog::backdrop{
+    background:#14223599
+}
+.portal-ui .content dialog form{
+    display:flex;
+    justify-content:flex-end;
+    flex-wrap:wrap;
+    gap:12px
+}
+.portal-ui .content :is(.btn.light,.btn.secondary,button.secondary){
+    background:#fff;
+    color:var(--nb-navy);
+    border-color:#aab6c5
+}
+.portal-ui .content :is(.btn.light,.btn.secondary,button.secondary):hover{
+    background:#e8ebef
+}
+.portal-ui .content :is(input:not([type=submit]),select,textarea){
+    font-weight:400
+}
+.portal-ui .content .portal-edit-form{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:20px;
+    background:#fff;
+    padding:22px;
+    border:1px solid var(--nb-border);
+    border-radius:8px;
+    margin:20px 0
+}
+.portal-ui .portal-edit-form>.portal-field,.portal-ui .portal-edit-form>label{
+    display:grid;
+    gap:7px;
+    min-width:0;
+    align-content:start
+}
+.portal-ui .portal-edit-form :is(.portal-field>input,.portal-field>select,.portal-field>textarea,label>input:not([type=checkbox]):not([type=radio]),label>select,label>textarea){
+    display:block;
+    width:100%;
+    max-width:100%
+}
+.portal-ui .portal-edit-form>:is(fieldset,h2,h3,p,div:not(.portal-field),label:has(input[type=checkbox]),label:has(input[type=radio])){
+    grid-column:1/-1
+}
+.portal-ui .portal-edit-form>button{
+    justify-self:start
+}
+.portal-ui .content .portal-edit-form .portal-field label{
+    margin:0
+}
+@media(max-width:600px){
+    .portal-ui .content .portal-edit-form{
+        grid-template-columns:minmax(0,1fr);
+        padding:18px;
+        gap:18px
+    }
+    .portal-ui .portal-edit-form>button{
+        justify-self:stretch
+    }
+}
+.portal-ui .portal-actions{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin:18px 0
+}
+.portal-ui .account .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:44px;
+    padding:10px 16px;
+    border-radius:4px;
+    font-size:14px
+}
+.portal-ui .topbar :is(a,button):focus-visible{
+    outline-color:var(--nb-gold)
+}
+.portal-ui .content :is(.muted,.program-muted,.department-help,.help-text){
+    color:var(--nb-muted)
+}
+.portal-ui .content .portal-filters select[name=department]{
+    width:100%;
+    min-width:0;
+    max-width:100%
+}
+.portal-ui .portal-filters>.portal-field,.portal-ui .portal-filters>label,.portal-ui .portal-edit-form>.portal-field,.portal-ui .portal-edit-form>label{
+    grid-template-columns:minmax(0,1fr)
+}
+.portal-ui .content dialog:modal{
+    position:fixed;
+    inset:0;
+    margin:auto;
+    width:min(480px,calc(100vw - 32px));
+    max-height:calc(100svh - 32px);
+    overflow:auto
+}
+.portal-ui .portal-edit-form label:has(input[type=checkbox]),.portal-ui .portal-edit-form label:has(input[type=radio]){
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    min-height:44px;
+    font-weight:400
+}
+.portal-ui .portal-edit-form label :is(input[type=checkbox],input[type=radio]){
+    flex-shrink:0;
+    margin-top:2px
+}
+.portal-ui .portal-edit-form>.portal-choice{
+    display:flex;
+    flex-direction:row-reverse;
+    align-items:flex-start;
+    gap:10px;
+    grid-column:1/-1
+}
+.portal-ui .portal-choice label{
+    flex:1
+}

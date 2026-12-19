@@ -1,0 +1,1279 @@
+{
+  "packetVersion": 1,
+  "kind": "northbridge-curriculum-design-review",
+  "status": "proposed-owner-review",
+  "executable": false,
+  "academicActivationAllowed": false,
+  "institutionalAuthority": "Northbridge project proposal; not SUNY Old Westbury curriculum certification",
+  "policyRevision": "nb-graduate-owner-20261120-r1",
+  "programIdentity": {
+    "programKey": null,
+    "graduateParentId": null,
+    "identityApproval": null,
+    "hostDepartmentProposal": 1,
+    "hostApproval": null,
+    "trackProposal": "doctoral-research"
+  },
+  "term": {
+    "proposedFirstTerm": 4054,
+    "proposedSemesterId": 2,
+    "label": "Spring 2027",
+    "effectiveTermApproved": null,
+    "bindingTerm": null,
+    "historicalApplicabilityApproved": false
+  },
+  "studentBindings": [],
+  "sourceReview": "database/graduate/computing125-source-review.json",
+  "requiredApprovalKinds": [
+    "program-identity",
+    "department-host",
+    "curriculum-and-course-versions",
+    "prerequisite-corequisite-graphs",
+    "milestone-supervisor-eligibility",
+    "historical-career-and-degree-applicability",
+    "student-specific-transition-or-admission",
+    "offerings-and-calendar",
+    "registrar-completion",
+    "final-clearance-authority"
+  ],
+  "finalClearanceAuthority": null,
+  "designId": "cs-phd",
+  "proposedDegreeCode": "NB-PHD-CS",
+  "proposedVersionLabel": "nb-cs-phd:2026-2027:project-draft1",
+  "degreeLevel": "PhD",
+  "title": "Computer Science, Ph.D.",
+  "credits": 72,
+  "minimumCoursePoints": 3.0,
+  "minimumCareerGpa": 3.0,
+  "minimumDegreeGpa": 3.0,
+  "courses": {
+    "CS1501": {
+      "key": "CS1501",
+      "physicalCourseId": "CS1501",
+      "proposedSymbol": null,
+      "title": "Advanced Algorithms",
+      "credits": 4,
+      "physicalDefinitionHash": "0a388a41e9cfcca10f6e3a31aa6580a105a9ffa5e5c168b205eec452721b6205",
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "recordedDepartment": 1,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": "CS1501",
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "CS1502": {
+      "key": "CS1502",
+      "physicalCourseId": "CS1502",
+      "proposedSymbol": null,
+      "title": "Distributed Systems",
+      "credits": 4,
+      "physicalDefinitionHash": "8b903dba4dd26a750042a5348fa7fdd217be7bc97f8c11c3f8c5703292407e4d",
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "recordedDepartment": 1,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": "CS1502",
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "CS1503": {
+      "key": "CS1503",
+      "physicalCourseId": "CS1503",
+      "proposedSymbol": null,
+      "title": "Machine Learning",
+      "credits": 4,
+      "physicalDefinitionHash": "a8df47281dcde605d640f303407f5c699d74f53c32a36f88ca44b040292c23c7",
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "recordedDepartment": 1,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": "CS1503",
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "CS1504": {
+      "key": "CS1504",
+      "physicalCourseId": "CS1504",
+      "proposedSymbol": null,
+      "title": "Advanced Cybersecurity",
+      "credits": 4,
+      "physicalDefinitionHash": "571e6dd888c29748bf39d5dd6a09fd4c757014f63ee53a1d01d770a8dc4298c6",
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "recordedDepartment": 1,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": "CS1504",
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "CS1505": {
+      "key": "CS1505",
+      "physicalCourseId": "CS1505",
+      "proposedSymbol": null,
+      "title": "Advanced Database Research",
+      "credits": 4,
+      "physicalDefinitionHash": "174fd17dbb21c8603a1ca1af927972723b4976cbfca8d48e956cd4c7400a1ed2",
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "recordedDepartment": 1,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": "CS1505",
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "CS1506": {
+      "key": "CS1506",
+      "physicalCourseId": "CS1506",
+      "proposedSymbol": null,
+      "title": "Software Architecture",
+      "credits": 4,
+      "physicalDefinitionHash": "8e9658ec0e2447f42ee37b2b9a75ecc897a3976841c47367265f6dd4712c47c3",
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "recordedDepartment": 1,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": "CS1506",
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-RM": {
+      "key": "PROPOSED-CS-PHD-RM",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-RM",
+      "title": "Computing Research Methods",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-TA": {
+      "key": "PROPOSED-CS-PHD-TA",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-TA",
+      "title": "Advanced Computing Theory",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-RS": {
+      "key": "PROPOSED-CS-PHD-RS",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-RS",
+      "title": "Computing Research Seminar",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [],
+      "supervisorAuthority": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R1": {
+      "key": "PROPOSED-CS-PHD-R1",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R1",
+      "title": "Doctoral Research Unit 1",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R2": {
+      "key": "PROPOSED-CS-PHD-R2",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R2",
+      "title": "Doctoral Research Unit 2",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R3": {
+      "key": "PROPOSED-CS-PHD-R3",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R3",
+      "title": "Doctoral Research Unit 3",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R4": {
+      "key": "PROPOSED-CS-PHD-R4",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R4",
+      "title": "Doctoral Research Unit 4",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R5": {
+      "key": "PROPOSED-CS-PHD-R5",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R5",
+      "title": "Doctoral Research Unit 5",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R6": {
+      "key": "PROPOSED-CS-PHD-R6",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R6",
+      "title": "Doctoral Research Unit 6",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R7": {
+      "key": "PROPOSED-CS-PHD-R7",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R7",
+      "title": "Dissertation Research Unit 1",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R8": {
+      "key": "PROPOSED-CS-PHD-R8",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R8",
+      "title": "Dissertation Research Unit 2",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    },
+    "PROPOSED-CS-PHD-R9": {
+      "key": "PROPOSED-CS-PHD-R9",
+      "physicalCourseId": null,
+      "proposedSymbol": "PROPOSED-CS-PHD-R9",
+      "title": "Dissertation Research Unit 3",
+      "credits": 4,
+      "physicalDefinitionHash": null,
+      "courseVersionKey": null,
+      "courseVersionApproval": null,
+      "firstTermApproval": null,
+      "lastTerm": null,
+      "prerequisites": null,
+      "corequisites": null,
+      "graphApproval": null,
+      "minimumOverride": null,
+      "specialGrades": [
+        "CR",
+        "NC"
+      ],
+      "supervisorAuthority": null,
+      "specialGradeApproval": null,
+      "versionDesign": {
+        "degreeLevel": "PhD",
+        "programDesign": "cs-phd",
+        "physicalIdentity": null,
+        "newPhysicalIdentity": null,
+        "versionKeyProposal": "{approved-program-code}:{exact-physical-id}:2027-spring:r1",
+        "firstTermProposal": 4054,
+        "firstTermApproved": null,
+        "lastTerm": null,
+        "source": "owner-approved Northbridge project packet pending; not institutional edition certification",
+        "historicalReuse": "separate explicit course-version/equivalency and term evidence required",
+        "prerequisiteGraphState": "review-required",
+        "corequisiteGraphState": "review-required"
+      }
+    }
+  },
+  "requirements": {
+    "required": [
+      "CS1501",
+      "CS1502",
+      "CS1503",
+      "CS1504",
+      "CS1505",
+      "CS1506",
+      "PROPOSED-CS-PHD-RM",
+      "PROPOSED-CS-PHD-TA",
+      "PROPOSED-CS-PHD-RS",
+      "PROPOSED-CS-PHD-R1",
+      "PROPOSED-CS-PHD-R2",
+      "PROPOSED-CS-PHD-R3",
+      "PROPOSED-CS-PHD-R4",
+      "PROPOSED-CS-PHD-R5",
+      "PROPOSED-CS-PHD-R6",
+      "PROPOSED-CS-PHD-R7",
+      "PROPOSED-CS-PHD-R8",
+      "PROPOSED-CS-PHD-R9"
+    ],
+    "electives": [],
+    "courseworkCourses": [
+      "CS1501",
+      "CS1502",
+      "CS1503",
+      "CS1504",
+      "CS1505",
+      "CS1506",
+      "PROPOSED-CS-PHD-RM",
+      "PROPOSED-CS-PHD-TA",
+      "PROPOSED-CS-PHD-RS"
+    ],
+    "researchCourses": [
+      "PROPOSED-CS-PHD-R1",
+      "PROPOSED-CS-PHD-R2",
+      "PROPOSED-CS-PHD-R3",
+      "PROPOSED-CS-PHD-R4",
+      "PROPOSED-CS-PHD-R5",
+      "PROPOSED-CS-PHD-R6",
+      "PROPOSED-CS-PHD-R7",
+      "PROPOSED-CS-PHD-R8",
+      "PROPOSED-CS-PHD-R9"
+    ],
+    "courseworkCredits": 36,
+    "researchCredits": 36,
+    "milestones": [
+      "supervisor-approved",
+      "committee-approved",
+      "qualifying-exam",
+      "proposal-approved",
+      "ethics-reviewed",
+      "candidacy-approved",
+      "research-unit-1",
+      "research-unit-2",
+      "research-unit-3",
+      "research-unit-4",
+      "research-unit-5",
+      "research-unit-6",
+      "research-unit-7",
+      "research-unit-8",
+      "research-unit-9",
+      "dissertation-approved",
+      "defense-passed",
+      "deposit-accepted"
+    ]
+  },
+  "residency": {
+    "minimum": 54,
+    "residentOnlyCourses": [
+      "PROPOSED-CS-PHD-R1",
+      "PROPOSED-CS-PHD-R2",
+      "PROPOSED-CS-PHD-R3",
+      "PROPOSED-CS-PHD-R4",
+      "PROPOSED-CS-PHD-R5",
+      "PROPOSED-CS-PHD-R6",
+      "PROPOSED-CS-PHD-R7",
+      "PROPOSED-CS-PHD-R8",
+      "PROPOSED-CS-PHD-R9"
+    ],
+    "authority": "New doctoral proposal; G07 doctoral activation remains deferred",
+    "granularityNote": "Normally at least56resident with4creditunits;54is minimum, not automatic18credittransfer acceptance"
+  },
+  "milestones": [
+    {
+      "code": "supervisor-approved",
+      "dependsOn": [],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "Exact student/program/version supervisor appointment, qualifications, department and capacity reviewed; existing advising/teaching assignment is insufficient.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "committee-approved",
+      "dependsOn": [
+        "supervisor-approved"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "At least3unique individually reviewed members including eligible FT supervisor; explicit membership/scope/term and conflict review; Write Admin records approved membership.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "qualifying-exam",
+      "dependsOn": [
+        "committee-approved"
+      ],
+      "requiredCourses": [
+        "CS1501",
+        "CS1502",
+        "CS1503",
+        "CS1504",
+        "CS1505",
+        "CS1506"
+      ],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "Six named4credit CS courses completed atB or better (24credits); career+degreeGPA>=3; recorded exam result; all current committee signoffs; maximum2attempts proposed.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "proposal-approved",
+      "dependsOn": [
+        "qualifying-exam"
+      ],
+      "requiredCourses": [
+        "PROPOSED-CS-PHD-RM",
+        "PROPOSED-CS-PHD-RS"
+      ],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "Versioned research plan, methodology, scope, expected contribution and committee signoffs on exact artifact.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "ethics-reviewed",
+      "dependsOn": [
+        "proposal-approved"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "Specific approval/exemption or reviewed not-applicable decision by appropriate research authority; no assumed exemption.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "candidacy-approved",
+      "dependsOn": [
+        "ethics-reviewed"
+      ],
+      "requiredCourses": [
+        "CS1501",
+        "CS1502",
+        "CS1503",
+        "CS1504",
+        "CS1505",
+        "CS1506",
+        "PROPOSED-CS-PHD-RM",
+        "PROPOSED-CS-PHD-TA",
+        "PROPOSED-CS-PHD-RS"
+      ],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "Supervisor,committee,qualifying,proposal andethics evidence valid for exact current student/program/version.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-1",
+      "dependsOn": [
+        "candidacy-approved"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R1",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-2",
+      "dependsOn": [
+        "research-unit-1"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R2",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-3",
+      "dependsOn": [
+        "research-unit-2"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R3",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-4",
+      "dependsOn": [
+        "research-unit-3"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R4",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-5",
+      "dependsOn": [
+        "research-unit-4"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R5",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-6",
+      "dependsOn": [
+        "research-unit-5"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R6",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-7",
+      "dependsOn": [
+        "research-unit-6"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R7",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-8",
+      "dependsOn": [
+        "research-unit-7"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R8",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "research-unit-9",
+      "dependsOn": [
+        "research-unit-8"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "relatedCourseKey": "PROPOSED-CS-PHD-R9",
+      "progressArtifactApprovalPrecedesCR": true,
+      "deliverables": "Unit-specific research plan and completed progress artifact; eligible supervisor recommendation and Write Admin milestone approval. This progress evidence precedes CR and does not depend on already awarding that CR.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "dissertation-approved",
+      "dependsOn": [
+        "research-unit-9"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "All9progress milestones and complete dissertation artifact approved by current committee; academic credit and termcompletion remain separate.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "defense-passed",
+      "dependsOn": [
+        "dissertation-approved"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "Recorded event/current committee attendance and signoffs; all required revisions resolved; no fabricated deadline or automatic passage.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    },
+    {
+      "code": "deposit-accepted",
+      "dependsOn": [
+        "defense-passed"
+      ],
+      "requiredCourses": [],
+      "approvalRule": "G12-plus-unapproved-doctoral-committee-contract",
+      "approved": false,
+      "deliverables": "Final approved artifact and required materials accepted by designated deposit authority; authority pending.",
+      "sourceAndVersionBinding": [
+        "studentId",
+        "assignmentId",
+        "programVersionHash",
+        "milestoneCode",
+        "artifactId",
+        "artifactHash",
+        "reviewerEligibility",
+        "approvalTimestamp",
+        "revocationState"
+      ]
+    }
+  ],
+  "newPolicyProposals": {
+    "entry": "relevant prior Masters or explicitly approved alternative; no existing student reclassification",
+    "qualifying": {
+      "minimumDoctoralCourseworkCredits": 24,
+      "requiredCourses": [
+        "CS1501",
+        "CS1502",
+        "CS1503",
+        "CS1504",
+        "CS1505",
+        "CS1506"
+      ],
+      "minimumGradePoints": 3.0,
+      "minimumCareerAndDegreeGpa": 3.0,
+      "maximumAttempts": 2,
+      "secondFailure": "standing review only; no automatic dismissal",
+      "beforeResearchCredit": true
+    },
+    "committee": {
+      "minimumUniqueMembers": 3,
+      "supervisorIncluded": true,
+      "supervisor": "assigned eligible full-time Faculty with separately reviewed appropriate department and doctoral supervision qualifications",
+      "otherMembers": "two or more individually reviewed non-conflicted members; no inferred eligibility from teaching/advising",
+      "approval": "committee membership/replacements require source-bound review and Write Admin record",
+      "academicDecisions": "all current committee members approve qualifying/proposal/dissertation/defense evidence; missing or conflicting signoff requires review",
+      "externalMemberRule": "external members not automatically supported; explicit qualification and identity authority required"
+    },
+    "research": {
+      "credits": 36,
+      "uniqueUnits": 9,
+      "creditsEach": 4,
+      "repeatableForAdditionalEarnedCredit": false,
+      "grading": [
+        "CR",
+        "NC"
+      ],
+      "CRrequires": "independent course designation, reviewed progress artifact, G12 supervisor recommendation and Write Admin milestone approval",
+      "NCrequires": "authorized graduate grade evidence; no earned credit; repeating failed unit uses existing G04 review rules",
+      "passedUnitRepeat": "prohibited; no second earned credit",
+      "doctoralRulesApproved": false
+    },
+    "defense": {
+      "outcomes": [
+        "pending",
+        "pass",
+        "revise",
+        "fail"
+      ],
+      "revisionClearance": "all required revisions and current committee signoffs before pass",
+      "attemptLimit": null,
+      "deadline": null
+    },
+    "deposit": {
+      "requirements": [
+        "final approved dissertation artifact hash",
+        "required revisions complete",
+        "current committee signoffs",
+        "recorded deposit acceptance by separately designated authority"
+      ],
+      "depositAuthority": null
+    },
+    "finalGraduationAuthority": null,
+    "priorAwardOverlap": {
+      "automaticCredit": false,
+      "passingRepeatException": false,
+      "samePhysicalCourseAlreadyPassed": "review-required; never require prohibited re-enrollment or assume transfer/degree reuse",
+      "possibleResolution": "explicit historical applicability or approved substitution/doctoral identity route; source/version/person evidence and G06 cap must be satisfied",
+      "decisionApproved": null
+    },
+    "candidacyCourseworkCredits": 36,
+    "candidacyCourseworkRequirement": "all9coursework units atB or better; approved career/degreeGPA>=3.0; no research credit before approved candidacy"
+  },
+  "approvalPacketPlan": {
+    "sourceAuthority": "Northbridge-project; no Old Westbury degree equivalence",
+    "sourceApprovalPacket": null,
+    "sourceArtifactHash": null,
+    "identityPacket": null,
+    "mappingPacket": null,
+    "curriculumPacket": null,
+    "studentAdmissionOrTransitionPacket": null,
+    "progressionContext": null,
+    "registryActivation": false,
+    "legacyMajor1ReusedAsGraduateParent": false,
+    "newParentIdentityAllocation": "pending separate exact MS/PhD identity publication; preserve mandatory Student.major_ID FK",
+    "publicationOrder": [
+      "operator reviewed project-source artifact",
+      "degree-specific parent identity",
+      "exact immutable program/policy/course versions",
+      "exact program-course and identity-version mappings",
+      "separate reviewed prospective/person or legacy-transition packet"
+    ],
+    "historicalApproach": "preserve original attempts; never resolve historical applicability from current names or proposed effective term"
+  },
+  "implementationState": {
+    "designStructure": "ready-for-validation",
+    "operationalPublication": "blocked-owner-approval",
+    "courseGraphs": "allunverified; no implicit none",
+    "supervisoryApproval": "not established",
+    "historicalStudentBindings": "none",
+    "realRegistrationOrGrading": "blocked",
+    "formalGraduation": "blocked"
+  },
+  "admissionScope": {
+    "personSpecificApproval": null,
+    "originalAdmissionsPresumed": false,
+    "existingStudentRebinding": false,
+    "minimumPriorDegreeAdmissionGpa": null,
+    "reviewedFoundationDefinition": null,
+    "prospectiveRequirements": "relevant prior Masters or separately approved route proposal",
+    "priorDegreeTransferAutomatic": false
+  }
+}

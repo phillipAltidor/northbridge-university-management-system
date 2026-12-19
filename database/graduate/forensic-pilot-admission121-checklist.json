@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "kind": "review-only-forensic-pilot-admission-checklist",
+  "executable": false,
+  "academicActivationAllowed": false,
+  "personStatus": "pending-by-owner-decision",
+  "personHash": null,
+  "employment": null,
+  "authorizationPacket": null,
+  "program": {
+    "key": "nb-fa-ms:2026-2027:project-r1",
+    "hash": "bbb707217d96ded7888b10d93f3b87bd7a1af552ffe3697aaba122b589aee6f2",
+    "majorId": 113,
+    "departmentId": 11,
+    "identityKey": "b773e8646d065d167a06f2690b2962f0b656028652d14ef10f16fc3da915541b",
+    "mappingId": "88c546aea0530ae5de87e964daa27fa2",
+    "policyKey": "nb-fa-ms:2026-2027:project-policy-r1",
+    "policyHash": "4c19daad6db68e64d287d1866f98ffdd8c10126975c6a273b86e47513b989007",
+    "firstTerm": 4054,
+    "semesterId": 2,
+    "award": "MS",
+    "degreeLevel": "Masters",
+    "term": 4054,
+    "entry": "first-year"
+  },
+  "expectedInitialization": {
+    "studentYear": 1,
+    "graduateProgramYear": 1,
+    "earnedCredits": 0,
+    "thesis": null,
+    "undergraduateSubtype": false,
+    "exactlyOneGraduateEmploymentSubtype": true,
+    "advisorsCreated": 0,
+    "enrollmentsCreated": 0,
+    "transferCreditsGranted": 0
+  },
+  "requiredPrivateEvidence": [
+    "owner-authorized-new-person-and-duplicate-identity-review",
+    "verified-bachelor-conferral-before-start",
+    "official-transcripts-all-institutions",
+    "reviewed-foundation-qualifications-no-title-based-waiver",
+    "documented-GMAT-score-or-person-specific-approved-waiver-and-conflict-resolution",
+    "two-recommendation-artifacts",
+    "career-goals-and-strengths-essay",
+    "individual-admissions-decision-and-Spring-entry-approval",
+    "exact-first-year-FT-or-PT-selection",
+    "approved-version-bound-rule-and-academic-activation-contract"
+  ],
+  "sourceFacts": {
+    "bachelorBeforeStart": "current general/program pages; not person proof",
+    "springEntry": "current FA page describes limited qualified Spring admissions; not a guaranteed seat",
+    "GMATProgramPage": "score within five years or one of five reviewed waiver routes",
+    "GMATGeneralPage": "Accounting-only requirement; FA conflict unresolved",
+    "minimumAdmissionGPA": null,
+    "minimumGMATScore": null,
+    "GMATWaiverAccountingThreshold": {
+      "overallGPA": 3.5,
+      "accountingGPA": 3.5,
+      "accountingCreditsIfBusinessDegree": 24,
+      "auditingRequired": true,
+      "automaticWaiver": false
+    },
+    "otherListedWaiverRoutes": [
+      "four-parts-CPA-passed",
+      "bar-admission",
+      "MBA-or-business-related-masters",
+      "CFA-with-bachelor"
+    ],
+    "foundationCoreGraduateCoursesAlreadyIn30": [
+      "BU7555",
+      "BU7556",
+      "BU7560"
+    ],
+    "preAdmissionFoundationCourseList": "unresolved; do not import Accounting or certificate requirements",
+    "immunization": "separate registration compliance; do not invent a hold or medical status"
+  },
+  "safePilotRoutesForReview": [
+    "Fully qualified Accounting applicant with individually reviewed prior coursework and valid official GMAT result; no waiver assumed",
+    "Individually reviewed applicant with explicit approved GMAT-waiver evidence; no degree-title-only waiver"
+  ],
+  "bindingProcedure": [
+    "Review exact private person/profile hash; select Masters and exact FT/PT",
+    "Verify immutable program/mapping/source/policy hashes and Spring ordinal4054/semester2",
+    "Resolve source conflicts, qualification evidence and separate operational admission authorization",
+    "Use accepted Write-Admin+CSRF+nonce service only after owner activation approval",
+    "Commit User/Login/Student/Graduate/subtype/profile/assignment/receipt atomically",
+    "Revalidate person, approvals and version hashes before commit; rollback all partial identity rows"
+  ],
+  "pendingApprovals": [
+    "Exact applicant and FT/PT (owner explicitly left pending)",
+    "Individual foundation and GMAT/admissions findings with source evidence",
+    "Applicable prerequisite/corequisite graph approval",
+    "Immutable-version-safe operational authorization without editing finalized r1",
+    "Offering/faculty/meeting/grading/term-completion/milestone/clearance evidence remains separate"
+  ]
+}

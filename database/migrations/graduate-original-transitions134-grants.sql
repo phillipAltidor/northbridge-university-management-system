@@ -1,0 +1,4 @@
+-- Template only: operator substitutes exact independently approved fresh target and runtime principal.
+-- Runtime gets SELECT and INSERT only; never UPDATE/DELETE/ALTER/DROP/TRIGGER or global privileges.
+-- GRANT SELECT, INSERT ON `EXACT_FRESH_TARGET`.`NB_GraduateOriginalTransition` TO 'EXACT_RUNTIME'@'127.0.0.1';
+-- Existing target-scoped SELECT/INSERT NB_GraduateAssignment privileges are reused.

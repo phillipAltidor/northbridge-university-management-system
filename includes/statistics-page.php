@@ -1,0 +1,5 @@
+<?php
+declare(strict_types=1);require_once __DIR__.'/layout.php';require_role(['StatStaff']);require_once __DIR__.'/statistics-access.php';require_statistics_identity($pdo);header('Cache-Control: no-store, private');header('X-Robots-Tag: noindex, nofollow');
+function statistics_get(array $allowed):array{if(array_diff(array_keys($_GET),$allowed))throw new StatisticsDenied('Only the displayed report filters are permitted. Individual-user, grade and arbitrary cohort filters are unavailable.');foreach($_GET as$v)if(!is_string($v)||mb_strlen($v)>100)throw new StatisticsDenied('Choose valid report filters.');return $_GET;}
+function statistics_readonly():void{if(!in_array($_SERVER['REQUEST_METHOD'],['GET','HEAD'],true)){http_response_code(405);header('Allow: GET, HEAD');exit('Statistics reports are read-only.');}}
+function statistics_error(Throwable $e):string{if($e instanceof DomainException){if(http_response_code()===200)http_response_code(422);return$e->getMessage();}http_response_code(503);return'The operation could not be confirmed. Reload and check its status before retrying.';}

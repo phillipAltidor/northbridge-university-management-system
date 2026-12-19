@@ -1,0 +1,18 @@
+-- PROPOSED FINAL RELEASE152 MAIL WORKER PRIVILEGES; source-only, not executed.
+-- Derived from accepted151 object/column grants; schema identities match deploy/schema151.sql.
+-- Validate and substitute DATABASE, WORKER_USER and WORKER_HOST before installation.
+-- Use fresh previously unprivileged principals with no inherited/default roles; provision credentials privately.
+-- Adding GRANTs never removes old privileges. Existing principals require separately approved SHOW GRANTS review/convergence.
+-- This file never creates users, changes credentials or revokes privileges.
+-- Apply only to the separately owner-approved deployment target. Literal placeholders are not installable values.
+-- No global/schema-wide privilege, DDL, GRANT OPTION, password or test-only mailbox identity access.
+-- Database grants never replace application role/ownership/CSRF/evidence/transaction checks.
+-- Preserve all immutable ledger guards and compatible correction-aware readers/writers.
+-- Only the two queues, their outcome tables and six non-secret Password_Reset lifecycle columns.
+-- No User/Login identity reads: those belonged only to the isolated private mailbox capture.
+
+GRANT SELECT, UPDATE (`attempt_Count`, `delivery_State`, `lease_Token`, `lease_Until`, `next_Attempt`, `sent_At`) ON `{{DATABASE}}`.`NB_AccountNotification` TO '{{WORKER_USER}}'@'{{WORKER_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_AccountNotificationDelivery` TO '{{WORKER_USER}}'@'{{WORKER_HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.`NB_NotificationDelivery` TO '{{WORKER_USER}}'@'{{WORKER_HOST}}';
+GRANT SELECT, UPDATE (`attempt_Count`, `delivery_State`, `lease_Token`, `lease_Until`, `next_Attempt`, `sent_At`) ON `{{DATABASE}}`.`NB_NotificationOutbox` TO '{{WORKER_USER}}'@'{{WORKER_HOST}}';
+GRANT SELECT (`consumed_At`, `email_Hash`, `expires_At`, `request_ID`, `user_ID`, `verified_At`) ON `{{DATABASE}}`.`Password_Reset` TO '{{WORKER_USER}}'@'{{WORKER_HOST}}';

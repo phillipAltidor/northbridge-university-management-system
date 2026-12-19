@@ -1,0 +1,84 @@
+{
+  "version": "nb-graduate-owner-20261120-r1",
+  "authority": "northbridge-project",
+  "approvalScope": "Isolated engineering/calculation only; no real programme/admission/assignment/registration/grade/clearance activation",
+  "ownerApprovalSha256": "198a06710a2fb1a23fd82722dfb5e34773b4bf0b72a41c648ae0269d8a4ca263",
+  "sourceClassification": "Owner-approved Northbridge simulation/project policy; not SUNY OldWestbury academic certification",
+  "gradePoints": {
+    "A": 4.0,
+    "A-": 3.7,
+    "B+": 3.3,
+    "B": 3.0,
+    "B-": 2.7,
+    "C+": 2.3,
+    "C": 2.0,
+    "F": 0.0
+  },
+  "minimumPoints": {
+    "Masters": 2.0,
+    "PhD": 3.0
+  },
+  "minimumCareerGpa": 3.0,
+  "minimumDegreeGpa": 3.0,
+  "repeatGpa": "latest-completed-final",
+  "earnedCredit": "once-from-valid-qualifying-pass",
+  "degreeApplicability": "separately-reviewed-latest-programme-attempt",
+  "transfer": {
+    "minimumPoints": 3.0,
+    "maximumAgeYearsAtAdmission": 5,
+    "maximumCredits": {
+      "Masters": 6,
+      "PhD": 18
+    }
+  },
+  "residency": {
+    "Masters": "degreeCredits-minus-six; allcapstone/clinicalresident",
+    "PhD": null
+  },
+  "load": {
+    "Full-Time": {
+      "maximum": 16,
+      "advisoryMinimum": 9
+    },
+    "Part-Time": {
+      "maximum": 8,
+      "advisoryMinimum": 3
+    }
+  },
+  "standing": {
+    "probationCumulativeBelow": 3.0,
+    "dismissalReviewConsecutiveLowSnapshots": 2,
+    "dismissalReviewTermGpaBelow": 2.0,
+    "failedAttemptReviewAt": 3,
+    "automaticDismissal": false
+  },
+  "deferred": [
+    "PhDresidency",
+    "G13numericTimeLimitsAndGrandfathering",
+    "G15finalClearanceAuthority",
+    "G16doctoralQualifying",
+    "G17doctoralDissertationCommitteeResearchCredit",
+    "G18historicalYearReconciliation"
+  ],
+  "activationAllowed": false,
+  "approvedDecisions": {
+    "G01": "Eight-grade scale recorded above; Northbridge project policy, not official OW certification.",
+    "G02": "Masters C / PhD B defaults; exact source-bound program/course overrides only.",
+    "G03": "Career and mapped-degree GPA independently >=3.0; include failures; compare unrounded values.",
+    "G04": "Latest completed final GPA; retain qualifying passed credit once; separate degree allocation; passing-repeat prohibition retained; third-attempt review only.",
+    "G05": "CR/NC attempted without GPA; CR earned only with independent designation and milestone approval. I attempted/pending; W neither; TC degree-applicable only with approval, no attempted/resident/GPA; NR pending with no totals.",
+    "G06": "Exact approved equivalency; source grade B minimum; five calendar years at admission; Masters6/PhD18 caps; no automatic transfer or resident-only milestone transfer.",
+    "G07": "Masters resident degree credits >=degree total minus6; capstone/clinical resident. Doctoral residency activation deferred.",
+    "G08": "FT maximum16/PT8; proposed minimum9/3 advisory only; no automatic status change.",
+    "G09": "Cumulative<3 after completed graded term probation review; consecutive low cumulative snapshots, semester<2, or third failed attempt dismissal review; no automatic dismissal/drop.",
+    "G10": "Approved exact versioned prerequisite/corequisite graph; C/B defaults only known approved edges without explicit threshold; unknown graph review.",
+    "G11": "Existing approved calendars and America/New_York unchanged.",
+    "G12": "Exact student/assignment/program/version/artifact; eligible assigned FT Faculty recommendation plus Write Admin milestone approval; separate clinical supervision proof; no inferred supervisory eligibility.",
+    "G13": "Approved term completion and registrar evidence before outcomes count; numerical time limits/grandfathering deferred.",
+    "G14": "Preserve catalog rights, exact versions, approved prospective transitions; never automatically rebind.",
+    "G15": "Academic satisfaction separate from final clearance; no automatic degree award; final authority unresolved.",
+    "G16": "Doctoral qualifying/admission/candidacy activation deferred until doctoral definitions approved.",
+    "G17": "Dissertation/committee/research-credit/doctoral residency activation deferred until definitions approved.",
+    "G18": "Future Student.year=graduate career year; subtype.year=current program year; preserve538 historical differences; no reconciliation approval."
+  }
+}

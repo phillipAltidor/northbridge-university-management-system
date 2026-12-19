@@ -1,0 +1,1468 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 6,
+  "departmentRecordHash": "2e99eec757eef6510059a840d5236dd97fb5181a89a51bfca174f6d7a0355958",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:ma-ls:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-ma-ls",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MA-LS-northbridge136-design",
+          "sha256": "060954c0e7c2051e4600c0a13f37a6b4385406bcd17e66a73174adb49716e467",
+          "pageHashes": {
+            "1": "060954c0e7c2051e4600c0a13f37a6b4385406bcd17e66a73174adb49716e467"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "528f3d3f977910f835a95ab356e27092aad5e680cde6fee692c2dae6033450d8",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-20",
+          "sha256": "2555ac66e3836cf01b8a5a0978bb140e23c970f53dd35f38cfe5c8ec9d9966c3",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:ma-ls:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:ma-ls:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:ma-ls:r1",
+    "program_Code": "NB-MA-LS",
+    "program_Name": "Liberal Studies, M.A.",
+    "award": "MA",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "thesis",
+    "review_Status": "verified",
+    "source_ID": "nb135:ma-ls:r1:northbridge-design",
+    "policy_Key": "nb135:ma-ls:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 30,
+      "required": [
+        "nb135:ma-ls:r1:li6000",
+        "nb135:ma-ls:r1:li7510",
+        "nb135:ma-ls:r1:li7520"
+      ],
+      "electives": [
+        {
+          "id": "interdisciplinary-electives",
+          "count": 7,
+          "courses": [
+            "nb135:ma-ls:r1:as6310",
+            "nb135:ma-ls:r1:as6330",
+            "nb135:ma-ls:r1:as6380",
+            "nb135:ma-ls:r1:el6320",
+            "nb135:ma-ls:r1:el6510",
+            "nb135:ma-ls:r1:el6530",
+            "nb135:ma-ls:r1:hi6310",
+            "nb135:ma-ls:r1:hi6510",
+            "nb135:ma-ls:r1:hi6580",
+            "nb135:ma-ls:r1:ml6310",
+            "nb135:ma-ls:r1:sy6310",
+            "nb135:ma-ls:r1:sy6320",
+            "nb135:ma-ls:r1:sy6330",
+            "nb135:ma-ls:r1:sy6340",
+            "nb135:ma-ls:r1:va6310",
+            "nb135:ma-ls:r1:va6320",
+            "nb135:ma-ls:r1:va6330"
+          ]
+        }
+      ],
+      "residentCredits": 24,
+      "residentOnlyCourseKeys": [
+        "nb135:ma-ls:r1:li7510",
+        "nb135:ma-ls:r1:li7520"
+      ],
+      "milestones": [
+        "ls-thematic-plan",
+        "ls-thesis-proposal",
+        "ls-thesis-complete"
+      ],
+      "researchRequirements": [],
+      "constraints": [
+        {
+          "id": "discipline-breadth",
+          "type": "category-count",
+          "attribute": "discipline",
+          "minimumDistinct": 3,
+          "maximumPerCategory": 5,
+          "allocationRole": "elective"
+        },
+        {
+          "id": "approved-theme",
+          "type": "reviewed-course-selection",
+          "minimumCourses": 4,
+          "evidence": "ls-thematic-plan",
+          "allocationRole": "elective"
+        }
+      ],
+      "capstone": {
+        "courseKey": "nb135:ma-ls:r1:li7520",
+        "evidence": "ls-thesis-complete"
+      },
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:ma-ls:r1:li6000": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:as6310": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:as6330": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:as6380": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:el6320": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:el6510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:el6530": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:hi6310": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:hi6510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:hi6580": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:ml6310": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:sy6310": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:sy6320": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:sy6330": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:sy6340": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:va6310": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:va6320": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:va6330": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:li7510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:li7520": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ma-ls:r1:li6300": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        }
+      },
+      "courseAttributes": {
+        "nb135:ma-ls:r1:as6310": {
+          "discipline": "AS"
+        },
+        "nb135:ma-ls:r1:as6330": {
+          "discipline": "AS"
+        },
+        "nb135:ma-ls:r1:as6380": {
+          "discipline": "AS"
+        },
+        "nb135:ma-ls:r1:el6320": {
+          "discipline": "EL"
+        },
+        "nb135:ma-ls:r1:el6510": {
+          "discipline": "EL"
+        },
+        "nb135:ma-ls:r1:el6530": {
+          "discipline": "EL"
+        },
+        "nb135:ma-ls:r1:hi6310": {
+          "discipline": "HI"
+        },
+        "nb135:ma-ls:r1:hi6510": {
+          "discipline": "HI"
+        },
+        "nb135:ma-ls:r1:hi6580": {
+          "discipline": "HI"
+        },
+        "nb135:ma-ls:r1:ml6310": {
+          "discipline": "ML"
+        },
+        "nb135:ma-ls:r1:sy6310": {
+          "discipline": "SY"
+        },
+        "nb135:ma-ls:r1:sy6320": {
+          "discipline": "SY"
+        },
+        "nb135:ma-ls:r1:sy6330": {
+          "discipline": "SY"
+        },
+        "nb135:ma-ls:r1:sy6340": {
+          "discipline": "SY"
+        },
+        "nb135:ma-ls:r1:va6310": {
+          "discipline": "VA"
+        },
+        "nb135:ma-ls:r1:va6320": {
+          "discipline": "VA"
+        },
+        "nb135:ma-ls:r1:va6330": {
+          "discipline": "VA"
+        }
+      },
+      "courseMinimumPoints": [],
+      "catalogueOnlyCourseKeys": [
+        "nb135:ma-ls:r1:li6300"
+      ],
+      "northbridgeDesignVersion": "nb135:ma-ls:r1",
+      "selectedAlternative": "thesis",
+      "permissionDefinitions": [
+        {
+          "code": "ls-thematic-plan",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:ma-ls:r1:li6000"
+          ],
+          "evidenceRequirements": [
+            "Exact prospective elective version list; at least four courses form one coherent theme",
+            "Faculty-advisor recommendation and authorized academic approval; at least three disciplines and no more than five electives from one discipline"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "thesis",
+            "internship"
+          ]
+        },
+        {
+          "code": "ls-thesis-proposal",
+          "dependsOn": [
+            "ls-thematic-plan"
+          ],
+          "requiredCourses": [
+            "nb135:ma-ls:r1:li6000"
+          ],
+          "evidenceRequirements": [
+            "Approved research question, ethical method, literature plan and resident supervisor"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "thesis"
+          ]
+        },
+        {
+          "code": "ls-thesis-complete",
+          "dependsOn": [
+            "ls-thesis-proposal"
+          ],
+          "requiredCourses": [
+            "nb135:ma-ls:r1:li7510",
+            "nb135:ma-ls:r1:li7520"
+          ],
+          "evidenceRequirements": [
+            "Approved thesis manuscript, presentation, revisions and institutional deposit"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "thesis"
+          ]
+        },
+        {
+          "code": "ls-placement-approved",
+          "dependsOn": [
+            "ls-thematic-plan"
+          ],
+          "requiredCourses": [
+            "nb135:ma-ls:r1:li6000"
+          ],
+          "evidenceRequirements": [
+            "At least 24 prior degree credits",
+            "Approved placement, learning agreement and resident supervision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "internship"
+          ]
+        },
+        {
+          "code": "ls-internship-complete",
+          "dependsOn": [
+            "ls-placement-approved"
+          ],
+          "requiredCourses": [
+            "nb135:ma-ls:r1:li6300"
+          ],
+          "evidenceRequirements": [
+            "At least 120 verified placement hours",
+            "Supervisor evaluation and approved analytical paper connecting placement and thematic coursework"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 120,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "internship"
+          ]
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:ma-ls:r1:li6000",
+          "nb135:ma-ls:r1:as6310",
+          "nb135:ma-ls:r1:el6320",
+          "nb135:ma-ls:r1:hi6310"
+        ],
+        [
+          "nb135:ma-ls:r1:sy6310",
+          "nb135:ma-ls:r1:ml6310",
+          "nb135:ma-ls:r1:va6310",
+          "nb135:ma-ls:r1:as6330",
+          "nb135:ma-ls:r1:li7510"
+        ],
+        [
+          "nb135:ma-ls:r1:li7520"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "reviewed-application",
+            "description": "Accredited bachelor degree, complete transcripts, statement of purpose, two recommendations including one academic recommendation, verified identity and a person-specific authorized admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [],
+        "testRequirements": [],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G09 review-based probation/dismissal triggers; no automatic dismissal, enrollment deletion or degree award.",
+        "residencyExplanation": "At least 24 degree credits resident; capstone, thesis and clinical work must be resident. Maximum six individually approved transfer credits under G06.",
+        "programOverrides": []
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MA-LS",
+    "degree": "Masters",
+    "track": "thesis",
+    "department": 6,
+    "name": "Liberal Studies, M.A.",
+    "sourceId": "nb135:ma-ls:r1:northbridge-design",
+    "sourceHash": "0e4b1d453ca37a937f498332491b4cee6129fcff304dfc39a2a01dab077316cb"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "LI6000",
+        "dept_ID": 6,
+        "course_Name": "Core Seminar in Liberal Studies",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed LI6000. Introduces interdisciplinary graduate inquiry, interpretation of evidence, research ethics, and an individually reviewed thematic study plan. Students produce a comparative analytical essay and a feasible research question.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:li6000",
+        "relational_Course_ID": "LI6000",
+        "course_Code": "LI6000",
+        "title": "Core Seminar in Liberal Studies",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "AS6310",
+        "dept_ID": 6,
+        "course_Name": "African American Folklore and Music",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed AS6310. Examines African American folklore and musical traditions through archival interpretation, oral-history methods, and critical cultural analysis. Assessment combines source criticism with an original research essay.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:as6310",
+        "relational_Course_ID": "AS6310",
+        "course_Code": "AS6310",
+        "title": "African American Folklore and Music",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "AS6330",
+        "dept_ID": 6,
+        "course_Name": "Visualizing America",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed AS6330. Analyzes images, museums, media, and public memory in the construction of American identities. Students compare visual archives and produce an evidence-based interpretive project.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:as6330",
+        "relational_Course_ID": "AS6330",
+        "course_Code": "AS6330",
+        "title": "Visualizing America",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "AS6380",
+        "dept_ID": 6,
+        "course_Name": "Latinx Histories",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed AS6380. Investigates Latinx histories using migration, labor, citizenship, and community archives. Students develop a historiographical review and an independently researched case study.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:as6380",
+        "relational_Course_ID": "AS6380",
+        "course_Code": "AS6380",
+        "title": "Latinx Histories",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "EL6320",
+        "dept_ID": 6,
+        "course_Name": "From Homer to Aristotle: Classical Origins of Western Civilization",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed EL6320. Studies classical literature and philosophy from Homer through Aristotle through close reading, historical interpretation, and comparative argument. Students write a sustained critical essay using primary and secondary evidence.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:el6320",
+        "relational_Course_ID": "EL6320",
+        "course_Code": "EL6320",
+        "title": "From Homer to Aristotle: Classical Origins of Western Civilization",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "EL6510",
+        "dept_ID": 6,
+        "course_Name": "Foundations of U.S. Literature",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed EL6510. Examines major problems and methods in the study of United States literature, including canon formation and historical context. Students produce a graduate literary research paper.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:el6510",
+        "relational_Course_ID": "EL6510",
+        "course_Code": "EL6510",
+        "title": "Foundations of U.S. Literature",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "EL6530",
+        "dept_ID": 6,
+        "course_Name": "Topics in Multicultural Literature",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed EL6530. Investigates multicultural literary traditions, translation, representation, and power. Students compare texts using a clearly defended critical method.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:el6530",
+        "relational_Course_ID": "EL6530",
+        "course_Code": "EL6530",
+        "title": "Topics in Multicultural Literature",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "HI6310",
+        "dept_ID": 6,
+        "course_Name": "The French Revolution ( 1789 1815): A Social History",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed HI6310. Studies the social and political history of the French Revolution and Napoleonic era using primary documents and competing historical interpretations. Assessment emphasizes historiography and original argument.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:hi6310",
+        "relational_Course_ID": "HI6310",
+        "course_Code": "HI6310",
+        "title": "The French Revolution ( 1789 1815): A Social History",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "HI6510",
+        "dept_ID": 6,
+        "course_Name": "Topics in U.S. History",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed HI6510. Investigates a focused problem in United States history through archival sources, historiography, and a substantial research paper. The topic and source collection are specified in the reviewed section syllabus.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:hi6510",
+        "relational_Course_ID": "HI6510",
+        "course_Code": "HI6510",
+        "title": "Topics in U.S. History",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "HI6580",
+        "dept_ID": 6,
+        "course_Name": "Topics in Latin American History: Women in Latin America",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed HI6580. Examines women, gender, social movements, and power in Latin American history. Students evaluate documentary evidence and construct a comparative historical analysis.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:hi6580",
+        "relational_Course_ID": "HI6580",
+        "course_Code": "HI6580",
+        "title": "Topics in Latin American History: Women in Latin America",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "ML6310",
+        "dept_ID": 6,
+        "course_Name": "Latin American Cinemas",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed ML6310. Studies Latin American cinema through cultural history, film analysis, and debates about nation, class, and representation. Students develop a critical research project with an explicit analytical framework.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:ml6310",
+        "relational_Course_ID": "ML6310",
+        "course_Code": "ML6310",
+        "title": "Latin American Cinemas",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "SY6310",
+        "dept_ID": 6,
+        "course_Name": "The Sociology of Music and Listening",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed SY6310. Analyzes music production, circulation, and listening as social practices. Students apply sociological theory and evidence to an original cultural case study.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:sy6310",
+        "relational_Course_ID": "SY6310",
+        "course_Code": "SY6310",
+        "title": "The Sociology of Music and Listening",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "SY6320",
+        "dept_ID": 6,
+        "course_Name": "Nationhood, Citizenship, and International Migration",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed SY6320. Examines migration, citizenship, borders, and national belonging using comparative social research. Students critique policy evidence and produce a methodologically explicit research paper.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:sy6320",
+        "relational_Course_ID": "SY6320",
+        "course_Code": "SY6320",
+        "title": "Nationhood, Citizenship, and International Migration",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "SY6330",
+        "dept_ID": 6,
+        "course_Name": "Contemporary Social Theory",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed SY6330. Critically compares contemporary sociological theories and their use in interdisciplinary research. Students defend a theoretical framework for a specific empirical problem.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:sy6330",
+        "relational_Course_ID": "SY6330",
+        "course_Code": "SY6330",
+        "title": "Contemporary Social Theory",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "SY6340",
+        "dept_ID": 6,
+        "course_Name": "Invisible Work",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed SY6340. Investigates unpaid, informal, care, and otherwise obscured labor through theory and empirical studies. Students develop an evidence-based analysis of institutions and inequality.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:sy6340",
+        "relational_Course_ID": "SY6340",
+        "course_Code": "SY6340",
+        "title": "Invisible Work",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "VA6310",
+        "dept_ID": 6,
+        "course_Name": "Case Studies in Graphic Design",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed VA6310. Examines graphic design as cultural communication through historical and contemporary case studies. Students prepare a critical visual analysis and a documented design-research presentation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:va6310",
+        "relational_Course_ID": "VA6310",
+        "course_Code": "VA6310",
+        "title": "Case Studies in Graphic Design",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "VA6320",
+        "dept_ID": 6,
+        "course_Name": "African Visual Traditions in the Americas",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed VA6320. Studies African visual traditions and their transformation in the Americas through objects, archives, and critical scholarship. Students produce a comparative research portfolio.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:va6320",
+        "relational_Course_ID": "VA6320",
+        "course_Code": "VA6320",
+        "title": "African Visual Traditions in the Americas",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "VA6330",
+        "dept_ID": 6,
+        "course_Name": "Curating",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed VA6330. Examines curatorial methods, collection ethics, interpretation, and public engagement. Students create a documented exhibition proposal and critically evaluate its evidence and audience.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:va6330",
+        "relational_Course_ID": "VA6330",
+        "course_Code": "VA6330",
+        "title": "Curating",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "LI7510",
+        "dept_ID": 6,
+        "course_Name": "Thesis Research",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed LI7510. Develops an approved interdisciplinary thesis question, literature review, research method, and initial findings under resident Faculty supervision. Registration requires a reviewed proposal and thematic study plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:li7510",
+        "relational_Course_ID": "LI7510",
+        "course_Code": "LI7510",
+        "title": "Thesis Research",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ma-ls:r1:li6000",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "ls-thesis-proposal"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "LI7520",
+        "dept_ID": 6,
+        "course_Name": "Thesis Workshop",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed LI7520. Completes and revises the interdisciplinary thesis developed in Thesis Research. Students present the work, address Faculty feedback, and deposit an approved final manuscript.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:li7520",
+        "relational_Course_ID": "LI7520",
+        "course_Code": "LI7520",
+        "title": "Thesis Workshop",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ma-ls:r1:li7510",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "LI6300",
+        "dept_ID": 6,
+        "course_Name": "Internship/Field Placement",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed LI6300. Integrates an approved field placement with interdisciplinary graduate study. Students maintain a supervised learning log and submit an analytical paper connecting placement evidence to their approved thematic curriculum.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ma-ls:r1:li6300",
+        "relational_Course_ID": "LI6300",
+        "course_Code": "LI6300",
+        "title": "Internship/Field Placement",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ma-ls:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ma-ls:r1:li6000",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "ls-placement-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_120",
+  "academicActivationAllowed": false,
+  "departmentId": 11,
+  "departmentRecordHash": "c93b7ae92bcd589f2ad4ee2a8d1aaa01d65742b9467d26f7cbae48a11f6a9705",
+  "parentIdentity": {
+    "code": "OW-FA-MS",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 11,
+    "name": "Forensic Accounting, M.S.",
+    "proposedKey": "b773e8646d065d167a06f2690b2962f0b656028652d14ef10f16fc3da915541b",
+    "proposedParentMajorId": 113,
+    "parentIdReserved": false,
+    "published": false
+  },
+  "source": {
+    "source_ID": "nb-fa-ms-owner-project-120",
+    "authority": "northbridge",
+    "source_URL": "northbridge-project://owner/forensic-accounting/2026-11-21",
+    "edition": "Northbridge project; Spring 2027 start",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "authority": "Owner-approved Northbridge project metadata, not edition-certified Old Westbury requirements",
+      "parentProposalHash": "4012339bdb652e067463fd6c9730d0e248b1a64aa90fb0fd1d261db7066c8e1c",
+      "departmentRecordHash": "c93b7ae92bcd589f2ad4ee2a8d1aaa01d65742b9467d26f7cbae48a11f6a9705",
+      "departmentReceipt": {
+        "receiptId": "ed859d5a4ad6185d18ff2bd8e9c63292",
+        "receiptHash": "c7de7cf88cdbaec3c2c811aa24b6facc1edeede2a48470380dd6bd8c3b925f23",
+        "requestHash": "f95691213df47a6efe1c0c43098d74679e78ec2edbacfee276ea686262e52f10",
+        "sourceSHA256": "70bb336ed4ea80292fea8c92d455949f73ceb20c846549ef959412b4b3e89666"
+      },
+      "sourceSnapshots": [
+        {
+          "id": "program",
+          "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting",
+          "retrievedUTC": "2026-11-20T22:55:33.421418+00:00",
+          "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+          "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting",
+          "exitCode": 0,
+          "error": null,
+          "sha256": "a2abf520eaef9e45bcb70a69240018d8af87f60e8d1837b71fb94b7551173fc9",
+          "bytes": 58218,
+          "file": "program.html",
+          "location": "Program overview, degree and study-pattern paragraphs",
+          "evidenceStatus": "Official current award/30-credit description/FT-PT availability; no catalog-edition proof",
+          "edition": "Current webpage, not certified2026–2027 curriculum/policy",
+          "authorizesAcademicActivation": false
+        },
+        {
+          "id": "curriculum",
+          "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+          "retrievedUTC": "2026-11-20T22:55:33.925342+00:00",
+          "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+          "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+          "exitCode": 0,
+          "error": null,
+          "sha256": "143f8ae26aacffa87d15611d368fcf14edb7e74c94989c41bfe80aa37f63f7c5",
+          "bytes": 49776,
+          "file": "curriculum.html",
+          "location": "Curriculum table and supervised-project paragraph",
+          "evidenceStatus": "Nine required plus one of four electives,30credits and BU7591supervised capstone; edition provisional",
+          "edition": "Current webpage, not certified2026–2027 curriculum/policy",
+          "authorizesAcademicActivation": false
+        },
+        {
+          "id": "department",
+          "url": "https://www.oldwestbury.edu/school-business/accounting-taxation-business-law",
+          "retrievedUTC": "2026-11-20T22:55:34.120688+00:00",
+          "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+          "result": "200 https://www.oldwestbury.edu/school-business/accounting-taxation-business-law",
+          "exitCode": 0,
+          "error": null,
+          "sha256": "796a4b81a6f0295fd16f27b23ddbc2434686b4ad8906dc2e172827cc3d12b0c4",
+          "bytes": 61358,
+          "file": "department.html",
+          "location": "Graduate Offerings / Degrees",
+          "evidenceStatus": "Forensic Accounting M.S. listed under Accounting, Taxation & Business Law; no automatic local department equivalence",
+          "edition": "Current webpage, not certified2026–2027 curriculum/policy",
+          "authorizesAcademicActivation": false
+        },
+        {
+          "id": "admissions",
+          "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/admissions-costs",
+          "retrievedUTC": "2026-11-20T22:55:34.215453+00:00",
+          "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+          "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting/admissions-costs",
+          "exitCode": 0,
+          "error": null,
+          "sha256": "e4a8552c61f271add79f0f5faee08b0308135ee55b6b6e046e3e13044fd820e0",
+          "bytes": 51078,
+          "file": "admissions.html",
+          "location": "Admissions Requirements and GMAT Waivers",
+          "evidenceStatus": "Current program-specific application requirements; GMAT conflict unresolved",
+          "edition": "Current webpage, not certified2026–2027 curriculum/policy",
+          "authorizesAcademicActivation": false
+        },
+        {
+          "id": "general-admissions",
+          "url": "https://www.oldwestbury.edu/admissions/graduate-students",
+          "retrievedUTC": "2026-11-20T22:55:34.312877+00:00",
+          "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+          "result": "200 https://www.oldwestbury.edu/admissions/graduate-students",
+          "exitCode": 0,
+          "error": null,
+          "sha256": "0b08c1d5be805225498296511b6806317c432c63a8c676ca85db8f9368c3c35a",
+          "bytes": 79518,
+          "file": "general-admissions.html",
+          "location": "Supporting Application Documents Required / Medical Requirements",
+          "evidenceStatus": "Current general process; GMAT stated only for Accounting; does not resolve program-page conflict",
+          "edition": "Current webpage, not certified2026–2027 curriculum/policy",
+          "authorizesAcademicActivation": false
+        },
+        {
+          "id": "directory",
+          "url": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+          "retrievedUTC": "2026-11-20T22:55:34.564806+00:00",
+          "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+          "result": "200 https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+          "exitCode": 0,
+          "error": null,
+          "sha256": "5d48468328f21bb02df200be50605f7dfc4e567a6c2f5e32d4705f55113ffefd",
+          "bytes": 52355,
+          "file": "directory.html",
+          "location": "Graduate Catalog heading/link",
+          "evidenceStatus": "Labels catoid20as2026–2027; no substantive catalog obtained",
+          "edition": "Current webpage, not certified2026–2027 curriculum/policy",
+          "authorizesAcademicActivation": false
+        },
+        {
+          "id": "graduation",
+          "url": "https://www.oldwestbury.edu/commencement/office-registrar/applying-graduate",
+          "retrievedUTC": "2026-11-20T22:55:34.711412+00:00",
+          "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+          "result": "200 https://www.oldwestbury.edu/commencement/office-registrar/applying-graduate",
+          "exitCode": 0,
+          "error": null,
+          "sha256": "5101291d4fa9ef3fc39de2e70b888efdb228bbd488e62dce5e93bee7e3dac3be",
+          "bytes": 55513,
+          "file": "graduation.html",
+          "location": "Application requirements / Important Notes",
+          "evidenceStatus": "Separate application and conferral; does not establish program-specific clearance thresholds",
+          "edition": "Current webpage, not certified2026–2027 curriculum/policy",
+          "authorizesAcademicActivation": false
+        },
+        {
+          "id": "catalog-index",
+          "url": "http://catalog.oldwestbury.edu/index.php?catoid=20",
+          "result": "200 http://catalog.oldwestbury.edu/index.php?catoid=20",
+          "sha256": "dece3b005cbba07b37b2bd4a21450c8dcba8edf7a5f80b2bd69c0ef68f19b7b3",
+          "bytes": 54553,
+          "location": "Catalog title, selector and main2026–2027GraduateCatalogheading",
+          "evidenceStatus": "Publisher-linked HTTP200catalog index confirms edition identity; no FA curriculum/policy content retrieved",
+          "edition": "2026-2027 index only",
+          "transport": "Exact publicly published HTTP directory link, no credentials/cookies, normal certificate validation on any HTTPS redirect; no insecure flag",
+          "authorizesAcademicActivation": false,
+          "file": "catalog-published-link.html"
+        }
+      ],
+      "approvedDesign": {
+        "degreeTitle": "Forensic Accounting, M.S.",
+        "award": "MS",
+        "awardName": "Master of Science",
+        "degreeLevel": "Masters",
+        "credits": 30,
+        "requiredCourses": 9,
+        "electiveCount": 1,
+        "electiveOptions": 4,
+        "physicalCourses": 13,
+        "firstEffectiveTerm": 4054,
+        "capstone": "BU7591",
+        "authority": "Northbridge project owner",
+        "editionCertified": false
+      },
+      "approvedGlobalPolicy": "nb-graduate-owner-20261120-r1",
+      "editionCertified": false,
+      "academicActivationAllowed": false,
+      "ownerApprovalTranscriptionSHA256": "aafebc752d5f9c901f6902db8feb809b416046bcf2a24d09cfeee157b5d25476",
+      "recordedDecision": "Owner graduate metadata publication authorization 2026-11-21; preserves previously approved project design"
+    }
+  },
+  "policy": {
+    "policy_Key": "nb-fa-ms:2026-2027:project-policy-r1",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb-fa-ms-owner-project-120",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3,
+      "minimumCoursePoints": 2,
+      "grades": {
+        "A": {
+          "points": 4,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1"
+    }
+  },
+  "program": {
+    "program_Key": "nb-fa-ms:2026-2027:project-r1",
+    "program_Code": "OW-FA-MS",
+    "program_Name": "Forensic Accounting, M.S.",
+    "award": "MS",
+    "degree_Level": "Masters",
+    "catalog_Version": "2026-2027",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb-fa-ms-owner-project-120",
+    "policy_Key": "nb-fa-ms:2026-2027:project-policy-r1",
+    "requirements_JSON": {
+      "credits": 30,
+      "firstTerm": 4054,
+      "required": [
+        "nb-fa-ms:BU7555:2026-2027:project-r1",
+        "nb-fa-ms:BU7556:2026-2027:project-r1",
+        "nb-fa-ms:BU7560:2026-2027:project-r1",
+        "nb-fa-ms:BU7562:2026-2027:project-r1",
+        "nb-fa-ms:BU7563:2026-2027:project-r1",
+        "nb-fa-ms:BU7565:2026-2027:project-r1",
+        "nb-fa-ms:BU7566:2026-2027:project-r1",
+        "nb-fa-ms:BU7567:2026-2027:project-r1",
+        "nb-fa-ms:BU7591:2026-2027:project-r1"
+      ],
+      "electives": [
+        {
+          "count": 1,
+          "courses": [
+            "nb-fa-ms:BU7561:2026-2027:project-r1",
+            "nb-fa-ms:BU7564:2026-2027:project-r1",
+            "nb-fa-ms:BU7568:2026-2027:project-r1",
+            "nb-fa-ms:BU7576:2026-2027:project-r1"
+          ]
+        }
+      ],
+      "residentCredits": 24,
+      "capstone": {
+        "courseKey": "nb-fa-ms:BU7591:2026-2027:project-r1",
+        "evidence": "BU7591-supervised-project"
+      },
+      "milestones": [
+        "capstone-supervision-approved"
+      ],
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "curriculumAuthority": "Northbridge project owner",
+      "editionCertified": false,
+      "academicActivationAllowed": false
+    }
+  },
+  "courses": [
+    {
+      "physical": {
+        "course_ID": "BU7555",
+        "dept_ID": 11,
+        "course_Name": "Accounting Information Systems",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7555:2026-2027:project-r1",
+        "relational_Course_ID": "BU7555",
+        "course_Code": "BU7555",
+        "title": "Accounting Information Systems",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7556",
+        "dept_ID": 11,
+        "course_Name": "Advanced Auditing and Assurance Services",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7556:2026-2027:project-r1",
+        "relational_Course_ID": "BU7556",
+        "course_Code": "BU7556",
+        "title": "Advanced Auditing and Assurance Services",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7560",
+        "dept_ID": 11,
+        "course_Name": "Fraud Examination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7560:2026-2027:project-r1",
+        "relational_Course_ID": "BU7560",
+        "course_Code": "BU7560",
+        "title": "Fraud Examination",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7562",
+        "dept_ID": 11,
+        "course_Name": "Business Valuation for Forensic Accountants",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7562:2026-2027:project-r1",
+        "relational_Course_ID": "BU7562",
+        "course_Code": "BU7562",
+        "title": "Business Valuation for Forensic Accountants",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "section-specific-supporting-evidence",
+        "expression": {
+          "type": "course",
+          "code": "BU7560",
+          "minimumGrade": "C"
+        },
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7563",
+        "dept_ID": 11,
+        "course_Name": "Fraudulent Financial Reporting",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7563:2026-2027:project-r1",
+        "relational_Course_ID": "BU7563",
+        "course_Code": "BU7563",
+        "title": "Fraudulent Financial Reporting",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "section-specific-supporting-evidence",
+        "expression": {
+          "type": "course",
+          "code": "BU7560",
+          "minimumGrade": "C"
+        },
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7565",
+        "dept_ID": 11,
+        "course_Name": "Forensic Interviewing, Fraud and the Law",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7565:2026-2027:project-r1",
+        "relational_Course_ID": "BU7565",
+        "course_Code": "BU7565",
+        "title": "Forensic Interviewing, Fraud and the Law",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7566",
+        "dept_ID": 11,
+        "course_Name": "Criminology/White-Collar Crime",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7566:2026-2027:project-r1",
+        "relational_Course_ID": "BU7566",
+        "course_Code": "BU7566",
+        "title": "Criminology/White-Collar Crime",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7567",
+        "dept_ID": 11,
+        "course_Name": "Computer Forensics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7567:2026-2027:project-r1",
+        "relational_Course_ID": "BU7567",
+        "course_Code": "BU7567",
+        "title": "Computer Forensics",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "section-specific-supporting-evidence",
+        "expression": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "code": "BU7555",
+              "minimumGrade": "C"
+            },
+            {
+              "type": "course",
+              "code": "BU7560",
+              "minimumGrade": "C"
+            }
+          ]
+        },
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7591",
+        "dept_ID": 11,
+        "course_Name": "Forensic & Accounting Research",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7591:2026-2027:project-r1",
+        "relational_Course_ID": "BU7591",
+        "course_Code": "BU7591",
+        "title": "Forensic & Accounting Research",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Required",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7561",
+        "dept_ID": 11,
+        "course_Name": "Case Studies in Forensic Accounting",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7561:2026-2027:project-r1",
+        "relational_Course_ID": "BU7561",
+        "course_Code": "BU7561",
+        "title": "Case Studies in Forensic Accounting",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Elective",
+      "supportingPrerequisiteEvidence": {
+        "status": "section-specific-supporting-evidence",
+        "expression": {
+          "type": "course",
+          "code": "BU7560",
+          "minimumGrade": "C"
+        },
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7564",
+        "dept_ID": 11,
+        "course_Name": "Special Topics in Fraud Examination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7564:2026-2027:project-r1",
+        "relational_Course_ID": "BU7564",
+        "course_Code": "BU7564",
+        "title": "Special Topics in Fraud Examination",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Elective",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7568",
+        "dept_ID": 11,
+        "course_Name": "Forensic Document Examination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7568:2026-2027:project-r1",
+        "relational_Course_ID": "BU7568",
+        "course_Code": "BU7568",
+        "title": "Forensic Document Examination",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Elective",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    },
+    {
+      "physical": {
+        "course_ID": "BU7576",
+        "dept_ID": 11,
+        "course_Name": "Specialized Topics: Tax Fraud",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb-fa-ms:BU7576:2026-2027:project-r1",
+        "relational_Course_ID": "BU7576",
+        "course_Code": "BU7576",
+        "title": "Specialized Topics: Tax Fraud",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "2026-2027",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb-fa-ms-owner-project-120",
+        "prerequisites_JSON": null,
+        "corequisites_JSON": null
+      },
+      "category": "Elective",
+      "supportingPrerequisiteEvidence": {
+        "status": "unresolved",
+        "expression": null,
+        "activated": false
+      }
+    }
+  ],
+  "legacyEquivalencies": [],
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": []
+}

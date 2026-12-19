@@ -1,0 +1,1438 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 11,
+  "departmentRecordHash": "c93b7ae92bcd589f2ad4ee2a8d1aaa01d65742b9467d26f7cbae48a11f6a9705",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:ms-tax:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-ms-tax",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MS-TAX-northbridge136-design",
+          "sha256": "d991a11e3d7b4df21ce3c374537dfa4452918f56fde49d739867329d01277113",
+          "pageHashes": {
+            "1": "d991a11e3d7b4df21ce3c374537dfa4452918f56fde49d739867329d01277113"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "5fcf4f02bcb99022b04a21c2d9dc2bf480dcd5fd585ba9b742979a1a7c1a03e2",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-08",
+          "sha256": "d47b1ae1c3bf1f74eca9c20e4e2c38d9871a4f7416080ca606ddc7ae74867081",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:ms-tax:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-tax:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:ms-tax:r1",
+    "program_Code": "NB-MS-TAX",
+    "program_Name": "Taxation, M.S.",
+    "award": "MS",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-tax:r1:northbridge-design",
+    "policy_Key": "nb135:ms-tax:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 30,
+      "required": [
+        "nb135:ms-acc:r1:bu7570",
+        "nb135:ms-acc:r1:bu7571",
+        "nb135:ms-acc:r1:bu7572",
+        "nb135:ms-acc:r1:bu7574",
+        "nb135:ms-acc:r1:bu7575",
+        "nb135:ms-tax:r1:bu7579"
+      ],
+      "electives": [
+        {
+          "id": "professional-core-electives",
+          "count": 2,
+          "courses": [
+            "nb135:ms-acc:r1:bu7545",
+            "nb135:ms-tax:r1:bu7547",
+            "nb135:fa-ms:r2:bu7555",
+            "nb135:fa-ms:r2:bu7556",
+            "nb135:fa-ms:r2:bu7560",
+            "nb135:fa-ms:r2:bu7561",
+            "nb135:fa-ms:r2:bu7562",
+            "nb135:fa-ms:r2:bu7563",
+            "nb135:fa-ms:r2:bu7566",
+            "nb135:ms-acc:r1:bu7740"
+          ]
+        },
+        {
+          "id": "tax-professional-electives",
+          "count": 2,
+          "courses": [
+            "nb135:fa-ms:r2:bu7565",
+            "nb135:ms-acc:r1:bu7573",
+            "nb135:ms-acc:r1:bu7581"
+          ]
+        }
+      ],
+      "residentCredits": 24,
+      "residentOnlyCourseKeys": [
+        "nb135:ms-tax:r1:bu7579"
+      ],
+      "milestones": [
+        "tax-research-proposal",
+        "tax-capstone-complete"
+      ],
+      "researchRequirements": [],
+      "capstone": {
+        "courseKey": "nb135:ms-tax:r1:bu7579",
+        "evidence": "tax-capstone-complete"
+      },
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:ms-acc:r1:bu7570": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7571": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7572": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7574": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7575": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-tax:r1:bu7579": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7545": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-tax:r1:bu7547": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7555": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7556": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7560": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7561": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7562": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7563": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7566": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7740": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:fa-ms:r2:bu7565": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7573": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-acc:r1:bu7581": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:ms-tax:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "tax-research-proposal",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:ms-acc:r1:bu7570",
+            "nb135:ms-acc:r1:bu7571",
+            "nb135:ms-acc:r1:bu7572",
+            "nb135:ms-acc:r1:bu7574"
+          ],
+          "evidenceRequirements": [
+            "Approved tax research question, authoritative research plan, ethics review and resident supervisor"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "tax-capstone-complete",
+          "dependsOn": [
+            "tax-research-proposal"
+          ],
+          "requiredCourses": [
+            "nb135:ms-tax:r1:bu7579"
+          ],
+          "evidenceRequirements": [
+            "Defended original tax research memorandum, documented authority analysis and authorized completion approval"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "nb135-shared-bu7556-entry",
+          "requiredCourses": [
+            "nb135:ms-acc:r1:bu7545"
+          ],
+          "dependsOn": [],
+          "evidenceRequirements": [
+            "Exact person, programme and immutable shared-course-version review before registration.",
+            "Every preserved programme-specific prior course must be completed with its original minimum grade; original admission/preparation authority remains required.",
+            "Faculty recommendation and authorized Write Admin review; no automatic permission from a shared code or another programme."
+          ],
+          "priorCourseGraph": {
+            "type": "course",
+            "courseKey": "BU7545",
+            "minimumPoints": 2,
+            "provenance": "northbridge-designed"
+          },
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "scope": "programme-specific-evidence-for-shared-course-entry",
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "nb135-shared-bu7560-entry",
+          "requiredCourses": [],
+          "dependsOn": [],
+          "evidenceRequirements": [
+            "Exact person, programme and immutable shared-course-version review before registration.",
+            "Every preserved programme-specific prior course must be completed with its original minimum grade; original admission/preparation authority remains required.",
+            "Faculty recommendation and authorized Write Admin review; no automatic permission from a shared code or another programme."
+          ],
+          "priorCourseGraph": {
+            "type": "none",
+            "provenance": "northbridge-designed",
+            "meaning": "Explicit Northbridge design: no additional graduate-course prerequisite beyond the reviewed admission packet."
+          },
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "scope": "programme-specific-evidence-for-shared-course-entry",
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:ms-acc:r1:bu7570",
+          "nb135:ms-acc:r1:bu7545",
+          "nb135:fa-ms:r2:bu7560"
+        ],
+        [
+          "nb135:ms-acc:r1:bu7571",
+          "nb135:ms-acc:r1:bu7572",
+          "nb135:ms-acc:r1:bu7574",
+          "nb135:ms-acc:r1:bu7573"
+        ],
+        [
+          "nb135:ms-acc:r1:bu7575",
+          "nb135:ms-tax:r1:bu7579",
+          "nb135:ms-acc:r1:bu7581"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "reviewed-application",
+            "description": "Accredited bachelor degree, complete transcripts, statement of purpose, two recommendations including one academic recommendation, verified identity and a person-specific authorized admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "accounting-foundation",
+            "description": "Reviewed bachelor-level accounting preparation at C or better: financial and intermediate accounting, cost accounting, federal income tax, auditing, commercial law, statistics/quantitative methods, finance, macroeconomics and microeconomics. Any deficiency requires explicit foundation completion before the graduate admission packet; no automatic graduate equivalency.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed",
+            "noAutomaticEquivalency": true
+          }
+        ],
+        "testRequirements": [
+          {
+            "id": "gmat",
+            "required": false,
+            "rule": "GMAT optional in Northbridge design; no automatic foundation waiver or admission.",
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G09 review-based probation/dismissal triggers; no automatic dismissal, enrollment deletion or degree award.",
+        "residencyExplanation": "At least 24 degree credits resident; capstone, thesis and clinical work must be resident. Maximum six individually approved transfer credits under G06.",
+        "programOverrides": []
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MS-TAX",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 11,
+    "name": "Taxation, M.S.",
+    "sourceId": "nb135:ms-tax:r1:northbridge-design",
+    "sourceHash": "ae20727c431a4b8ef0c20370590ee4614c4c7324d14fde7f9a86fe2ec43b2084"
+  },
+  "courses": [
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7570",
+        "dept_ID": 11,
+        "course_Name": "Taxation for Corporate Managers",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7570. Examines corporate income-tax concepts, managerial decisions, compliance, and the interaction of tax rules with business transactions. Students research and defend tax analyses.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "4a01f70223c0902199d6289a8dd53ee0c9983cc154fd73fee80d128afba638f6",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7570",
+        "relational_Course_ID": "BU7570",
+        "course_Code": "BU7570",
+        "title": "Taxation for Corporate Managers",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"none\"}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "40361bcf43cec5698028784ddb0cc80ed2a135bfc76c6feabbf494a49cbd652a",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7571",
+        "dept_ID": 11,
+        "course_Name": "Tax Ethics, Practice, & Procedures",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7571. Examines tax professional ethics, practice responsibilities, procedure, and evidence. Students prepare defensible research memoranda and analyze ethical conflicts.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "22b6f106a8880647e2182e2ce50cbccb3bef4f58e9b57e1abacb242475de4fad",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7571",
+        "relational_Course_ID": "BU7571",
+        "course_Code": "BU7571",
+        "title": "Tax Ethics, Practice, & Procedures",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:ms-acc:r1:bu7570\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "ef3ab82b9546dd8cdadfab1b3dd248bb552dc1f8fbc023b644c84d5a20d3d84b",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7572",
+        "dept_ID": 11,
+        "course_Name": "Taxation of S Corps., Partnerships, & Limited Liability Cos.",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7572. Studies the taxation of S corporations, partnerships, and limited liability companies through complex entity and owner transactions. Students compare alternatives and prepare supported tax conclusions.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "6d5721bff7c971f5910a588e028dd466d40ecc7a86501258f79602fd216f2831",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7572",
+        "relational_Course_ID": "BU7572",
+        "course_Code": "BU7572",
+        "title": "Taxation of S Corps., Partnerships, & Limited Liability Cos.",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:ms-acc:r1:bu7570\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "040a8a53fb9e237f00a8b76f4e49787a5dfe89341710feacdb84f3e2bd694046",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7574",
+        "dept_ID": 11,
+        "course_Name": "Estate and Gift Taxation",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7574. Examines estate and gift taxation, valuation, transfer planning, and related ethical issues. Students prepare evidence-based tax analyses of complex transfer scenarios.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "94a8b3124477d3b906bad3e5f21cacb411bad515154097c4c245f54bb5abde61",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7574",
+        "relational_Course_ID": "BU7574",
+        "course_Code": "BU7574",
+        "title": "Estate and Gift Taxation",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:ms-acc:r1:bu7570\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "138b8b53bb32dde5b5367ec66f5cbc2faadc621ef1e7ce3d837652870aa79a1a",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7575",
+        "dept_ID": 11,
+        "course_Name": "Taxation of Reorganizations and Liquidations",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7575. Analyzes the tax consequences of business reorganizations, acquisitions, and liquidations. Students research transactional alternatives and defend their treatment.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "839171c06b09056b7c349b7b008d2012429e84d8c4bac9d56b71ebefc1037b3a",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7575",
+        "relational_Course_ID": "BU7575",
+        "course_Code": "BU7575",
+        "title": "Taxation of Reorganizations and Liquidations",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:ms-acc:r1:bu7572\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "8bf37ea886dd129c200ff45c01179bb21807d731bcd19c2492b99e4534598a19",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7579",
+        "dept_ID": 11,
+        "course_Name": "Tax & Accounting Research",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7579. Integrates tax research methods, authoritative analysis, and professional communication in a supervised taxation capstone. Students produce and defend an original tax research memorandum or case study.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tax:r1:bu7579",
+        "relational_Course_ID": "BU7579",
+        "course_Code": "BU7579",
+        "title": "Tax & Accounting Research",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tax:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-acc:r1:bu7570",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-acc:r1:bu7571",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-acc:r1:bu7572",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-acc:r1:bu7574",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "tax-research-proposal"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7545",
+        "dept_ID": 11,
+        "course_Name": "Financial Reporting, Analysis, and Ethics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7545. Examines financial reporting judgments, analytical interpretation, professional ethics, and the use of accounting evidence. Students analyze complex reporting cases and defend conclusions.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "966f096cafa0c474c71ee4a22da09136a55912e5026b3737cec7f8d36b1acc2e",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7545",
+        "relational_Course_ID": "BU7545",
+        "course_Code": "BU7545",
+        "title": "Financial Reporting, Analysis, and Ethics",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"none\"}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "053cb54b242b13f6151a06455437901be0c2c3c1409fe9e3f49b8984a3d832d8",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7547",
+        "dept_ID": 11,
+        "course_Name": "International Accounting and Reporting",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7547. Examines international financial reporting, cross-border accounting issues, and comparative reporting frameworks. Students evaluate complex international reporting cases.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-tax:r1:bu7547",
+        "relational_Course_ID": "BU7547",
+        "course_Code": "BU7547",
+        "title": "International Accounting and Reporting",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-tax:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-acc:r1:bu7545",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7555",
+        "dept_ID": 11,
+        "course_Name": "Accounting Information Systems",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "1c218089bb495d19e3207c0d5621c88b4605e9d164dfe4731813d6070cc20bd5",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7555",
+        "relational_Course_ID": "BU7555",
+        "course_Code": "BU7555",
+        "title": "Accounting Information Systems",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"none\"}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "4e18d51615c620ce3bd13d40b52ce607932765faf021fa75d270122385e0d32c",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7556",
+        "dept_ID": 11,
+        "course_Name": "Advanced Auditing and Assurance Services",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "0ec3aec19803a8cb0fafe03e7c662cd9fc181ed5db1352b0924200e521a66335",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7556",
+        "relational_Course_ID": "BU7556",
+        "course_Code": "BU7556",
+        "title": "Advanced Auditing and Assurance Services",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"code\": \"nb135-shared-bu7556-entry\", \"type\": \"permission\"}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "80c03457fbb7e65fa0d3535fcbb163c83416d7c7de54188eddd8a9e7893ae710",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7560",
+        "dept_ID": 11,
+        "course_Name": "Fraud Examination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "89a876192c682b0a020b05cd6eba46ff3ff873cf32b357b8875c5c7049848c87",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7560",
+        "relational_Course_ID": "BU7560",
+        "course_Code": "BU7560",
+        "title": "Fraud Examination",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"code\": \"nb135-shared-bu7560-entry\", \"type\": \"permission\"}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "6e4b0595f3e56348c069ec4034c0ef226f0040bd4310d0e7732808396cf65d16",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7561",
+        "dept_ID": 11,
+        "course_Name": "Case Studies in Forensic Accounting",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "2e68c865b2a623cc5f55951d9b1ea030f81f12864e809d229c3f35c1474d6703",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7561",
+        "relational_Course_ID": "BU7561",
+        "course_Code": "BU7561",
+        "title": "Case Studies in Forensic Accounting",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:fa-ms:r2:bu7560\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "c69a467620ab5816cd7919439cbabf9de63ff38a9bca77aacd453c59719fac7d",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7562",
+        "dept_ID": 11,
+        "course_Name": "Business Valuation for Forensic Accountants",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "91e12174b1a041942ec53b2303115543c262e5c919f83ec71f1766887df4e1dc",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7562",
+        "relational_Course_ID": "BU7562",
+        "course_Code": "BU7562",
+        "title": "Business Valuation for Forensic Accountants",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:fa-ms:r2:bu7560\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "21aa6dc9746c808c86458f70ecb47f5a30388c5518480fcc5a146555c9345a4e",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7563",
+        "dept_ID": 11,
+        "course_Name": "Fraudulent Financial Reporting",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "de7d4ecc85eef720a7f0286d0ad089486c0a20c4bbd5d12ab3af0af6a65be668",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7563",
+        "relational_Course_ID": "BU7563",
+        "course_Code": "BU7563",
+        "title": "Fraudulent Financial Reporting",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:fa-ms:r2:bu7560\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "c282091b1889e21ff68a2c25d50ce0d649af63956274fda38ffa1d803240d5ef",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7566",
+        "dept_ID": 11,
+        "course_Name": "Criminology/White-Collar Crime",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "e029515fa58349be09883fc7657ddde5743ad274484e1a1bc8781c7be04483e9",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7566",
+        "relational_Course_ID": "BU7566",
+        "course_Code": "BU7566",
+        "title": "Criminology/White-Collar Crime",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:fa-ms:r2:bu7560\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "8559bb5c0d63d0120a02b066c1eea56a2592f92dfebb2dc267ccaab7af6a40a4",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7740",
+        "dept_ID": 11,
+        "course_Name": "Financial Management for Planning and Analysis",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7740. Develops financial planning, valuation, risk analysis, and decision support for complex organizations. Students construct and defend a documented financial model.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "3a7dfa5e4cd4c46ec77a4ca18c1dc08caf7d018721df5df2c411864122a9693f",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7740",
+        "relational_Course_ID": "BU7740",
+        "course_Code": "BU7740",
+        "title": "Financial Management for Planning and Analysis",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"none\"}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "249abe5cb2fa09f93659cea9bf54922452c56ed445a4f39b040177002651d394",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7565",
+        "dept_ID": 11,
+        "course_Name": "Forensic Interviewing, Fraud and the Law",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge project-approved Forensic Accounting graduate curriculum course. Prerequisite and corequisite evidence requires review.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "977e1957a9057f689ee9c1f678182e800a62c823dd7951716fe822524d981938",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:fa-ms:r2:bu7565",
+        "relational_Course_ID": "BU7565",
+        "course_Code": "BU7565",
+        "title": "Forensic Interviewing, Fraud and the Law",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:fa-ms:r2:bu7560\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "940df147c78f208d113859384c693bf61e19fe24c665e9f2c704523dabb0ec1f",
+      "versionSource": {
+        "source_ID": "nb135:fa-ms:r2:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/ow-fa-ms",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"OW-FA-MS-northbridge136-design\", \"sha256\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\", \"pageHashes\": {\"1\": \"844b428184b719b6ea847c922e70a4a57838fc1f01ff5885c21d0ace3e78ef54\"}}], \"externalReferenceFacts\": [{\"pages\": [1], \"sha256\": \"ee03ec2462be68a26ef45946650a027dc792ddc8e4be2284e36e9aa56ed8698f\", \"sourceId\": \"source-10\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"c447a8774fd03178c1a2d4ad2c4385da335f1498f9cdd5166760b578b1e302e8\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "e1d23d4a796deeb594ed18353c7c91775f392eeffcf21530c7785e47d9d0f27f",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7573",
+        "dept_ID": 11,
+        "course_Name": "Multi-State Taxation",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7573. Studies state and local tax nexus, allocation, apportionment, and multistate compliance. Students research and analyze cross-jurisdictional business scenarios.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "c74fa87a760ac9ce62e5551b94962909c5edd85c5751304065ed5d8c835a4ccb",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7573",
+        "relational_Course_ID": "BU7573",
+        "course_Code": "BU7573",
+        "title": "Multi-State Taxation",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:ms-acc:r1:bu7570\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "5cc2adc827113f24829cef9615ffbe2e2d2fe514024cfbb85174e89226ad7248",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "reference-existing",
+      "physical": {
+        "course_ID": "BU7581",
+        "dept_ID": 11,
+        "course_Name": "Taxation of Estates & Trusts",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed BU7581. Examines taxation of estates and trusts, fiduciary income, distributions, and reporting. Students analyze integrated fiduciary and beneficiary scenarios.",
+        "course_Type": "Graduate"
+      },
+      "approvedPhysicalHash": "6aace28334a06f7b9b827407e9e7601b9f69fc2693599f7f34491b6713851e7f",
+      "approvedPhysicalDepartment": 11,
+      "versionAction": "reference-existing",
+      "version": {
+        "course_Key": "nb135:ms-acc:r1:bu7581",
+        "relational_Course_ID": "BU7581",
+        "course_Code": "BU7581",
+        "title": "Taxation of Estates & Trusts",
+        "credits": "3.00",
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "prerequisites_JSON": "{\"type\": \"course\", \"courseKey\": \"nb135:ms-acc:r1:bu7574\", \"minimumPoints\": 2}",
+        "corequisites_JSON": "{\"type\": \"none\"}"
+      },
+      "approvedVersionHash": "dfbfd93b66ba2f734a13acb954c8d84b7271ae178fb5cb4116e20b206b51e338",
+      "versionSource": {
+        "source_ID": "nb135:ms-acc:r1:northbridge-design",
+        "authority": "northbridge",
+        "source_URL": "project://northbridge/graduate136/nb-ms-acc",
+        "edition": "NB-2027-135-r1",
+        "review_Status": "verified",
+        "evidence_JSON": "{\"sourceSnapshots\": [{\"id\": \"NB-MS-ACC-northbridge136-design\", \"sha256\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\", \"pageHashes\": {\"1\": \"bf8356dbe5b40932a15d7e84dd03775fcb8d88053e58d0c68e0da407ff95386e\"}}], \"externalReferenceFacts\": [{\"pages\": [1, 2], \"sha256\": \"d1abb862242550243514a9f51be78152b729c7a4c89f5edf44ed3ba4773c9f42\", \"sourceId\": \"source-11\"}], \"proposedOnOwnerApproval\": true, \"academicActivationAllowed\": false, \"northbridgeDefinitionHash\": \"a0db7775a9bb9ad6fb347b287788a7162597a70548e9a48f99376b7a3dc69427\", \"officialEditionCertification\": false}"
+      },
+      "approvedVersionSourceHash": "868466f254c86326585b4eb8ed2c6b733712521407fe0e638fe1d7222b074cca",
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    }
+  ]
+}

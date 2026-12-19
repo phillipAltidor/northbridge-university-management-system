@@ -1,0 +1,27 @@
+.program-create-page .program-requirement-group { min-width:0; border:1px solid var(--nb-border,#ccd3dd); border-radius:8px; margin:0 0 20px; padding:20px; background:#f7f8fa; }
+.program-create-page .program-requirement-group legend { padding:0 8px; color:var(--nb-navy,#203456); font-weight:700; }
+.program-create-page .program-requirement-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.program-create-page label { display:grid; gap:8px; min-width:0; }
+.program-create-page label:has(input[type=checkbox]) { display:block; }
+.program-create-page :is(input,select) { width:100%; max-width:100%; }
+.program-create-page input[type=checkbox] { width:auto; }
+.program-create-page .program-course-row { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:16px; margin:18px 0; }
+.program-create-page .program-requirement-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+.program-create-page [hidden] { display:none!important; }
+@media(max-width:650px) { .program-create-page .program-requirement-fields,.program-create-page .program-course-row { grid-template-columns:minmax(0,1fr); } .program-create-page .program-requirement-group { padding:14px; } }
+
+.program-create-page .program-course-row { grid-template-columns:minmax(0,1fr) auto; }
+.program-create-page .program-course-row > label { grid-column:1; }
+.program-create-page .program-course-picker { grid-column:1; grid-row:2; position:relative; min-width:0; }
+.program-create-page .program-course-row > button { grid-column:2; grid-row:2; }
+.portal-ui .content .program-create-page .program-course-trigger { display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; text-align:left; background:#fff; color:#24344b; border:1px solid #aab6c5; font-weight:400; }
+.program-create-page .program-course-trigger span:first-child { overflow-wrap:anywhere; }
+.program-create-page .program-course-panel { position:absolute; top:calc(100% + 6px); left:0; right:0; z-index:30; border:1px solid #aab6c5; border-radius:8px; padding:12px; background:#fff; box-shadow:0 8px 24px #14223524; }
+.program-create-page .program-course-filters { display:grid; grid-template-columns:minmax(0,1fr) minmax(150px,.65fr); gap:10px; }
+.program-create-page .program-course-results { list-style:none; margin:10px 0 0; padding:0; max-height:280px; overflow:auto; }
+.program-create-page .program-course-results li { padding:12px; border-bottom:1px solid #e3e7ed; cursor:pointer; overflow-wrap:anywhere; }
+.program-create-page .program-course-results li:hover,.program-create-page .program-course-results li[aria-selected=true] { background:#e8ebef; color:#203456; }
+.program-create-page .program-course-feedback { margin:10px 0 0; font-size:.9em; color:#59677b; }
+@media(max-width:650px) { .program-create-page .program-course-row > button { grid-column:1; grid-row:3; justify-self:start; } .program-create-page .program-course-filters { grid-template-columns:minmax(0,1fr); } }
+
+.portal-ui .content .program-create-page .program-course-trigger:hover { background:#f7f8fa; color:#24344b; border-color:#7f8da3; }

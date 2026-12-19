@@ -1,0 +1,1932 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 5,
+  "departmentRecordHash": "30c27edbd4f6e24fa27b5f1587079ad23435f8833f21a4faf0c8f7d3ebdd0534",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb136:phd-mec:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-phd-mec",
+    "edition": "NB-2027-136-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-PHD-MEC-northbridge136-design",
+          "sha256": "4bae28bc88719863c70779ed95191319e03d84010b317577aea0e8f6213ff84b",
+          "pageHashes": {
+            "1": "4bae28bc88719863c70779ed95191319e03d84010b317577aea0e8f6213ff84b"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "e6259e9f5cdb4fdfff25c685d30ac51860adc2215e705f107a5a50700a456043",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-01",
+          "sha256": "2118425e51a9d8f1a7a34d2b955ddc29d6e5578867a10f669948cedee3042309",
+          "pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb136:phd-mec:r1:g01-g18",
+    "degree_Level": "PhD",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-mec:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "PhD",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 3.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": false,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": false,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": false,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": {
+        "nb136:phd-mec:r1:mec691": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 16,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-mec:r1:mec690": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 3,
+          "maximumProgramCredits": 12
+        },
+        "nb136:phd-mec:r1:mec699": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 7,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 44
+        }
+      }
+    }
+  },
+  "program": {
+    "program_Key": "nb136:phd-mec:r1",
+    "program_Code": "NB-PHD-MEC",
+    "program_Name": "Mechanical Engineering, PhD",
+    "award": "PhD",
+    "degree_Level": "PhD",
+    "catalog_Version": "NB-2027-136-r1",
+    "track": "masters-solid",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-mec:r1:northbridge-design",
+    "policy_Key": "nb136:phd-mec:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 63,
+      "required": [
+        "nb136:phd-mec:r1:mec507",
+        "nb136:phd-mec:r1:mec710",
+        "nb136:phd-mec:r1:mec712",
+        "nb136:phd-mec:r1:mec714",
+        "nb136:phd-mec:r1:mec698"
+      ],
+      "electives": [
+        {
+          "id": "approved-coherent-applied-mathematics-minor",
+          "courses": [
+            "nb136:phd-mec:r1:mec740",
+            "nb136:phd-mec:r1:mec741",
+            "nb136:phd-mec:r1:mec742",
+            "nb136:phd-mec:r1:mec743",
+            "nb136:phd-mec:r1:mec744"
+          ],
+          "count": 3
+        }
+      ],
+      "residentCredits": 57,
+      "residentOnlyCourseKeys": [
+        "nb136:phd-mec:r1:mec690",
+        "nb136:phd-mec:r1:mec699",
+        "nb136:phd-mec:r1:mec698",
+        "nb136:phd-mec:r1:mec691"
+      ],
+      "milestones": [
+        "mec-study-plan",
+        "mec-area-declaration",
+        "mec-qualifier",
+        "mec-minor",
+        "mec-coursework",
+        "mec-committee",
+        "mec-proposal",
+        "mec-candidacy-approved",
+        "mec-teaching",
+        "mec-progress",
+        "mec-defense",
+        "mec-deposit"
+      ],
+      "researchRequirements": [
+        {
+          "id": "full-time-colloquium",
+          "courses": [
+            "nb136:phd-mec:r1:mec691"
+          ],
+          "minimumCredits": 0,
+          "maximumCredits": 0,
+          "minimumOccurrences": 7
+        },
+        {
+          "id": "pre-candidacy-research",
+          "courses": [
+            "nb136:phd-mec:r1:mec690"
+          ],
+          "minimumCredits": 4,
+          "maximumCredits": 12,
+          "minimumOccurrences": 1
+        },
+        {
+          "id": "dissertation-research",
+          "courses": [
+            "nb136:phd-mec:r1:mec699"
+          ],
+          "minimumCredits": 28,
+          "maximumCredits": 44,
+          "minimumOccurrences": 4
+        }
+      ],
+      "maximumTransferCredits": 6,
+      "participationRequirements": [
+        {
+          "id": "mec-every-full-time-semester",
+          "courseSequence": [
+            "MEC691"
+          ],
+          "everyFullTimeEnrolledTerm": true,
+          "partTime": "Exact independently reviewed participation plan; no full-time status inferred.",
+          "degreeCredits": 0,
+          "sourceCreditValue": null,
+          "provenance": "source recurring requirement; proposed Northbridge zero-credit implementation"
+        }
+      ],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb136:phd-mec:r1:mec507": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec710": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec712": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec714": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec720": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec722": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec724": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec730": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec732": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec734": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec740": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec741": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec742": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec743": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec744": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec697": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec698": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-mec:r1:mec691": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 16,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-mec:r1:mec690": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 3,
+          "maximumProgramCredits": 12
+        },
+        "nb136:phd-mec:r1:mec699": {
+          "minimum": 1,
+          "maximum": 8,
+          "default": 7,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 44
+        },
+        "nb136:phd-mec:r1:mec601": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec602": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec603": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec604": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec605": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb136:phd-mec:r1:mec606": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [
+        "nb136:phd-mec:r1:mec720",
+        "nb136:phd-mec:r1:mec722",
+        "nb136:phd-mec:r1:mec724",
+        "nb136:phd-mec:r1:mec730",
+        "nb136:phd-mec:r1:mec732",
+        "nb136:phd-mec:r1:mec734",
+        "nb136:phd-mec:r1:mec697",
+        "nb136:phd-mec:r1:mec601",
+        "nb136:phd-mec:r1:mec602",
+        "nb136:phd-mec:r1:mec603",
+        "nb136:phd-mec:r1:mec604",
+        "nb136:phd-mec:r1:mec605",
+        "nb136:phd-mec:r1:mec606"
+      ],
+      "northbridgeDesignVersion": "nb136:phd-mec:r1",
+      "selectedAlternative": "masters-solid",
+      "permissionDefinitions": [
+        {
+          "code": "mec-study-plan",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "VerifiedpriorMastersorapprovedbachelorfoundationroute; approvedconcentrationandfive-coursecoherentminorproposal,selectthree; outside-departmentcoursepermissionwhenapplicable."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-area-declaration",
+          "dependsOn": [
+            "mec-study-plan"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Concentrationdeclarationatleastonemonthbeforeannouncedwrittenqualifier."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-qualifier",
+          "dependsOn": [
+            "mec-area-declaration"
+          ],
+          "requiredCourses": [
+            "nb136:phd-mec:r1:mec507"
+          ],
+          "evidenceRequirements": [
+            "Appliedmathematicsandconcentrationwrittenexaminations; atmosttwoattemptsthenreview,norecorddeletion."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-minor",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Threecoursesfromapprovedfive-coursecoherentminorproposal,eachBminimum,completedbeforecandidacy."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-coursework",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Allformalroutecourseworkcomplete,atleast18beyondMasters-levelpreparationandatleast9departmentlecturecreditsnot599/696/699."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-committee",
+          "dependsOn": [
+            "mec-qualifier"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Approvedadvisorandcommitteeofatleastfour:threedepartmentmembersincludingadvisor,andoneexternal/other-programmember; independentchair; withinoneyearqualifier."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-proposal",
+          "dependsOn": [
+            "mec-committee"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Writtenproposaldistributedatleast14daysbeforeoralexam; committee-majorityapproval."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-candidacy-approved",
+          "dependsOn": [
+            "mec-qualifier",
+            "mec-minor",
+            "mec-coursework",
+            "mec-proposal"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Authorizedcandidacyreceiptwithinoneyearqualifier; at leastoneyearbeforedefensesemester."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-teaching",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-mec:r1:mec698"
+          ],
+          "evidenceRequirements": [
+            "Supervisedevaluation;MEC697TAtrainingisadditionalforappointedTAsandneverautomatic698equivalence."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-progress",
+          "dependsOn": [
+            "mec-committee"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Annual written committee-chair progress report and exactMEC691participation/satisfactory completion every actual full-time term through enrollment, with approved separatePTparticipation plan. The example7/9occurrences are not permission to stop attendance after the plan; no unverified special-grade conversion."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-defense",
+          "dependsOn": [
+            "mec-candidacy-approved",
+            "mec-teaching",
+            "mec-progress"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Publicoraldefenseandmajorityapproval;proposalnormallyoneyearbeforedefense; committeeform35days,announcement28days,dissertationcopies14daysbeforedefense byexplicitNorthbridgeadoptionofsourceguidance."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-deposit",
+          "dependsOn": [
+            "mec-defense"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Signedsignaturepage,formatcompliance,approvedelectronicdepositandregistrarreceiptbyactualpublisheddeadline."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mec-bachelor-entry-preparation-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "mec-doctoral-admission-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "mec-masters-preparation-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "mec-research-advisor-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "mec-teaching-supervisor-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        }
+      ],
+      "designSequence": [
+        [
+          "nb136:phd-mec:r1:mec507",
+          "nb136:phd-mec:r1:mec691",
+          "nb136:phd-mec:r1:mec698",
+          "nb136:phd-mec:r1:mec690"
+        ],
+        [
+          "nb136:phd-mec:r1:mec710",
+          "nb136:phd-mec:r1:mec740",
+          "nb136:phd-mec:r1:mec741",
+          "nb136:phd-mec:r1:mec691"
+        ],
+        [
+          "nb136:phd-mec:r1:mec712",
+          "nb136:phd-mec:r1:mec714",
+          "nb136:phd-mec:r1:mec742",
+          "nb136:phd-mec:r1:mec691"
+        ],
+        [
+          "nb136:phd-mec:r1:mec691",
+          "nb136:phd-mec:r1:mec699"
+        ],
+        [
+          "nb136:phd-mec:r1:mec691",
+          "nb136:phd-mec:r1:mec699"
+        ],
+        [
+          "nb136:phd-mec:r1:mec691",
+          "nb136:phd-mec:r1:mec699"
+        ],
+        [
+          "nb136:phd-mec:r1:mec691",
+          "nb136:phd-mec:r1:mec699"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "masters",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "degree-and-transcripts",
+            "description": "Verified qualifying degree, complete transcripts and person-specific admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "research-fit",
+            "description": "Research statement, academic CV, three recommendations and documented eligible supervisor/research-area fit.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "language-readiness",
+            "description": "Reviewed academic English competence; TOEFL iBT 80 or IELTS 6.5, or separately approved evidence-based waiver. This is a Northbridge project rule, not an external catalogue score claim.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "mec-route-entry-degree",
+            "description": "The91creditroute requires a verifiedrelevantMastersdegree and separatelyreviewed MechanicalEngineeringresearchpreparation; prior degreecredits are not automaticallytransferred.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [],
+        "testRequirements": [
+          {
+            "id": "gre-general",
+            "rule": "GREGeneralreportrequiredforreview; nominimumscoreinvented.",
+            "provenance": "source-supported-northbridge-design",
+            "required": true
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 3.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved review-based standing; no automatic dismissal or registration cancellation.",
+        "residencyExplanation": "Degree total minus six resident credits:57forMaster-entry63,81forBachelor-entry87. Transfer no more than six credits, never previously degree-used, with individually approved exact equivalency. Source-based programme restriction proposed for adoption within unchanged G06.",
+        "programOverrides": [
+          {
+            "rule": "Maximum6 transfer credits, no prior-degree-used credits; programme residency57or81; exact source-backed transfer review remains required.",
+            "provenance": "source-supported proposed Northbridge adoption136"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-PHD-MEC",
+    "degree": "PhD",
+    "track": "masters-solid",
+    "department": 5,
+    "name": "Mechanical Engineering, PhD",
+    "sourceId": "nb136:phd-mec:r1:northbridge-design",
+    "sourceHash": "3ab60d3c90d6ce4a42840345489eeae67e9cbd474abcf1f82c620e0edb1ac951"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC507",
+        "dept_ID": 5,
+        "course_Name": "Mathematical Methods for Mechanical Engineering Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC507. Mathematical Methods for Mechanical Engineering Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec507",
+        "relational_Course_ID": "MEC507",
+        "course_Code": "MEC507",
+        "title": "Mathematical Methods for Mechanical Engineering Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-masters-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC710",
+        "dept_ID": 5,
+        "course_Name": "Advanced Continuum Mechanics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC710. Advanced Continuum Mechanics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec710",
+        "relational_Course_ID": "MEC710",
+        "course_Code": "MEC710",
+        "title": "Advanced Continuum Mechanics",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC712",
+        "dept_ID": 5,
+        "course_Name": "Nonlinear Solid Mechanics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC712. Nonlinear Solid Mechanics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec712",
+        "relational_Course_ID": "MEC712",
+        "course_Code": "MEC712",
+        "title": "Nonlinear Solid Mechanics",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC714",
+        "dept_ID": 5,
+        "course_Name": "Finite Element Analysis for Mechanical Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC714. Finite Element Analysis for Mechanical Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec714",
+        "relational_Course_ID": "MEC714",
+        "course_Code": "MEC714",
+        "title": "Finite Element Analysis for Mechanical Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC720",
+        "dept_ID": 5,
+        "course_Name": "Advanced Thermal Transport",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC720. Advanced Thermal Transport: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec720",
+        "relational_Course_ID": "MEC720",
+        "course_Code": "MEC720",
+        "title": "Advanced Thermal Transport",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC722",
+        "dept_ID": 5,
+        "course_Name": "Viscous Fluid Dynamics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC722. Viscous Fluid Dynamics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec722",
+        "relational_Course_ID": "MEC722",
+        "course_Code": "MEC722",
+        "title": "Viscous Fluid Dynamics",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC724",
+        "dept_ID": 5,
+        "course_Name": "Computational Thermofluids",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC724. Computational Thermofluids: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec724",
+        "relational_Course_ID": "MEC724",
+        "course_Code": "MEC724",
+        "title": "Computational Thermofluids",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC730",
+        "dept_ID": 5,
+        "course_Name": "Advanced Manufacturing Processes",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC730. Advanced Manufacturing Processes: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec730",
+        "relational_Course_ID": "MEC730",
+        "course_Code": "MEC730",
+        "title": "Advanced Manufacturing Processes",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC732",
+        "dept_ID": 5,
+        "course_Name": "Mechanical Design Optimization",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC732. Mechanical Design Optimization: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec732",
+        "relational_Course_ID": "MEC732",
+        "course_Code": "MEC732",
+        "title": "Mechanical Design Optimization",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC734",
+        "dept_ID": 5,
+        "course_Name": "Intelligent Manufacturing Systems",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC734. Intelligent Manufacturing Systems: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec734",
+        "relational_Course_ID": "MEC734",
+        "course_Code": "MEC734",
+        "title": "Intelligent Manufacturing Systems",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC740",
+        "dept_ID": 5,
+        "course_Name": "Applied Differential Equations for Mechanical Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC740. Applied Differential Equations for Mechanical Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec740",
+        "relational_Course_ID": "MEC740",
+        "course_Code": "MEC740",
+        "title": "Applied Differential Equations for Mechanical Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC741",
+        "dept_ID": 5,
+        "course_Name": "Numerical Analysis for Mechanical Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC741. Numerical Analysis for Mechanical Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec741",
+        "relational_Course_ID": "MEC741",
+        "course_Code": "MEC741",
+        "title": "Numerical Analysis for Mechanical Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC742",
+        "dept_ID": 5,
+        "course_Name": "Probabilistic Modelling and Uncertainty",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC742. Probabilistic Modelling and Uncertainty: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec742",
+        "relational_Course_ID": "MEC742",
+        "course_Code": "MEC742",
+        "title": "Probabilistic Modelling and Uncertainty",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC743",
+        "dept_ID": 5,
+        "course_Name": "Optimization for Engineering Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC743. Optimization for Engineering Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec743",
+        "relational_Course_ID": "MEC743",
+        "course_Code": "MEC743",
+        "title": "Optimization for Engineering Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC744",
+        "dept_ID": 5,
+        "course_Name": "Computational Linear Algebra",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC744. Computational Linear Algebra: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec744",
+        "relational_Course_ID": "MEC744",
+        "course_Code": "MEC744",
+        "title": "Computational Linear Algebra",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-mec:r1:mec507",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC697",
+        "dept_ID": 5,
+        "course_Name": "Practicum in Teaching I",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC697. Practicum in Teaching I: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec697",
+        "relational_Course_ID": "MEC697",
+        "course_Code": "MEC697",
+        "title": "Practicum in Teaching I",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-masters-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC698",
+        "dept_ID": 5,
+        "course_Name": "Practicum in Teaching II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MEC698. Practicum in Teaching II: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec698",
+        "relational_Course_ID": "MEC698",
+        "course_Code": "MEC698",
+        "title": "Practicum in Teaching II",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-teaching-supervisor-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC691",
+        "dept_ID": 5,
+        "course_Name": "Mechanical Engineering Research Colloquium",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed MEC691. Mechanical Engineering Research Colloquium: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec691",
+        "relational_Course_ID": "MEC691",
+        "course_Code": "MEC691",
+        "title": "Mechanical Engineering Research Colloquium",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-doctoral-admission-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 16,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true,
+      "zeroCreditParticipationOnly": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC690",
+        "dept_ID": 5,
+        "course_Name": "Pre-Candidacy Mechanical Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC690. Pre-Candidacy Mechanical Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec690",
+        "relational_Course_ID": "MEC690",
+        "course_Code": "MEC690",
+        "title": "Pre-Candidacy Mechanical Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-research-advisor-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 8,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 3,
+        "maximumProgramCredits": 12
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC699",
+        "dept_ID": 5,
+        "course_Name": "Mechanical Engineering Dissertation Research",
+        "course_Credits": 7,
+        "course_DSC": "Northbridge-designed MEC699. Mechanical Engineering Dissertation Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec699",
+        "relational_Course_ID": "MEC699",
+        "course_Code": "MEC699",
+        "title": "Mechanical Engineering Dissertation Research",
+        "credits": 7,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-candidacy-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 8,
+        "default": 7,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 44
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC601",
+        "dept_ID": 5,
+        "course_Name": "Graduate Engineering Mathematics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC601. Graduate Engineering Mathematics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec601",
+        "relational_Course_ID": "MEC601",
+        "course_Code": "MEC601",
+        "title": "Graduate Engineering Mathematics",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-bachelor-entry-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC602",
+        "dept_ID": 5,
+        "course_Name": "Continuum and Solid Mechanics Foundations",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC602. Continuum and Solid Mechanics Foundations: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec602",
+        "relational_Course_ID": "MEC602",
+        "course_Code": "MEC602",
+        "title": "Continuum and Solid Mechanics Foundations",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-bachelor-entry-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC603",
+        "dept_ID": 5,
+        "course_Name": "Graduate Thermodynamics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC603. Graduate Thermodynamics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec603",
+        "relational_Course_ID": "MEC603",
+        "course_Code": "MEC603",
+        "title": "Graduate Thermodynamics",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-bachelor-entry-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC604",
+        "dept_ID": 5,
+        "course_Name": "Graduate Fluid Mechanics",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC604. Graduate Fluid Mechanics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec604",
+        "relational_Course_ID": "MEC604",
+        "course_Code": "MEC604",
+        "title": "Graduate Fluid Mechanics",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-bachelor-entry-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC605",
+        "dept_ID": 5,
+        "course_Name": "Computational Engineering Methods",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC605. Computational Engineering Methods: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec605",
+        "relational_Course_ID": "MEC605",
+        "course_Code": "MEC605",
+        "title": "Computational Engineering Methods",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-bachelor-entry-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MEC606",
+        "dept_ID": 5,
+        "course_Name": "Mechanical Systems and Research Foundations",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed MEC606. Mechanical Systems and Research Foundations: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-mec:r1:mec606",
+        "relational_Course_ID": "MEC606",
+        "course_Code": "MEC606",
+        "title": "Mechanical Systems and Research Foundations",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-mec:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mec-bachelor-entry-preparation-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    }
+  ]
+}

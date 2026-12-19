@@ -1,0 +1,1099 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 8,
+  "departmentRecordHash": "10c9f604c226ada99216c0f28f7a418b25e1198c2b82ef1807eb80a2c979f374",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:mat-soc:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-mat-soc",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MAT-SOC-northbridge136-design",
+          "sha256": "e0d9d3f3c0a57d3fa3a19156aa6de942268ffab3bd667d29b6a6e748b910166f",
+          "pageHashes": {
+            "1": "e0d9d3f3c0a57d3fa3a19156aa6de942268ffab3bd667d29b6a6e748b910166f"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "e5126755197256b8ac2d93d3abe3bcb69f15f7f568c3f099d0d280056b64df2c",
+      "externalReferenceFacts": [
+        {
+          "id": "education-05",
+          "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat",
+          "retrievedAt": "2026-11-22T07:08:24.356803+00:00",
+          "status": 200,
+          "sha256": "dea813144153e7f61138352b27bd9a0ebc74c69f7641b1475c9d847fd86d6d4c",
+          "bytes": 53989,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Degree Type, Department, program description"
+        },
+        {
+          "id": "support-04",
+          "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat/admissions-requirements",
+          "retrievedAt": "2026-11-22T07:13:54.520674+00:00",
+          "status": 200,
+          "sha256": "34316489062e0670d864089564b924b3f1f794faced8f6aeb8209266b7f16313",
+          "bytes": 48339,
+          "sourceType": "current official webpage, edition not printed",
+          "edition": null,
+          "section": "Admissions Requirements"
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:mat-soc:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:mat-soc:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:mat-soc:r1",
+    "program_Code": "NB-MAT-SOC",
+    "program_Name": "Adolescence Education: Social Studies, M.A.T.",
+    "award": "MAT",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:mat-soc:r1:northbridge-design",
+    "policy_Key": "nb135:mat-soc:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 42,
+      "required": [
+        "nb135:mat-soc:r1:nbs6001",
+        "nb135:mat-soc:r1:nbs6002",
+        "nb135:mat-soc:r1:nbs6003",
+        "nb135:mat-soc:r1:nbs6004",
+        "nb135:mat-soc:r1:nbs6011",
+        "nb135:mat-soc:r1:nbs6012",
+        "nb135:mat-soc:r1:nbs6031",
+        "nb135:mat-soc:r1:nbs6041",
+        "nb135:mat-soc:r1:nbs6042",
+        "nb135:mat-soc:r1:nbs6991"
+      ],
+      "electives": [
+        {
+          "id": "mat-soc-disciplinary-elective",
+          "count": 1,
+          "courses": [
+            "nb135:mat-soc:r1:nbs6101",
+            "nb135:mat-soc:r1:nbs6102"
+          ]
+        }
+      ],
+      "residentCredits": 36,
+      "residentOnlyCourseKeys": [
+        "nb135:mat-soc:r1:nbs6031",
+        "nb135:mat-soc:r1:nbs6041",
+        "nb135:mat-soc:r1:nbs6042",
+        "nb135:mat-soc:r1:nbs6991"
+      ],
+      "capstone": {
+        "courseKey": "nb135:mat-soc:r1:nbs6991",
+        "evidence": "mat-soc-capstone-complete"
+      },
+      "milestones": [
+        "mat-soc-clinical-clearance",
+        "mat-soc-practicum-complete",
+        "mat-soc-teaching-i-complete",
+        "mat-soc-teaching-ii-complete",
+        "mat-soc-capstone-complete"
+      ],
+      "researchRequirements": [],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:mat-soc:r1:nbs6001": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6002": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6003": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6004": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6011": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6012": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6101": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6102": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6031": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6041": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6042": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:mat-soc:r1:nbs6991": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": {
+        "nb135:mat-soc:r1:nbs6031": 3.0,
+        "nb135:mat-soc:r1:nbs6041": 3.0,
+        "nb135:mat-soc:r1:nbs6042": 3.0,
+        "nb135:mat-soc:r1:nbs6991": 3.0
+      },
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:mat-soc:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "mat-soc-clinical-clearance",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:mat-soc:r1:nbs6001",
+            "nb135:mat-soc:r1:nbs6002",
+            "nb135:mat-soc:r1:nbs6011"
+          ],
+          "evidenceRequirements": [
+            "Approved background/safeguarding preparation, placement agreement, current professional scope and qualified school mentor plus Faculty supervisor; no eligibility inferred from a name or department.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-soc-practicum-complete",
+          "dependsOn": [
+            "mat-soc-clinical-clearance"
+          ],
+          "requiredCourses": [
+            "nb135:mat-soc:r1:nbs6031"
+          ],
+          "evidenceRequirements": [
+            "Verified practicum log, lesson portfolio and mentor/supervisor recommendations.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 100,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-soc-teaching-i-complete",
+          "dependsOn": [
+            "mat-soc-practicum-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-soc:r1:nbs6041"
+          ],
+          "evidenceRequirements": [
+            "Verified first-placement log and at least two observed lessons meeting a B-level teaching rubric.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 200,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-soc-teaching-ii-complete",
+          "dependsOn": [
+            "mat-soc-teaching-i-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-soc:r1:nbs6042"
+          ],
+          "evidenceRequirements": [
+            "Verified second-placement log, distinct placement context and final teaching assessment.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 200,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        },
+        {
+          "code": "mat-soc-capstone-complete",
+          "dependsOn": [
+            "mat-soc-teaching-ii-complete"
+          ],
+          "requiredCourses": [
+            "nb135:mat-soc:r1:nbs6991"
+          ],
+          "evidenceRequirements": [
+            "Written inquiry portfolio and oral defense reviewed by a two-person panel: one reviewed Faculty supervisor and one independently qualified subject/clinical educator.",
+            "Exact student/program/version/site and qualified supervisor scope",
+            "Reviewed Faculty recommendation and authorized Write Admin academic-milestone decision"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "automaticApproval": false,
+          "formalDegreeClearance": false
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:mat-soc:r1:nbs6001",
+          "nb135:mat-soc:r1:nbs6002",
+          "nb135:mat-soc:r1:nbs6011"
+        ],
+        [
+          "nb135:mat-soc:r1:nbs6003",
+          "nb135:mat-soc:r1:nbs6004",
+          "nb135:mat-soc:r1:nbs6012",
+          "nb135:mat-soc:r1:nbs6031"
+        ],
+        [
+          "nb135:mat-soc:r1:nbs6101",
+          "nb135:mat-soc:r1:nbs6041"
+        ],
+        [
+          "nb135:mat-soc:r1:nbs6042",
+          "nb135:mat-soc:r1:nbs6991"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "subject-preparation",
+            "description": "BA/BS History or another bachelor degree with at least 30 reviewed credits across history, geography, political science, economics, anthropology or sociology.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "current-official-supporting-page plus northbridge-designed completion"
+          },
+          {
+            "id": "references",
+            "description": "Two recommendations, including at least one academic reference.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "purpose-statement",
+            "description": "Written statement on equitable subject teaching and academic goals.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "content-review-note",
+            "description": "Northbridge sets entry GPA 3.0; the current Social Studies admission page did not print an exact numerical GPA.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [],
+        "testRequirements": [
+          {
+            "id": "GRE",
+            "required": false,
+            "rule": "No GRE required.",
+            "provenance": "current-official-supporting-page"
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G01-G18 review-based standing; no automatic dismissal, account restriction, enrollment removal or degree award.",
+        "residencyExplanation": "At least 36 resident degree credits; all clinical placements and capstone work must be resident. Transfer/equivalency remains person-specific, B minimum and five-year limit, maximum six degree credits.",
+        "programOverrides": [
+          {
+            "courseKey": "NBS6031",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBS6041",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBS6042",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "courseKey": "NBS6991",
+            "minimumPoints": 3.0,
+            "reason": "Clinical competence and capstone integrity; minimum B.",
+            "provenance": "northbridge-designed"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MAT-SOC",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 8,
+    "name": "Adolescence Education: Social Studies, M.A.T.",
+    "sourceId": "nb135:mat-soc:r1:northbridge-design",
+    "sourceHash": "67dd9f157868312b89c407e9c65d09f438f1765f83548088b2880eea93cd393b"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6001",
+        "dept_ID": 8,
+        "course_Name": "Adolescent Development and Equitable Social Studies Learning",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6001. Critically evaluates adolescent development, identity, motivation and equitable participation through social studies classroom cases. Candidates design developmentally responsive learning environments and justify decisions using educational research.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6001",
+        "relational_Course_ID": "NBS6001",
+        "course_Code": "NBS6001",
+        "title": "Adolescent Development and Equitable Social Studies Learning",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6002",
+        "dept_ID": 8,
+        "course_Name": "Inclusive Secondary Social Studies Curriculum",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6002. Designs standards-aligned social studies learning for students with disabilities and multilingual learners. Candidates analyze accessibility, differentiation and collaborative planning without assuming a professional teaching endorsement.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6002",
+        "relational_Course_ID": "NBS6002",
+        "course_Code": "NBS6002",
+        "title": "Inclusive Secondary Social Studies Curriculum",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6003",
+        "dept_ID": 8,
+        "course_Name": "Assessment and Classroom Inquiry in Social Studies",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6003. Develops valid formative and summative assessments of social studies reasoning. Candidates analyze student work, measurement limitations and feedback, then revise an instructional inquiry plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6003",
+        "relational_Course_ID": "NBS6003",
+        "course_Code": "NBS6003",
+        "title": "Assessment and Classroom Inquiry in Social Studies",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-soc:r1:nbs6001",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6004",
+        "dept_ID": 8,
+        "course_Name": "Educational Research and Ethics for Social Studies Teachers",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6004. Uses qualitative and quantitative classroom inquiry to evaluate social studies pedagogy. Candidates prepare an ethical research design, data-management plan and practitioner literature review; participant research requires independent permission.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6004",
+        "relational_Course_ID": "NBS6004",
+        "course_Code": "NBS6004",
+        "title": "Educational Research and Ethics for Social Studies Teachers",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-soc:r1:nbs6001",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6011",
+        "dept_ID": 8,
+        "course_Name": "Historical Inquiry, Evidence and Interpretation",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6011. Graduate disciplinary study connects advanced social studies concepts, scholarly evidence and disciplinary ways of knowing to secondary teaching. Assessment requires a research-informed explanatory model and teaching application.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6011",
+        "relational_Course_ID": "NBS6011",
+        "course_Code": "NBS6011",
+        "title": "Historical Inquiry, Evidence and Interpretation",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6012",
+        "dept_ID": 8,
+        "course_Name": "Civic, Geographic and Economic Reasoning",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6012. Extends the preceding disciplinary foundation through advanced social studies analysis, authentic evidence and competing explanations. Candidates produce a subject-specific curriculum study and defend its scholarly accuracy.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6012",
+        "relational_Course_ID": "NBS6012",
+        "course_Code": "NBS6012",
+        "title": "Civic, Geographic and Economic Reasoning",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-soc:r1:nbs6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6101",
+        "dept_ID": 8,
+        "course_Name": "Global Histories and Comparative Public Issues",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6101. Advanced elective investigates global histories and comparative public issues through current scholarship, original disciplinary analysis and a secondary-school learning design. It is an alternative content specialization, not an extra graduation requirement.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6101",
+        "relational_Course_ID": "NBS6101",
+        "course_Code": "NBS6101",
+        "title": "Global Histories and Comparative Public Issues",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-soc:r1:nbs6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6102",
+        "dept_ID": 8,
+        "course_Name": "Local History, Archives and Community Inquiry",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6102. Advanced elective investigates local history, archives and community inquiry through scholarly sources and community-connected inquiry. Candidates produce a rigorous disciplinary project and evidence-based instructional adaptation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6102",
+        "relational_Course_ID": "NBS6102",
+        "course_Code": "NBS6102",
+        "title": "Local History, Archives and Community Inquiry",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-soc:r1:nbs6011",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6031",
+        "dept_ID": 8,
+        "course_Name": "Supervised Secondary Social Studies Practicum",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6031. Completes at least 100 documented hours of supervised observation, planning and supported social studies instruction. A qualified placement mentor and reviewed Faculty supervisor assess a reflective portfolio; the course alone does not certify placement hours.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6031",
+        "relational_Course_ID": "NBS6031",
+        "course_Code": "NBS6031",
+        "title": "Supervised Secondary Social Studies Practicum",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6001",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6002",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6011",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-soc-clinical-clearance"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6003",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6004",
+              "minimumPoints": 2.0
+            }
+          ]
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6041",
+        "dept_ID": 8,
+        "course_Name": "Supervised Social Studies Student Teaching I",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6041. Completes at least 200 documented supervised teaching hours in a first approved secondary social studies placement, including two formally observed lessons, assessment analysis and mentor feedback. Minimum final grade B.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6041",
+        "relational_Course_ID": "NBS6041",
+        "course_Code": "NBS6041",
+        "title": "Supervised Social Studies Student Teaching I",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6031",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6003",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6012",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-soc-practicum-complete"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6042",
+        "dept_ID": 8,
+        "course_Name": "Supervised Social Studies Student Teaching II",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed NBS6042. Completes at least 200 additional documented hours in a second approved secondary social studies placement, with increased instructional responsibility and a second age/grade setting. Minimum final grade B; no automatic professional certification follows.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6042",
+        "relational_Course_ID": "NBS6042",
+        "course_Code": "NBS6042",
+        "title": "Supervised Social Studies Student Teaching II",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6041",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "mat-soc-teaching-i-complete"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NBS6991",
+        "dept_ID": 8,
+        "course_Name": "Social Studies Teaching Inquiry Capstone",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed NBS6991. Synthesizes disciplinary preparation and supervised teaching into a social studies inquiry portfolio, de-identified evidence analysis and oral defense. Two independently qualified reviewers assess the work; completion approval follows the course grade and all clinical evidence.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:mat-soc:r1:nbs6991",
+        "relational_Course_ID": "NBS6991",
+        "course_Code": "NBS6991",
+        "title": "Social Studies Teaching Inquiry Capstone",
+        "credits": 2,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:mat-soc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6004",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:mat-soc:r1:nbs6041",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:mat-soc:r1:nbs6042",
+          "minimumPoints": 2.0
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Required"
+    }
+  ]
+}

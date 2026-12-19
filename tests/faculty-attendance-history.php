@@ -1,0 +1,27 @@
+<?php
+declare(strict_types=1);
+require_once dirname(__DIR__).'/includes/faculty-attendance.php';
+$policy=require dirname(__DIR__).'/config/faculty-attendance.php';
+$section=['CRN'=>999999999,'course_ID'=>'HISTORY-ONLY'];
+$record=['attendance_Date'=>'2026-11-23','course_ID'=>'HISTORY-ONLY','Present_Absent'=>'Present'];
+$meeting=['day_Of_Week'=>'Monday','start_Time'=>'18:20:00','end_Time'=>'20:00:00','start_Date'=>'2026-08-24','end_Date'=>'2026-12-16'];
+$now=new DateTimeImmutable('2026-11-29T12:00:00-05:00');$checks=0;
+$check=static function(bool$ok,string$label)use(&$checks):void{if(!$ok)throw new RuntimeException($label);$checks++;};
+$align=static fn(array$r,array$rows):array=>FacultyAttendanceHistory::alignment($r,$section,$rows,'Fall 2026',$now,$policy);
+$good=$align($record,[$meeting]);$check($good['matches'],'Past scheduled date aligns even when entry is closed');$check($good['periods']===['6:20 PM–8:00 PM'],'Scheduled time is shown accurately');
+$check($align(array_replace($record,['Present_Absent'=>'Absent']),[$meeting])['matches'],'Recorded absence remains factual');
+foreach(['2026-11-24','2026-08-17','2026-12-21','2026-02-30','2026-13-01','2026-11-23\0','2026-11-23T18:20:00','']as$date)$check(!$align(array_replace($record,['attendance_Date'=>$date]),[$meeting])['matches'],'Invalid or outside schedule date rejected');
+$check(!$align(array_replace($record,['attendance_Date'=>"2026-11-23\0"]),[$meeting])['matches'],'NUL date fails safely');
+$check(!$align(array_replace($record,['course_ID'=>'SAME-NAME-DIFFERENT-ID']),[$meeting])['matches'],'Physical course mismatch is not equivalence');
+$check(!$align(array_replace($record,['Present_Absent'=>'Pending']),[$meeting])['matches'],'Pending is not recorded absence');
+$check(!$align($record,[])['matches'],'No meeting evidence stays unavailable');
+foreach(['start_Date'=>null,'end_Date'=>'2026-02-30','start_Time'=>'25:00:00','end_Time'=>'18:00:00','day_Of_Week'=>'TBA']as$key=>$bad)$check(!$align($record,[array_replace($meeting,[$key=>$bad])])['matches'],'Malformed schedule is review-required');
+$check(!$align($record,[$meeting,$meeting])['matches'],'Duplicate intervals stay review-required');
+$check(!$align($record,[$meeting,array_replace($meeting,['start_Time'=>'19:00:00','end_Time'=>'21:00:00'])])['matches'],'Overlaps stay review-required');
+$multiple=$align($record,[$meeting,array_replace($meeting,['start_Time'=>'20:00:00','end_Time'=>'21:00:00'])]);
+$check($multiple['matches']&&count($multiple['periods'])===2&&str_contains($multiple['reason'],'individual meeting period was not recorded'),'Multiple periods do not invent a period ID');
+$future=$align(array_replace($record,['attendance_Date'=>'2026-11-30']),[$meeting]);$check(!$future['matches']&&str_contains($future['reason'],'future'),'Future recorded facts are flagged');
+$boundary=FacultyAttendanceHistory::alignment(array_replace($record,['attendance_Date'=>'2026-08-24']),$section,[$meeting],'Fall 2026',$now,$policy);$check($boundary['matches'],'First meeting date included');
+$wednesday=array_replace($meeting,['day_Of_Week'=>'Wednesday']);$last=FacultyAttendanceHistory::alignment(array_replace($record,['attendance_Date'=>'2026-12-16']),$section,[$wednesday],'Fall 2026',new DateTimeImmutable('2026-12-17'),$policy);$check($last['matches'],'Last meeting date included');
+$sameDay=FacultyAttendanceHistory::alignment($record,$section,[$meeting],'Fall 2026',new DateTimeImmutable('2026-11-24T01:00:00Z'),$policy);$check($sameDay['matches'],'Configured timezone determines current date');
+echo json_encode(['status'=>'passed','assertions'=>$checks,'scope'=>'Factual history alignment; no database or attendance writes']),PHP_EOL;

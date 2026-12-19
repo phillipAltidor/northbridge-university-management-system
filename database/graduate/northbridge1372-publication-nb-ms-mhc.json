@@ -1,0 +1,1396 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 9,
+  "departmentRecordHash": "1f863bd0c53be902af3c081f24eb5c76f981c74cfb11b04c3358db15cb6c1501",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-ms-mhc",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MS-MHC-northbridge136-design",
+          "sha256": "c5b5b9c103e03971bff833615e886ab3b521443cab44d30d7c635c75b9000469",
+          "pageHashes": {
+            "1": "c5b5b9c103e03971bff833615e886ab3b521443cab44d30d7c635c75b9000469"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "c5cd3e052321e068e42c0fe9c376a766e8293160bfced31452a5480495b72f23",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-21",
+          "sha256": "1f1a292d9c6d048cf1062fe1b08b33605ba02ced45c3b6a467fdb9cce9cb226a",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:ms-mhc:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:ms-mhc:r1",
+    "program_Code": "NB-MS-MHC",
+    "program_Name": "Mental Health Counseling, M.S.",
+    "award": "MS",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+    "policy_Key": "nb135:ms-mhc:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 60,
+      "required": [
+        "nb135:ms-mhc:r1:mh6100",
+        "nb135:ms-mhc:r1:mh6110",
+        "nb135:ms-mhc:r1:mh6120",
+        "nb135:ms-mhc:r1:mh6130",
+        "nb135:ms-mhc:r1:mh6140",
+        "nb135:ms-mhc:r1:mh7500",
+        "nb135:ms-mhc:r1:mh6510",
+        "nb135:ms-mhc:r1:mh6520",
+        "nb135:ms-mhc:r1:mh6530",
+        "nb135:ms-mhc:r1:mh6540",
+        "nb135:ms-mhc:r1:mh7100",
+        "nb135:ms-mhc:r1:mh7110",
+        "nb135:ms-mhc:r1:mh7120",
+        "nb135:ms-mhc:r1:mh7130",
+        "nb135:ms-mhc:r1:mh6500",
+        "nb135:ms-mhc:r1:mh7510",
+        "nb135:ms-mhc:r1:mh7520",
+        "nb135:ms-mhc:r1:mh7530",
+        "nb135:ms-mhc:r1:mh6090"
+      ],
+      "electives": [],
+      "residentCredits": 54,
+      "residentOnlyCourseKeys": [
+        "nb135:ms-mhc:r1:mh7530",
+        "nb135:ms-mhc:r1:mh6140",
+        "nb135:ms-mhc:r1:mh6540",
+        "nb135:ms-mhc:r1:mh7130"
+      ],
+      "milestones": [
+        "mhc-practicum-entry",
+        "mhc-practicum-complete",
+        "mhc-internship-entry",
+        "mhc-clinical-complete",
+        "mhc-professional-portfolio"
+      ],
+      "researchRequirements": [],
+      "capstone": {
+        "courseKey": "nb135:ms-mhc:r1:mh7530",
+        "evidence": "mhc-professional-portfolio"
+      },
+      "courseMinimumPoints": {
+        "nb135:ms-mhc:r1:mh6100": 2.0,
+        "nb135:ms-mhc:r1:mh6110": 2.0,
+        "nb135:ms-mhc:r1:mh6120": 2.0,
+        "nb135:ms-mhc:r1:mh6130": 2.0,
+        "nb135:ms-mhc:r1:mh6140": 3.0,
+        "nb135:ms-mhc:r1:mh7500": 2.0,
+        "nb135:ms-mhc:r1:mh6510": 2.0,
+        "nb135:ms-mhc:r1:mh6520": 2.0,
+        "nb135:ms-mhc:r1:mh6530": 2.0,
+        "nb135:ms-mhc:r1:mh6540": 3.0,
+        "nb135:ms-mhc:r1:mh7100": 2.0,
+        "nb135:ms-mhc:r1:mh7110": 2.0,
+        "nb135:ms-mhc:r1:mh7120": 2.0,
+        "nb135:ms-mhc:r1:mh7130": 3.0,
+        "nb135:ms-mhc:r1:mh6500": 2.0,
+        "nb135:ms-mhc:r1:mh7510": 2.0,
+        "nb135:ms-mhc:r1:mh7520": 2.0,
+        "nb135:ms-mhc:r1:mh7530": 3.0
+      },
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:ms-mhc:r1:mh6100": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6110": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6120": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6130": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6140": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7500": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6520": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6530": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh6540": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7100": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7110": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7120": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7130": {
+          "minimum": 6,
+          "maximum": 6,
+          "default": 6,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 6
+        },
+        "nb135:ms-mhc:r1:mh6500": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7520": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-mhc:r1:mh7530": {
+          "minimum": 6,
+          "maximum": 6,
+          "default": 6,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 6
+        },
+        "nb135:ms-mhc:r1:mh6090": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 0
+        }
+      },
+      "courseAttributes": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:ms-mhc:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "mhc-practicum-entry",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Pre-placement ethics/confidentiality and safety orientation",
+            "Approved site, qualified supervisor verification, consent, readiness and supervision agreement"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mhc-practicum-complete",
+          "dependsOn": [
+            "mhc-practicum-entry"
+          ],
+          "requiredCourses": [
+            "nb135:ms-mhc:r1:mh6140",
+            "nb135:ms-mhc:r1:mh6540"
+          ],
+          "evidenceRequirements": [
+            "100 verified supervised hours in each practicum, observed skills and competency evaluations; clinical minimum B"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 200,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mhc-internship-entry",
+          "dependsOn": [
+            "mhc-practicum-complete"
+          ],
+          "requiredCourses": [
+            "nb135:ms-mhc:r1:mh6540",
+            "nb135:ms-mhc:r1:mh6510",
+            "nb135:ms-mhc:r1:mh6530",
+            "nb135:ms-mhc:r1:mh6090"
+          ],
+          "evidenceRequirements": [
+            "Reviewed internship site, verified qualified supervisor and resident Faculty recommendation",
+            "Professional competency and safety clearance"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mhc-clinical-complete",
+          "dependsOn": [
+            "mhc-internship-entry"
+          ],
+          "requiredCourses": [
+            "nb135:ms-mhc:r1:mh7130",
+            "nb135:ms-mhc:r1:mh7530"
+          ],
+          "evidenceRequirements": [
+            "300 verified internship hours per internship,600total; no double counting of practicum hours",
+            "Approved supervisor evaluations and integrative case portfolio; clinical minimum B"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 600,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "mhc-professional-portfolio",
+          "dependsOn": [
+            "mhc-clinical-complete"
+          ],
+          "requiredCourses": [
+            "nb135:ms-mhc:r1:mh7520",
+            "nb135:ms-mhc:r1:mh7530"
+          ],
+          "evidenceRequirements": [
+            "Approved evidence-based clinical portfolio, professional-conduct review and Faculty recommendation"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:ms-mhc:r1:mh6100",
+          "nb135:ms-mhc:r1:mh6110",
+          "nb135:ms-mhc:r1:mh6120",
+          "nb135:ms-mhc:r1:mh6500",
+          "nb135:ms-mhc:r1:mh6140",
+          "nb135:ms-mhc:r1:mh6090"
+        ],
+        [
+          "nb135:ms-mhc:r1:mh6130",
+          "nb135:ms-mhc:r1:mh6510",
+          "nb135:ms-mhc:r1:mh6520",
+          "nb135:ms-mhc:r1:mh6530",
+          "nb135:ms-mhc:r1:mh6540"
+        ],
+        [
+          "nb135:ms-mhc:r1:mh7100",
+          "nb135:ms-mhc:r1:mh7110",
+          "nb135:ms-mhc:r1:mh7120",
+          "nb135:ms-mhc:r1:mh7130"
+        ],
+        [
+          "nb135:ms-mhc:r1:mh7500",
+          "nb135:ms-mhc:r1:mh7510",
+          "nb135:ms-mhc:r1:mh7520",
+          "nb135:ms-mhc:r1:mh7530"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "reviewed-application",
+            "description": "Accredited bachelor degree, complete transcripts, statement of purpose, two recommendations including one academic recommendation, verified identity and a person-specific authorized admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "psychology-gpa",
+            "description": "Psychology/relevant prior preparation GPA at least3.0, complete transcripts and an authorized review of academic readiness.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "professional-interview",
+            "description": "Documented Faculty interview, professional-readiness review, personal statement and two recommendations.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "psychology-preparation",
+            "description": "At least15 transcript-reviewed undergraduate psychology credits, including preparation in general psychology, statistics, research methods, abnormal psychology and personality. No automatic equivalencies or unreviewed waivers.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed",
+            "noAutomaticEquivalency": true
+          }
+        ],
+        "testRequirements": [],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true,
+        "entrySeason": "Fall cohort proposed; part-time individualized sequencing permitted by Northbridge review without weakening clinical prerequisites.",
+        "allowedEntrySeasons": [
+          "Fall"
+        ]
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G09 review-based probation/dismissal triggers; no automatic dismissal, enrollment deletion or degree award.",
+        "residencyExplanation": "At least 54 degree credits resident; capstone, thesis and clinical work must be resident. Maximum six individually approved transfer credits under G06.",
+        "programOverrides": [
+          {
+            "rule": "Clinical courses MH6140/MH6540/MH7130/MH7530 require B(3.0) minimum; other courses use MasterC(2.0).",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "rule": "Any F or unresolved professional competency concern requires review; no automatic dismissal. Maximum transfer remains approved Master6credits, not external9.",
+            "provenance": "northbridge-designed"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MS-MHC",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 9,
+    "name": "Mental Health Counseling, M.S.",
+    "sourceId": "nb135:ms-mhc:r1:northbridge-design",
+    "sourceHash": "3ad5964c8f076876d0886f247047dbfa7abf38fc8f8146f5fe9f7ead5cb04e78"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6100",
+        "dept_ID": 9,
+        "course_Name": "Professional Orientation and Ethics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6100. Examines counseling ethics, professional identity, informed consent, confidentiality, legal duties, and professional boundaries. Students analyze ethical cases and demonstrate safe decision making.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6100",
+        "relational_Course_ID": "MH6100",
+        "course_Code": "MH6100",
+        "title": "Professional Orientation and Ethics",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6110",
+        "dept_ID": 9,
+        "course_Name": "Introduction to Counseling Theory and Practice",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6110. Introduces major counseling theories and the application of helping relationships. Students practice foundational counseling skills under structured feedback and supervision.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6110",
+        "relational_Course_ID": "MH6110",
+        "course_Code": "MH6110",
+        "title": "Introduction to Counseling Theory and Practice",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6120",
+        "dept_ID": 9,
+        "course_Name": "Psychopathology",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6120. Studies psychopathology, diagnostic reasoning, differential assessment, and contextual interpretation. Assessment emphasizes careful case formulation and limits of diagnostic evidence.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6120",
+        "relational_Course_ID": "MH6120",
+        "course_Code": "MH6120",
+        "title": "Psychopathology",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6130",
+        "dept_ID": 9,
+        "course_Name": "Psychosocial & Cultural Perspectives: Theory and Practice I",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6130. Examines social, cultural, developmental, and structural contexts of mental health. Students critically apply theory to culturally responsive case formulation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6130",
+        "relational_Course_ID": "MH6130",
+        "course_Code": "MH6130",
+        "title": "Psychosocial & Cultural Perspectives: Theory and Practice I",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6140",
+        "dept_ID": 9,
+        "course_Name": "Practicum I",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6140. Provides an initial closely supervised counseling practicum with skills observation, reflective logs, and professional-conduct review. Students must hold approved placement authorization before clinical activity.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6140",
+        "relational_Course_ID": "MH6140",
+        "course_Code": "MH6140",
+        "title": "Practicum I",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "mhc-practicum-entry"
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6110",
+          "minimumPoints": 2.0
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7500",
+        "dept_ID": 9,
+        "course_Name": "Diagnosis and Treatment of Addictive Disorders",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH7500. Examines addictive disorders, assessment, treatment models, relapse prevention, and ethical care. Students develop evidence-based, context-sensitive treatment plans.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7500",
+        "relational_Course_ID": "MH7500",
+        "course_Code": "MH7500",
+        "title": "Diagnosis and Treatment of Addictive Disorders",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6120",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6510",
+        "dept_ID": 9,
+        "course_Name": "Assessment Techniques in Counseling",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6510. Studies psychometric principles, clinical interviews, assessment selection, interpretation, and ethical reporting. Students demonstrate responsible assessment and communicate limitations.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6510",
+        "relational_Course_ID": "MH6510",
+        "course_Code": "MH6510",
+        "title": "Assessment Techniques in Counseling",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6120",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6520",
+        "dept_ID": 9,
+        "course_Name": "Multicultural Counseling Lab",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6520. Develops culturally responsive counseling skills through supervised exercises and reflective analysis. Students demonstrate awareness of bias, power, accessibility, and client context.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6520",
+        "relational_Course_ID": "MH6520",
+        "course_Code": "MH6520",
+        "title": "Multicultural Counseling Lab",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6110",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6530",
+        "dept_ID": 9,
+        "course_Name": "Principles and Techniques of Counseling",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6530. Develops counseling interventions, treatment planning, therapeutic communication, and outcome evaluation through supervised practice. Assessment requires observed competency and ethical application.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6530",
+        "relational_Course_ID": "MH6530",
+        "course_Code": "MH6530",
+        "title": "Principles and Techniques of Counseling",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6110",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6540",
+        "dept_ID": 9,
+        "course_Name": "Practicum II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6540. Extends supervised counseling practicum through progressively complex cases and documented competency review. Students complete supervised hours and demonstrate readiness for internship.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6540",
+        "relational_Course_ID": "MH6540",
+        "course_Code": "MH6540",
+        "title": "Practicum II",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-mhc:r1:mh6140",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-mhc:r1:mh6100",
+              "minimumPoints": 2.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6530",
+          "minimumPoints": 2.0
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7100",
+        "dept_ID": 9,
+        "course_Name": "Counseling Children and Families",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH7100. Examines counseling with children and families using developmental, relational, and systems perspectives. Students design ethical, evidence-informed case interventions.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7100",
+        "relational_Course_ID": "MH7100",
+        "course_Code": "MH7100",
+        "title": "Counseling Children and Families",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-mhc:r1:mh6110",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-mhc:r1:mh6500",
+              "minimumPoints": 2.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7110",
+        "dept_ID": 9,
+        "course_Name": "Group Counseling",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH7110. Studies group development, facilitation, screening, ethical practice, and outcome evaluation. Students demonstrate supervised group-counseling competencies.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7110",
+        "relational_Course_ID": "MH7110",
+        "course_Code": "MH7110",
+        "title": "Group Counseling",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6530",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7120",
+        "dept_ID": 9,
+        "course_Name": "Psychosocial & Cultural Perspectives: Theory and Practice II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH7120. Integrates advanced psychosocial and cultural analysis with clinical case formulation. Students evaluate interventions in complex community and institutional contexts.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7120",
+        "relational_Course_ID": "MH7120",
+        "course_Code": "MH7120",
+        "title": "Psychosocial & Cultural Perspectives: Theory and Practice II",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6130",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7130",
+        "dept_ID": 9,
+        "course_Name": "Clinical Internship in Mental Health Counseling I",
+        "course_Credits": 6,
+        "course_DSC": "Northbridge-designed MH7130. Begins the resident supervised mental-health counseling internship, integrating assessment, intervention, ethics, and reflective supervision. Students document verified clinical hours and supervisor evaluations.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7130",
+        "relational_Course_ID": "MH7130",
+        "course_Code": "MH7130",
+        "title": "Clinical Internship in Mental Health Counseling I",
+        "credits": 6,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-mhc:r1:mh6540",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-mhc:r1:mh6510",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-mhc:r1:mh6530",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "mhc-internship-entry"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 6,
+        "maximum": 6,
+        "default": 6,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 6
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6500",
+        "dept_ID": 9,
+        "course_Name": "Lifespan Development",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH6500. Studies human development across the lifespan and its implications for counseling. Students connect developmental evidence to assessment and intervention planning.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6500",
+        "relational_Course_ID": "MH6500",
+        "course_Code": "MH6500",
+        "title": "Lifespan Development",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7510",
+        "dept_ID": 9,
+        "course_Name": "Career Development",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH7510. Examines career development theories, work transitions, assessment, and counseling interventions. Students prepare culturally responsive career-development plans.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7510",
+        "relational_Course_ID": "MH7510",
+        "course_Code": "MH7510",
+        "title": "Career Development",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6500",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7520",
+        "dept_ID": 9,
+        "course_Name": "Research Methods in Counseling",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MH7520. Develops counseling research design, critical appraisal, ethical methods, and evaluation of practice. Students produce a research proposal and evidence-based clinical analysis.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7520",
+        "relational_Course_ID": "MH7520",
+        "course_Code": "MH7520",
+        "title": "Research Methods in Counseling",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh6510",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH7530",
+        "dept_ID": 9,
+        "course_Name": "Clinical Internship in Mental Health Counseling II",
+        "course_Credits": 6,
+        "course_DSC": "Northbridge-designed MH7530. Completes the resident counseling internship through advanced supervised practice, verified hours, professional competency assessment, and an integrative case portfolio. Completion does not itself confer professional licensure.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh7530",
+        "relational_Course_ID": "MH7530",
+        "course_Code": "MH7530",
+        "title": "Clinical Internship in Mental Health Counseling II",
+        "credits": 6,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-mhc:r1:mh7130",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 6,
+        "maximum": 6,
+        "default": 6,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 6
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MH6090",
+        "dept_ID": 9,
+        "course_Name": "Child Abuse Identification and Reporting Workshop",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed MH6090. Provides documented child-abuse identification and reporting training. This zero-credit Northbridge requirement records workshop completion without awarding degree credit or a certificate program.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-mhc:r1:mh6090",
+        "relational_Course_ID": "MH6090",
+        "course_Code": "MH6090",
+        "title": "Child Abuse Identification and Reporting Workshop",
+        "credits": 0,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-mhc:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 0
+      },
+      "category": "Required",
+      "zeroCreditRequirement": true
+    }
+  ]
+}

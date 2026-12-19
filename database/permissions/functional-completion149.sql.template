@@ -1,0 +1,12 @@
+-- Apply after prospective-program-bindings149.sql and section-cancellation149.sql.
+-- Replace the quoted database/account placeholders; never grant global privileges.
+GRANT INSERT(binding_ID,student_ID,major_ID,minor_ID,package_Key,effective_Semester_ID,effective_Term,action,predecessor_ID,approved_By,request_ID,evidence_JSON) ON `APP_DATABASE`.NB_UndergraduateProgramCatalogBinding TO 'APP_RUNTIME_USER'@'APP_RUNTIME_HOST';
+GRANT SELECT,INSERT ON `APP_DATABASE`.NB_SectionCancellation TO 'APP_RUNTIME_USER'@'APP_RUNTIME_HOST';
+GRANT SELECT,INSERT ON `APP_DATABASE`.NB_NotificationOutbox TO 'APP_RUNTIME_USER'@'APP_RUNTIME_HOST';
+GRANT SELECT ON `APP_DATABASE`.NB_NotificationDelivery TO 'APP_RUNTIME_USER'@'APP_RUNTIME_HOST';
+GRANT UPDATE(credits_Earned) ON `APP_DATABASE`.Full_Time_Graduate TO 'APP_RUNTIME_USER'@'APP_RUNTIME_HOST';
+GRANT UPDATE(credits_Earned) ON `APP_DATABASE`.Part_Time_Graduate TO 'APP_RUNTIME_USER'@'APP_RUNTIME_HOST';
+-- Dedicated delivery-worker principal; no academic-table grants.
+GRANT SELECT ON `APP_DATABASE`.NB_NotificationOutbox TO 'MAIL_WORKER_USER'@'MAIL_WORKER_HOST';
+GRANT INSERT ON `APP_DATABASE`.NB_NotificationDelivery TO 'MAIL_WORKER_USER'@'MAIL_WORKER_HOST';
+GRANT UPDATE(delivery_State,attempt_Count,next_Attempt,lease_Token,lease_Until,sent_At) ON `APP_DATABASE`.NB_NotificationOutbox TO 'MAIL_WORKER_USER'@'MAIL_WORKER_HOST';

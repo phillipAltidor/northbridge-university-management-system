@@ -1,0 +1,8 @@
+-- Substitute validated deployment database and existing least-privilege principals.
+GRANT SELECT, INSERT ON `{{DATABASE}}`.NB_SectionCancellation TO '{{WEB_USER}}'@'{{HOST}}';
+GRANT SELECT, INSERT ON `{{DATABASE}}`.NB_NotificationOutbox TO '{{WEB_USER}}'@'{{HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.NB_NotificationDelivery TO '{{WEB_USER}}'@'{{HOST}}';
+-- Dedicated CLI worker: no academic writes and no message-content modifications.
+GRANT SELECT ON `{{DATABASE}}`.NB_NotificationOutbox TO '{{WORKER_USER}}'@'{{HOST}}';
+GRANT UPDATE(delivery_State,attempt_Count,next_Attempt,lease_Token,lease_Until,sent_At) ON `{{DATABASE}}`.NB_NotificationOutbox TO '{{WORKER_USER}}'@'{{HOST}}';
+GRANT SELECT,INSERT ON `{{DATABASE}}`.NB_NotificationDelivery TO '{{WORKER_USER}}'@'{{HOST}}';

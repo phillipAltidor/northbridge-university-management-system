@@ -1,0 +1,34 @@
+<?php
+declare(strict_types=1);
+namespace Northbridge\Graduate;
+require_once __DIR__.'/Identity.php';require_once __DIR__.'/CourseVersion.php';
+/** Offline evidence review only: no PDO, writer, approval registry or activation capability. */
+final class RuleReview
+{
+    public static function sources(array $ledger,string $directory):int
+    {
+        $checks=0;$root=realpath($directory);if(!$root)throw new \DomainException('Private source directory is required.');
+        foreach($ledger['sources'] as$s){$file=realpath($root.'/'.($s['file']??''));if(!$file||!str_starts_with($file,$root.'/')||!is_readable($file)||hash_file('sha256',$file)!==($s['sha256']??null))throw new \DomainException('Source bytes differ or are unavailable.');$checks++;}return $checks;
+    }
+    public static function evaluate(array $ledger,array $snapshot,array $admission):array
+    {
+        if(($ledger['kind']??null)!=='review-only-forensic-rule-evidence'||($ledger['academicActivationAllowed']??null)!==false||($ledger['rulesImportedIntoDatabase']??null)!==false||($ledger['departmentId']??null)!==11||($ledger['graduateParentId']??null)!==113||($snapshot['identity']['major_ID']??null)!==113||($snapshot['identity']['dept_ID']??null)!==11||($snapshot['program']['program_Key']??null)!==($ledger['programVersion']??null)||Identity::hash($snapshot['program'])!==($ledger['programHash']??null))throw new \DomainException('Exact accepted program identity/hash is required.');
+        if(($admission['kind']??null)!=='review-only-forensic-pilot-admission-checklist'||($admission['executable']??null)!==false||($admission['academicActivationAllowed']??null)!==false||($admission['personStatus']??null)!=='pending-by-owner-decision'||!array_key_exists('employment',$admission)||$admission['employment']!==null||!array_key_exists('authorizationPacket',$admission)||$admission['authorizationPacket']!==null)throw new \DomainException('No executable person-specific admission is authorized.');
+        if(!array_key_exists('personHash',$admission)||$admission['personHash']!==null||$admission['program']['key']!==$ledger['programVersion']||$admission['program']['hash']!==$ledger['programHash']||$admission['program']['majorId']!==113||$admission['program']['departmentId']!==11||$admission['program']['term']!==4054||$admission['program']['semesterId']!==2||$admission['program']['policyHash']!==$snapshot['policyHash']||$admission['program']['mappingId']!==$snapshot['mappingId']||$admission['program']['identityKey']!==$snapshot['identity']['identity_Key']||$admission['program']['policyKey']!==$snapshot['program']['policy_Key']||$admission['program']['degreeLevel']!=='Masters'||$admission['program']['entry']!=='first-year')throw new \DomainException('Exact pending-person binding and policy version are required.');
+        if(($admission['expectedInitialization']??null)!==['studentYear'=>1,'graduateProgramYear'=>1,'earnedCredits'=>0,'thesis'=>null,'undergraduateSubtype'=>false,'exactlyOneGraduateEmploymentSubtype'=>true,'advisorsCreated'=>0,'enrollmentsCreated'=>0,'transferCreditsGranted'=>0])throw new \DomainException('Initial records cannot invent prior academic outcomes.');
+        $versions=[];foreach($snapshot['versions']as$v)$versions[$v['relational_Course_ID']]=$v;$physical=[];foreach($snapshot['courses']as$c)$physical[$c['course_ID']]=$c;
+        if(count($versions)!==13||count($physical)!==13||count($ledger['courses']??[])!==13)throw new \DomainException('All thirteen immutable identities must be reviewed.');
+        $seen=[];$partial=0;$blocked=0;$external=[];
+        foreach($ledger['courses']as$c){$id=$c['physicalCourseId']??'';$v=$versions[$id]??null;$p=$physical[$id]??null;if(!$v||!$p||isset($seen[$id]))throw new \DomainException('Exact distinct physical course identity is required.');$seen[$id]=true;$raw=$v;unset($raw['category']);
+            if($c['courseVersion']!==$v['course_Key']||$c['courseVersionHash']!==Identity::hash($raw)||$c['title']!==$p['course_Name']||(int)$p['dept_ID']!==11||$p['course_Type']!=='Graduate'||(int)$p['course_Credits']!==3||$v['degree_Level']!=='Masters'||(float)$v['credits']!==3.0||$c['firstTerm']!==(int)$v['first_Term']||$c['lastTerm']!==$v['last_Term']||!CourseVersion::applies($v,4054)||CourseVersion::applies($v,4053)||$v['prerequisites_JSON']!==null||$v['corequisites_JSON']!==null)throw new \DomainException('Published identity, immutable version or term changed.');
+            if($v['course_Code']!==$id||$c['departmentId']!==11||$c['programVersion']!==$ledger['programVersion']||$c['degreeLevel']!=='Masters')throw new \DomainException('Codes cannot infer equivalencies.');
+            $pre=$c['prerequisite'];$co=$c['corequisite'];if($c['operationStatus']!=='Policy-Blocked'||$co['status']!=='Policy-Blocked'||$pre['operationalGraph']!==null||$co['operationalGraph']!==null||$pre['activationApproved']!==false||$co['activationApproved']!==false||$c['sourceEditionCertified']!==false)throw new \DomainException('Unapproved graph or corequisite cannot become operational.');
+            $history=$pre['historicalCandidate'];if($history['edition']!=='2020-2022'||$history['applicableToSpring2027Verified']!==false||$history['equivalencyApproved']!==false||$history['minimumGrade']!==null||($history['explicitNone']&&$history['codes']))throw new \DomainException('Historical evidence is not current eligibility or equivalency authority.');
+            foreach($history['codes']as$dependency)if(!isset($versions[$dependency]))$external[$dependency]=true;
+            $term=$pre['termSupportedCandidate'];$expected=['BU7561'=>['BU7560'],'BU7562'=>['BU7560'],'BU7563'=>['BU7560'],'BU7567'=>['BU7555','BU7560']];if($term!==null){if($pre['status']!=='Partial'||$term['minimumLetter']!=='C'||$term['northbridgeMinimumPointsIfApproved']!==2.0||($term['codes']??[])!==($expected[$id]??null)||($term['operator']??null)!=='all'||$pre['currentSectionEvidence']['statementAvailable']!==true||CourseVersion::referenceTerm((int)$pre['currentSectionEvidence']['term'])!==4054)throw new \DomainException('Term-supported evidence requires separate Northbridge approval.');$partial++;}
+            else{if(isset($expected[$id])||$pre['status']!=='Policy-Blocked')throw new \DomainException('Missing current evidence must remain blocked.');$blocked++;}
+        }
+        if(array_diff(array_keys($versions),array_keys($seen)))throw new \DomainException('Course review coverage is incomplete.');ksort($external);
+        return ['identityAndVersionBindings'=>'Verified','bindingsChecked'=>13,'partialPrerequisites'=>$partial,'policyBlockedPrerequisites'=>$blocked,'policyBlockedCorequisites'=>13,'historicalStatementsReviewed'=>13,'externalDependencies'=>array_keys($external),'person'=>'pending-by-owner-decision','admission'=>'Policy-Blocked','operationalActivation'=>false,'rulesApplied'=>0,'recordsChanged'=>0];
+    }
+}

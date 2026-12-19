@@ -1,0 +1,169 @@
+{
+  "kind": "doctoral-advanced-coursework-alternative-proposal",
+  "executable": false,
+  "publicationAuthorized": false,
+  "selectedAsOperationalCurriculum": false,
+  "basis": "Owner prefers evaluating genuinely distinct advanced doctoral work; not approval of content or identities.",
+  "credits": 72,
+  "courseworkCredits": 36,
+  "researchCredits": 36,
+  "residencyProposal": 54,
+  "replacementScope": "Alternative to six shared physical CS courses, not a renamed or automatically equivalent copy.",
+  "proposedAdvancedCourses": [
+    {
+      "physicalIdProposal": "CS8601",
+      "titleProposal": "Advanced Algorithmic Research",
+      "credits": 4,
+      "departmentProposal": 1,
+      "outcomesProposal": [
+        "Novel algorithm design",
+        "Formal complexity analysis",
+        "Research evaluation against current literature"
+      ],
+      "distinctContentVerified": false,
+      "sourceApproval": null,
+      "physicalIdentityCreated": false,
+      "equivalencies": [],
+      "versionKeyProposal": "nb-cs-phd-advanced:2027sp:cs8601:r1",
+      "prerequisites": null,
+      "corequisites": null,
+      "historicalEquivalency": null
+    },
+    {
+      "physicalIdProposal": "CS8602",
+      "titleProposal": "Distributed Computing Research",
+      "credits": 4,
+      "departmentProposal": 1,
+      "outcomesProposal": [
+        "Distributed-system proofs",
+        "Failure models and experimental reproducibility",
+        "Independent research contribution"
+      ],
+      "distinctContentVerified": false,
+      "sourceApproval": null,
+      "physicalIdentityCreated": false,
+      "equivalencies": [],
+      "versionKeyProposal": "nb-cs-phd-advanced:2027sp:cs8602:r1",
+      "prerequisites": null,
+      "corequisites": null,
+      "historicalEquivalency": null
+    },
+    {
+      "physicalIdProposal": "CS8603",
+      "titleProposal": "Machine Learning Research",
+      "credits": 4,
+      "departmentProposal": 1,
+      "outcomesProposal": [
+        "Methodological research critique",
+        "Novel model evaluation",
+        "Reproducible advanced experimentation"
+      ],
+      "distinctContentVerified": false,
+      "sourceApproval": null,
+      "physicalIdentityCreated": false,
+      "equivalencies": [],
+      "versionKeyProposal": "nb-cs-phd-advanced:2027sp:cs8603:r1",
+      "prerequisites": null,
+      "corequisites": null,
+      "historicalEquivalency": null
+    },
+    {
+      "physicalIdProposal": "CS8604",
+      "titleProposal": "Computing Security Research",
+      "credits": 4,
+      "departmentProposal": 1,
+      "outcomesProposal": [
+        "Formal threat-model analysis",
+        "Research-grade security evaluation",
+        "Ethical vulnerability research"
+      ],
+      "distinctContentVerified": false,
+      "sourceApproval": null,
+      "physicalIdentityCreated": false,
+      "equivalencies": [],
+      "versionKeyProposal": "nb-cs-phd-advanced:2027sp:cs8604:r1",
+      "prerequisites": null,
+      "corequisites": null,
+      "historicalEquivalency": null
+    },
+    {
+      "physicalIdProposal": "CS8605",
+      "titleProposal": "Advanced Data Systems Research",
+      "credits": 4,
+      "departmentProposal": 1,
+      "outcomesProposal": [
+        "Novel data-system architectures",
+        "Research benchmarks and reproducibility",
+        "Independent systems contribution"
+      ],
+      "distinctContentVerified": false,
+      "sourceApproval": null,
+      "physicalIdentityCreated": false,
+      "equivalencies": [],
+      "versionKeyProposal": "nb-cs-phd-advanced:2027sp:cs8605:r1",
+      "prerequisites": null,
+      "corequisites": null,
+      "historicalEquivalency": null
+    },
+    {
+      "physicalIdProposal": "CS8606",
+      "titleProposal": "Software Systems Research",
+      "credits": 4,
+      "departmentProposal": 1,
+      "outcomesProposal": [
+        "Advanced software research methods",
+        "Empirical or formal evaluation",
+        "Research artifact and publication critique"
+      ],
+      "distinctContentVerified": false,
+      "sourceApproval": null,
+      "physicalIdentityCreated": false,
+      "equivalencies": [],
+      "versionKeyProposal": "nb-cs-phd-advanced:2027sp:cs8606:r1",
+      "prerequisites": null,
+      "corequisites": null,
+      "historicalEquivalency": null
+    }
+  ],
+  "retainedProposedCourses": [
+    "CS8501",
+    "CS8502",
+    "CS8503",
+    "CS8901",
+    "CS8902",
+    "CS8903",
+    "CS8904",
+    "CS8905",
+    "CS8906",
+    "CS8991",
+    "CS8992",
+    "CS8993"
+  ],
+  "qualifyingProposal": {
+    "credits": 24,
+    "namedCore": "The six newly proposed advanced courses, only if this alternate grid is explicitly approved",
+    "attempts": 2,
+    "approved": false
+  },
+  "candidacyProposal": {
+    "courseworkCredits": 36,
+    "approved": false
+  },
+  "committeeProposal": {
+    "minimumMembers": 3,
+    "approved": false
+  },
+  "approvalRequired": [
+    "Genuine distinct learning outcomes and academic content",
+    "Exact identities/versions/prerequisite/corequisite graphs",
+    "Transfer and historical applicability",
+    "Doctoral milestones/governance/residency",
+    "Admission, qualified supervisors and final authorities"
+  ],
+  "originalAttemptsChanged": false,
+  "studentBindings": [],
+  "programKey": null,
+  "programVersionKeyProposal": "nb-cs-phd:2026-2027:advanced-proposal-r1",
+  "firstTermProposal": 4054,
+  "effectiveTermApproval": null
+}

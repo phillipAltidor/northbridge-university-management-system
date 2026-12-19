@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 2,
+  "departmentRecordHash": "ea471b838c4229cbde91beb7c7765365aa385d00a8de86f6b7cc37f7ff2738ee",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-ms-hcm",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MS-HCM-northbridge136-design",
+          "sha256": "a2cc70a4ccc6f6e18d6a342a19dd58c0cadb0b76f5679cb6bd5f76188302d8c1",
+          "pageHashes": {
+            "1": "a2cc70a4ccc6f6e18d6a342a19dd58c0cadb0b76f5679cb6bd5f76188302d8c1"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "1f5f95f96199f3e08bb1d16a5f9a8e2c4e5981319170c71c2d5dcbbe277162de",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-09",
+          "sha256": "58e157c9b095b20468be34d483fa1b64a1f19cb9be695cba8daac992c5653f5e",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:ms-hcm:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:ms-hcm:r1",
+    "program_Code": "NB-MS-HCM",
+    "program_Name": "Healthcare Management M.S.",
+    "award": "MS",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+    "policy_Key": "nb135:ms-hcm:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 36,
+      "required": [
+        "nb135:ms-hcm:r1:bu6510",
+        "nb135:ms-hcm:r1:bu7110",
+        "nb135:ms-hcm:r1:bu7210",
+        "nb135:ms-hcm:r1:bu7133",
+        "nb135:ms-hcm:r1:bu7134",
+        "nb135:ms-hcm:r1:bu7320",
+        "nb135:ms-hcm:r1:bu7630",
+        "nb135:ms-hcm:r1:bu7139"
+      ],
+      "electives": [
+        {
+          "id": "healthcare-management-elective",
+          "count": 1,
+          "courses": [
+            "nb135:ms-hcm:r1:bu7132",
+            "nb135:ms-hcm:r1:bu7138"
+          ]
+        }
+      ],
+      "residentCredits": 30,
+      "residentOnlyCourseKeys": [
+        "nb135:ms-hcm:r1:bu7139",
+        "nb135:ms-hcm:r1:bu7138"
+      ],
+      "milestones": [
+        "hcm-placement-approved",
+        "hcm-practicum-complete",
+        "hcm-strategy-proposal",
+        "hcm-capstone-complete"
+      ],
+      "researchRequirements": [],
+      "capstone": {
+        "courseKey": "nb135:ms-hcm:r1:bu7139",
+        "evidence": "hcm-capstone-complete"
+      },
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:ms-hcm:r1:bu6510": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7110": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7210": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7133": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7134": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7320": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7630": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7139": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7132": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        },
+        "nb135:ms-hcm:r1:bu7138": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:ms-hcm:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "hcm-placement-approved",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:ms-hcm:r1:bu7110"
+          ],
+          "evidenceRequirements": [
+            "Approved healthcare-management placement, learning agreement, qualified organizational supervisor and privacy responsibilities"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesWhenSelectedCourses": [
+            "nb135:ms-hcm:r1:bu7138"
+          ]
+        },
+        {
+          "code": "hcm-practicum-complete",
+          "dependsOn": [
+            "hcm-placement-approved"
+          ],
+          "requiredCourses": [
+            "nb135:ms-hcm:r1:bu7138"
+          ],
+          "evidenceRequirements": [
+            "120verified supervised placement hours, management analysis and supervisor evaluation"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 120,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesWhenSelectedCourses": [
+            "nb135:ms-hcm:r1:bu7138"
+          ]
+        },
+        {
+          "code": "hcm-strategy-proposal",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:ms-hcm:r1:bu6510",
+            "nb135:ms-hcm:r1:bu7110",
+            "nb135:ms-hcm:r1:bu7210",
+            "nb135:ms-hcm:r1:bu7133",
+            "nb135:ms-hcm:r1:bu7134",
+            "nb135:ms-hcm:r1:bu7320",
+            "nb135:ms-hcm:r1:bu7630"
+          ],
+          "evidenceRequirements": [
+            "Approved organizational problem, evidence access, ethics/privacy review and resident capstone supervisor"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "hcm-capstone-complete",
+          "dependsOn": [
+            "hcm-strategy-proposal"
+          ],
+          "requiredCourses": [
+            "nb135:ms-hcm:r1:bu7139"
+          ],
+          "evidenceRequirements": [
+            "Defended strategic plan, financial/operational analysis, implementation metrics and independent Faculty recommendation"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:ms-hcm:r1:bu6510",
+          "nb135:ms-hcm:r1:bu7110",
+          "nb135:ms-hcm:r1:bu7210"
+        ],
+        [
+          "nb135:ms-hcm:r1:bu7133",
+          "nb135:ms-hcm:r1:bu7134",
+          "nb135:ms-hcm:r1:bu7320"
+        ],
+        [
+          "nb135:ms-hcm:r1:bu7630",
+          "nb135:ms-hcm:r1:bu7138"
+        ],
+        [
+          "nb135:ms-hcm:r1:bu7139"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "reviewed-application",
+            "description": "Accredited bachelor degree, complete transcripts, statement of purpose, two recommendations including one academic recommendation, verified identity and a person-specific authorized admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "management-quantitative-readiness",
+            "description": "Reviewed bachelor preparation in quantitative reasoning, written communication and organizational analysis. The graduate Financial Accounting course supplies the curricular accounting foundation; no invented undergraduate/graduate equivalency.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed",
+            "noAutomaticEquivalency": true
+          }
+        ],
+        "testRequirements": [],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G09 review-based probation/dismissal triggers; no automatic dismissal, enrollment deletion or degree award.",
+        "residencyExplanation": "At least 30 degree credits resident; capstone, thesis and clinical work must be resident. Maximum six individually approved transfer credits under G06.",
+        "programOverrides": []
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MS-HCM",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 2,
+    "name": "Healthcare Management M.S.",
+    "sourceId": "nb135:ms-hcm:r1:northbridge-design",
+    "sourceHash": "014b9164b0afd5ee17dc78f5b6bb0e03f0b048f2f19b7d293a029c4848b3b408"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU6510",
+        "dept_ID": 2,
+        "course_Name": "Financial Accounting",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU6510. Develops graduate financial-accounting analysis for healthcare managers, including statements, organizational performance, and limitations of financial evidence. Students analyze a healthcare organization case.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu6510",
+        "relational_Course_ID": "BU6510",
+        "course_Code": "BU6510",
+        "title": "Financial Accounting",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7110",
+        "dept_ID": 2,
+        "course_Name": "Organizational Behavior and Leadership",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7110. Examines organizational behavior, leadership, teams, and change in healthcare settings. Students develop evidence-informed management analyses and interventions.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7110",
+        "relational_Course_ID": "BU7110",
+        "course_Code": "BU7110",
+        "title": "Organizational Behavior and Leadership",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7210",
+        "dept_ID": 2,
+        "course_Name": "Statistics for Financial Analysis and Planning",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7210. Develops statistical methods for financial analysis, planning, and managerial decisions. Students evaluate quantitative evidence and communicate uncertainty.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7210",
+        "relational_Course_ID": "BU7210",
+        "course_Code": "BU7210",
+        "title": "Statistics for Financial Analysis and Planning",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7133",
+        "dept_ID": 2,
+        "course_Name": "Healthcare Financial Analysis and Decision Making",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7133. Examines healthcare financing, financial performance, budgeting, and investment decisions. Students prepare a documented healthcare financial analysis.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7133",
+        "relational_Course_ID": "BU7133",
+        "course_Code": "BU7133",
+        "title": "Healthcare Financial Analysis and Decision Making",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu6510",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7210",
+              "minimumPoints": 2.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7134",
+        "dept_ID": 2,
+        "course_Name": "Healthcare Operations Management",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7134. Studies healthcare operations, process improvement, capacity, quality, and resource allocation. Students evaluate operational data and propose feasible improvements.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7134",
+        "relational_Course_ID": "BU7134",
+        "course_Code": "BU7134",
+        "title": "Healthcare Operations Management",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-hcm:r1:bu7210",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7320",
+        "dept_ID": 2,
+        "course_Name": "Marketing Strategies and Information Technology",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7320. Examines healthcare marketing strategy, service design, information systems, and responsible use of organizational data. Students develop an evidence-based strategic proposal.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7320",
+        "relational_Course_ID": "BU7320",
+        "course_Code": "BU7320",
+        "title": "Marketing Strategies and Information Technology",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-hcm:r1:bu7110",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7630",
+        "dept_ID": 2,
+        "course_Name": "Legal and Ethical Foundation of Healthcare",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7630. Studies legal and ethical responsibilities in healthcare management, including governance, privacy, equity, and patient interests. Students defend decisions through structured case analysis.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7630",
+        "relational_Course_ID": "BU7630",
+        "course_Code": "BU7630",
+        "title": "Legal and Ethical Foundation of Healthcare",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-hcm:r1:bu7110",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7139",
+        "dept_ID": 2,
+        "course_Name": "Strategic Healthcare Management",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7139. Integrates healthcare finance, operations, leadership, law, and evidence in a supervised strategic-management capstone. Students defend a feasible organizational strategy and implementation plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7139",
+        "relational_Course_ID": "BU7139",
+        "course_Code": "BU7139",
+        "title": "Strategic Healthcare Management",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu6510",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7110",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7210",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7133",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7134",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7320",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7630",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "hcm-strategy-proposal"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7132",
+        "dept_ID": 2,
+        "course_Name": "Strategic Human Resource Management in Healthcare",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7132. Examines strategic workforce planning, labor relations, professional development, and organizational performance in healthcare. Students prepare a justified human-resource strategy.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7132",
+        "relational_Course_ID": "BU7132",
+        "course_Code": "BU7132",
+        "title": "Strategic Human Resource Management in Healthcare",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-hcm:r1:bu7110",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "BU7138",
+        "dept_ID": 2,
+        "course_Name": "Healthcare Management Practicum",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed BU7138. Provides an approved supervised healthcare-management practicum with defined organizational learning outcomes. Students document placement hours, a management analysis, and supervisor evaluation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-hcm:r1:bu7138",
+        "relational_Course_ID": "BU7138",
+        "course_Code": "BU7138",
+        "title": "Healthcare Management Practicum",
+        "credits": 4,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-hcm:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-hcm:r1:bu7110",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "hcm-placement-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    }
+  ]
+}

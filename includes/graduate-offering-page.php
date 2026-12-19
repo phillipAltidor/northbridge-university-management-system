@@ -1,0 +1,21 @@
+<?php
+// Included only after normal Admin authentication by the existing Create Section page.
+require_once __DIR__.'/graduate/OfferingAuthorization.php';
+use Northbridge\Graduate\OfferingAuthorization as OfferingApproval;
+header('Cache-Control: no-store, private');$key=$_POST['graduate_packet']??$_GET['graduate_packet']??null;$error='';$r=null;$service=new SectionManagement($pdo,(int)$_SESSION['user_id']);
+$_SESSION['graduate_offering_csrf']??=bin2hex(random_bytes(32));
+try{if(!is_string($key))throw new DomainException('Select an exact reviewed graduate offering.');$r=OfferingApproval::review($pdo,$key,null,false);}catch(DomainException $e){http_response_code(422);$error=$e->getMessage();}catch(Throwable){http_response_code(503);$error='Graduate offering review is unavailable. No section was created.';}
+$can=$r&&admin_can_write($pdo,(int)$_SESSION['user_id'])&&$r['approval']['actorId']===(int)$_SESSION['user_id'];
+if($_SERVER['REQUEST_METHOD']==='POST'){
+ $csrf=$_POST['form_token']??null;$nonce=$_POST['nonce']??null;
+ if(!is_string($csrf)||!hash_equals($_SESSION['graduate_offering_csrf'],$csrf)||!is_string($nonce)||($_SESSION['graduate_offering_nonces'][$nonce]??null)!==$key){http_response_code(403);$error='This offering form expired. Refresh and review it again.';}
+ else{unset($_SESSION['graduate_offering_nonces'][$nonce]);try{if(!$can||($_POST['confirm']??null)!=='1')throw new DomainException('Named Write Admin authorization and explicit confirmation are required.');$version=$_POST['record_version']??null;if(!is_string($version)||!preg_match('/^[a-f0-9]{64}$/D',$version))throw new DomainException('Review a fresh offering before creating.');$id=$service->createGraduate($key,$version);$_SESSION['section_management_notice']='Approved Northbridge graduate section created. Student admission, registration, grading and graduation permissions remain separate.';header('Location: '.app_url('admin/edit-section.php').'?crn='.$id,true,303);exit;}catch(DomainException $e){http_response_code(422);$error=$e->getMessage();}catch(Throwable){http_response_code(503);$error='The offering could not be created. No changes committed.';}}
+}
+page_start('Review Graduate Course Offering','Admin','admin/create-section.php');if($error)echo '<p role="alert">'.e($error).'</p>';
+if($r){$p=$r['packet'];$nonce=bin2hex(random_bytes(24));$_SESSION['graduate_offering_nonces'][$nonce]=$key;while(count($_SESSION['graduate_offering_nonces'])>10)array_shift($_SESSION['graduate_offering_nonces']);?>
+<p role="note">This authority creates only the exact Northbridge graduate section. It does not approve Student registration, grading, research supervision or graduation.</p>
+<?php if($r['approval']['synthetic']):?><p role="status">Disposable synthetic acceptance scenario. This is not a real university offering.</p><?php endif;?>
+<dl><dt>Course</dt><dd><?=e($p['courseId'].' · '.$r['course']['title'].' · '.$p['credits'].' credits')?></dd><dt>Immutable course version</dt><dd><?=e($p['courseKey'])?></dd><dt>Semester</dt><dd><?=e($p['semesterName'].' · ID '.$p['semesterId'])?></dd><dt>Section / CRN</dt><dd><?=e($p['sectionNo'].' / '.$p['CRN'])?></dd><dt>Qualified Faculty</dt><dd><?=e($p['facultyId'])?></dd><dt>Room</dt><dd><?=e($r['room']['Bldg_Name'].' / '.$r['room']['room_Number'].' · '.$p['roomId'])?></dd><dt>Capacity</dt><dd><?=e($p['capacity'])?></dd></dl>
+<ul><?php foreach($p['meetings']as$m):?><li><?=e($m['day_Of_Week'].' '.$m['start_Time'].'–'.$m['end_Time'].' · '.$m['start_Date'].'–'.$m['end_Date'])?></li><?php endforeach;?></ul>
+<?php if(!$can):?><p role="status">Inspection only. Only the named Write Admin may execute this approved packet.</p><?php else:?><form method="post" data-graduate-offering><input type="hidden" name="graduate_packet" value="<?=e($key)?>"><input type="hidden" name="form_token" value="<?=e($_SESSION['graduate_offering_csrf'])?>"><input type="hidden" name="nonce" value="<?=e($nonce)?>"><input type="hidden" name="record_version" value="<?=e($r['version'])?>"><label><input type="checkbox" name="confirm" value="1" required> I confirm this exact approved graduate offering.</label><button type="submit">Create Approved Graduate Section</button></form><?php endif;?>
+<?php }page_end();

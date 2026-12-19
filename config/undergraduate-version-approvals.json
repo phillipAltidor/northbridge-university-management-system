@@ -1,0 +1,11 @@
+{
+  "baselinePackage": "c1a4c52b44c9809049d0a0d760c62a6c1893ba90b9f762a23e7ba0b811100819",
+  "packages": {
+    "c1a4c52b44c9809049d0a0d760c62a6c1893ba90b9f762a23e7ba0b811100819": {
+      "scope": "accepted77-baseline-snapshot",
+      "classroomProjectionHash": "ae9619a2fd8d052cf32a33032942d985a6f5ca37841c958992dc8933bc08b40f",
+      "approved": true
+    }
+  },
+  "bindings": {}
+}

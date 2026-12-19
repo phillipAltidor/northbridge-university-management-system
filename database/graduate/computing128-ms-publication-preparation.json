@@ -1,0 +1,487 @@
+{
+    "version": 1,
+    "kind": "graduate-publication-preparation-only",
+    "executable": false,
+    "publicationAuthorized": false,
+    "planHash": "d5fbd151ca831c0978b6a24df94f685070361298dfd8e2b5258a5c9e39f46569",
+    "payloadHash": "ab1c0c28fa31e9a697305b6fb40534338d11f3a6971afb8577e1e4d1ae5afae5",
+    "draftPayload": {
+        "version": 1,
+        "kind": "graduate-program-metadata-publication",
+        "database": null,
+        "academicActivationAllowed": false,
+        "studentAssignments": [],
+        "admissions": [],
+        "sections": [],
+        "legacyEquivalencies": [],
+        "departmentId": 1,
+        "departmentRecordHash": "7aeaef2578d0674fcccadd642a972fd45d614fe16e85cfa5434eef5d44d7e020",
+        "parentIdentity": {
+            "code": "NB-MS-CS",
+            "degree": "Masters",
+            "track": "general",
+            "department": 1,
+            "name": "Computer Science, M.S.",
+            "sourceId": null
+        },
+        "source": {
+            "source_ID": "nb-cs-ms-project-source-r1",
+            "authority": "northbridge",
+            "source_URL": "owner-project-approval-pending",
+            "edition": "Northbridge project; not Old Westbury edition certification",
+            "review_Status": null,
+            "evidence_JSON": {
+                "academicActivationAllowed": false,
+                "sourceSnapshots": [],
+                "ownerPublicationApproval": null
+            }
+        },
+        "policy": {
+            "policy_Key": "nb-cs-ms:2026-2027:project-policy-r1",
+            "degree_Level": "Masters",
+            "review_Status": null,
+            "source_ID": "nb-cs-ms-project-source-r1",
+            "policy_JSON": {
+                "degreeLevel": "Masters",
+                "repeatGpa": "latest",
+                "repeatCredit": "latest",
+                "transferInGpa": false,
+                "minimumGpa": 3.0,
+                "minimumCoursePoints": 2.0,
+                "grades": {
+                    "A": {
+                        "points": 4.0,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "A-": {
+                        "points": 3.7,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "B+": {
+                        "points": 3.3,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "B": {
+                        "points": 3.0,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "B-": {
+                        "points": 2.7,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "C+": {
+                        "points": 2.3,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "C": {
+                        "points": 2.0,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "F": {
+                        "points": 0.0,
+                        "earned": false,
+                        "attempted": true
+                    },
+                    "CR": {
+                        "points": null,
+                        "earned": true,
+                        "attempted": true
+                    },
+                    "NC": {
+                        "points": null,
+                        "earned": false,
+                        "attempted": true
+                    },
+                    "I": {
+                        "points": null,
+                        "earned": false,
+                        "attempted": true
+                    },
+                    "W": {
+                        "points": null,
+                        "earned": false,
+                        "attempted": false
+                    },
+                    "TC": {
+                        "points": null,
+                        "earned": true,
+                        "attempted": false
+                    },
+                    "NR": {
+                        "points": null,
+                        "earned": false,
+                        "attempted": false
+                    }
+                }
+            }
+        },
+        "program": {
+            "program_Key": "nb-cs-ms:2026-2027:project-r1",
+            "program_Code": "NB-MS-CS",
+            "program_Name": "Computer Science, M.S.",
+            "award": "MS",
+            "degree_Level": "Masters",
+            "catalog_Version": "2026-2027:Northbridge-project-r1",
+            "track": "general",
+            "review_Status": null,
+            "source_ID": "nb-cs-ms-project-source-r1",
+            "policy_Key": "nb-cs-ms:2026-2027:project-policy-r1",
+            "requirements_JSON": {
+                "credits": 32,
+                "required": [
+                    "nb-cs-ms:2027sp:cs1501:r1",
+                    "nb-cs-ms:2027sp:cs1502:r1",
+                    "nb-cs-ms:2027sp:cs1505:r1",
+                    "nb-cs-ms:2027sp:cs1506:r1",
+                    "nb-cs-ms:2027sp:cs6901:r1",
+                    "nb-cs-ms:2027sp:cs6902:r1"
+                ],
+                "electives": [
+                    {
+                        "count": 2,
+                        "courses": [
+                            "nb-cs-ms:2027sp:cs1503:r1",
+                            "nb-cs-ms:2027sp:cs1504:r1",
+                            "nb-cs-ms:2027sp:math3503:r1",
+                            "nb-cs-ms:2027sp:math3506:r1"
+                        ]
+                    }
+                ],
+                "residentCredits": 26,
+                "residentOnlyCourseKeys": [
+                    "nb-cs-ms:2027sp:cs6901:r1",
+                    "nb-cs-ms:2027sp:cs6902:r1"
+                ],
+                "capstone": {
+                    "courseKey": "nb-cs-ms:2027sp:cs6902:r1",
+                    "evidence": "ms-project-ii"
+                },
+                "milestones": [
+                    "ms-project-i",
+                    "ms-project-ii"
+                ],
+                "clearances": [
+                    "graduation"
+                ],
+                "firstTerm": 4054,
+                "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+                "academicActivationAllowed": false
+            }
+        },
+        "courses": [
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "CS1501",
+                    "dept_ID": 1,
+                    "course_Name": "Advanced Algorithms",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of advanced algorithms, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs1501:r1",
+                    "relational_Course_ID": "CS1501",
+                    "course_Code": "CS1501",
+                    "title": "Advanced Algorithms",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Required",
+                "approvedPhysicalHash": "0a388a41e9cfcca10f6e3a31aa6580a105a9ffa5e5c168b205eec452721b6205",
+                "approvedPhysicalDepartment": 1
+            },
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "CS1502",
+                    "dept_ID": 1,
+                    "course_Name": "Distributed Systems",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of distributed systems, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs1502:r1",
+                    "relational_Course_ID": "CS1502",
+                    "course_Code": "CS1502",
+                    "title": "Distributed Systems",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Required",
+                "approvedPhysicalHash": "8b903dba4dd26a750042a5348fa7fdd217be7bc97f8c11c3f8c5703292407e4d",
+                "approvedPhysicalDepartment": 1
+            },
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "CS1503",
+                    "dept_ID": 1,
+                    "course_Name": "Machine Learning",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of machine learning, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs1503:r1",
+                    "relational_Course_ID": "CS1503",
+                    "course_Code": "CS1503",
+                    "title": "Machine Learning",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Elective",
+                "approvedPhysicalHash": "a8df47281dcde605d640f303407f5c699d74f53c32a36f88ca44b040292c23c7",
+                "approvedPhysicalDepartment": 1
+            },
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "CS1504",
+                    "dept_ID": 1,
+                    "course_Name": "Advanced Cybersecurity",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of advanced cybersecurity, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs1504:r1",
+                    "relational_Course_ID": "CS1504",
+                    "course_Code": "CS1504",
+                    "title": "Advanced Cybersecurity",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Elective",
+                "approvedPhysicalHash": "571e6dd888c29748bf39d5dd6a09fd4c757014f63ee53a1d01d770a8dc4298c6",
+                "approvedPhysicalDepartment": 1
+            },
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "CS1505",
+                    "dept_ID": 1,
+                    "course_Name": "Advanced Database Research",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of advanced database research, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs1505:r1",
+                    "relational_Course_ID": "CS1505",
+                    "course_Code": "CS1505",
+                    "title": "Advanced Database Research",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Required",
+                "approvedPhysicalHash": "174fd17dbb21c8603a1ca1af927972723b4976cbfca8d48e956cd4c7400a1ed2",
+                "approvedPhysicalDepartment": 1
+            },
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "CS1506",
+                    "dept_ID": 1,
+                    "course_Name": "Software Architecture",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of software architecture, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs1506:r1",
+                    "relational_Course_ID": "CS1506",
+                    "course_Code": "CS1506",
+                    "title": "Software Architecture",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Required",
+                "approvedPhysicalHash": "8e9658ec0e2447f42ee37b2b9a75ecc897a3976841c47367265f6dd4712c47c3",
+                "approvedPhysicalDepartment": 1
+            },
+            {
+                "physicalAction": "create-new",
+                "physical": {
+                    "course_ID": "CS6901",
+                    "dept_ID": 1,
+                    "course_Name": "Computer Science Project I",
+                    "course_Credits": 4,
+                    "course_DSC": "PROPOSED supervised Computer Science project; scope, assessment and authority require owner approval.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs6901:r1",
+                    "relational_Course_ID": "CS6901",
+                    "course_Code": "CS6901",
+                    "title": "Computer Science Project I",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Required"
+            },
+            {
+                "physicalAction": "create-new",
+                "physical": {
+                    "course_ID": "CS6902",
+                    "dept_ID": 1,
+                    "course_Name": "Computer Science Project II",
+                    "course_Credits": 4,
+                    "course_DSC": "PROPOSED supervised Computer Science project; scope, assessment and authority require owner approval.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:cs6902:r1",
+                    "relational_Course_ID": "CS6902",
+                    "course_Code": "CS6902",
+                    "title": "Computer Science Project II",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Required"
+            },
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "MATH3503",
+                    "dept_ID": 3,
+                    "course_Name": "Advanced Statistical Methods",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of advanced statistical methods, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:math3503:r1",
+                    "relational_Course_ID": "MATH3503",
+                    "course_Code": "MATH3503",
+                    "title": "Advanced Statistical Methods",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Elective",
+                "approvedPhysicalHash": "f568e15bb3520299dbf94c0830413439bd6d80f3252007d8e9342fe65a47c590",
+                "approvedPhysicalDepartment": 3
+            },
+            {
+                "physicalAction": "reference-existing",
+                "physical": {
+                    "course_ID": "MATH3506",
+                    "dept_ID": 3,
+                    "course_Name": "Numerical Analysis",
+                    "course_Credits": 4,
+                    "course_DSC": "Study of numerical analysis, including advanced concepts, practical applications, and analysis of relevant problems.",
+                    "course_Type": "Graduate"
+                },
+                "version": {
+                    "course_Key": "nb-cs-ms:2027sp:math3506:r1",
+                    "relational_Course_ID": "MATH3506",
+                    "course_Code": "MATH3506",
+                    "title": "Numerical Analysis",
+                    "credits": 4,
+                    "degree_Level": "Masters",
+                    "catalog_Version": "2026-2027:Northbridge-project-r1",
+                    "first_Term": 4054,
+                    "last_Term": null,
+                    "review_Status": null,
+                    "source_ID": "nb-cs-ms-project-source-r1",
+                    "prerequisites_JSON": null,
+                    "corequisites_JSON": null
+                },
+                "category": "Elective",
+                "approvedPhysicalHash": "6eccb3641340c65f7f94a9ac760a5d2e0641521228577683a472b77b21a139c9",
+                "approvedPhysicalDepartment": 3
+            }
+        ]
+    },
+    "approval": null,
+    "identityPacket": null,
+    "mappingPacket": null,
+    "targetApproval": null,
+    "gates": [
+        "Exact owner metadata publication and target approval",
+        "Reviewed project source artifact\/hash and source snapshots",
+        "Exact identity and immutable version\/mapping approvals",
+        "Explicit authorization to preserve all eight existing physical definitions and Math department3",
+        "Project descriptions, version\/effective-term and unknown-graph metadata-only scope approval"
+    ],
+    "activationGates": [
+        "Complete ten prerequisite\/corequisite graphs",
+        "Person-specific admission\/binding",
+        "Offerings, dated meetings and appointments",
+        "Reviewed project supervision\/department\/proposal evidence",
+        "Graduate grading authority and windows",
+        "Registrar completion and final clearance"
+    ],
+    "recordsChanged": 0
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "status": "owner-approved-isolated-creation",
+  "authority": "Northbridge project owner",
+  "ownerRequestSHA256": "70bb336ed4ea80292fea8c92d455949f73ceb20c846549ef959412b4b3e89666",
+  "sourceKind": "Recorded owner chat approval; plain-text transcription retained privately",
+  "departmentId": 11,
+  "idConditionalOnFreshAvailability": true,
+  "values": {
+    "dept_Name": "Accounting, Taxation & Business Law",
+    "office_ID": "AD316",
+    "Email": "atbl@northbridge.edu",
+    "Phone_No": "516-555-0111",
+    "chair_ID": 200057,
+    "dept_Manager": "Jordan Bennett"
+  },
+  "sharedManagerApproved": true,
+  "phoneIsFictionalProjectContact": true,
+  "chairOnlyNoAppointmentChange": true,
+  "academicActivationAuthorized": false,
+  "programIdentityAndCourses": "Prepare exact implementation packet after department creation; no publication in this milestone"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "revision": "NB-final-grade-entry-2026-11-24",
+  "authority": "northbridge-project-owner-decision",
+  "source": "Owner grading policy clarification, November 24, 2026",
+  "externalCatalogCertification": false,
+  "approved": true,
+  "levels": ["Undergraduate", "Masters", "PhD"],
+  "firstEntryOnly": true,
+  "requiresAssignedFaculty": true,
+  "requiresCurrentEnrollment": true,
+  "dateRestriction": "none",
+  "immediateTranscriptRelease": true,
+  "academicCompletion": "separate-approved-semester-completion",
+  "corrections": "existing-authorized-admin-correction-contract",
+  "specialGrades": false,
+  "milestoneOrDegreeAuthority": false
+}

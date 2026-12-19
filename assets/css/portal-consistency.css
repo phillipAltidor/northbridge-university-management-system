@@ -1,0 +1,32 @@
+/* Consistent presentation across authenticated portals; no content or action changes. */
+.portal-ui .content { --nb-card-radius:10px; }
+.portal-ui .content :is(.portal-filters,.portal-edit-form,.records-panel,.records-identity,.registration-summary,.program-panel,.department-card,.faculty-panel) { border-radius:var(--nb-card-radius); box-shadow:none; }
+.portal-ui .content form > fieldset:not(.portal-edit-form):not(:where(.department-page fieldset,.course-management-page fieldset,.update-user-page fieldset)) { min-width:0; margin:0 0 24px; padding:24px; border:1px solid var(--nb-border); border-radius:var(--nb-card-radius); background:var(--nb-surface); }
+.portal-ui .content fieldset.portal-edit-form { min-width:0; }
+.portal-ui .content .portal-edit-form > :where(ul,ol,table,details,section,aside,dl) { grid-column:1 / -1; }
+.portal-ui .content .portal-edit-form textarea { height:160px; min-height:120px; max-height:480px; resize:vertical; }
+.portal-ui .content fieldset.portal-edit-form > legend { padding:0 8px; color:var(--nb-navy); font-size:18px; font-weight:700; }
+.portal-ui .content fieldset > legend { max-width:100%; overflow-wrap:anywhere; }
+.portal-ui .content form :where(p:has(>label[for])) { display:grid; gap:8px; margin:16px 0; min-width:0; }
+.portal-ui .content form :where(label[for]) { display:block; }
+.portal-ui .content form :where(p>input:not([type=hidden]):not([type=checkbox]):not([type=radio]),p>select,p>textarea,.portal-field>input:not([type=hidden]):not([type=checkbox]):not([type=radio]),.portal-field>select,.portal-field>textarea) { width:100%; min-width:0; box-sizing:border-box; }
+.portal-ui .content select { height:44px; }
+.portal-ui .content select[multiple],.portal-ui .content select[size]:not([size="1"]) { height:auto; min-height:100px; }
+.portal-ui .content fieldset:disabled :is(input:not([type=hidden]),select,textarea) { background:#f2f4f7; color:#657184; }
+.portal-ui .content :is(.portal-filters,.portal-edit-form) { gap:20px; }
+.portal-ui .content .portal-field { min-width:0; }
+.portal-ui .content :is(.portal-edit-form,.portal-filters) button { min-height:44px; border-radius:6px; }
+.portal-ui .content table { border-color:var(--nb-border); }
+.portal-ui .content thead th { background:#e8ebef; color:var(--nb-navy); font-weight:700; vertical-align:middle; }
+.portal-ui .content :is(th,td) { border-color:#dce1e8; line-height:1.5; }
+.portal-ui .content tbody td { vertical-align:top; }
+.portal-ui .content caption { color:var(--nb-navy); font-weight:600; }
+.portal-ui .content :is(.portal-table-scroll,.table-scroll,.table-wrap) { max-width:100%; }
+.portal-ui .content :is([role=alert],.portal-error):not(:where(dialog *)) { border-radius:6px; }
+.portal-ui .content :is(input,select,textarea,button) { scroll-margin-block:24px; }
+.portal-ui .content [hidden] { display:none!important; }
+@media(max-width:700px) {
+ .portal-ui .content .portal-edit-form { grid-template-columns:minmax(0,1fr); }
+ .portal-ui .content :is(.portal-filters,.portal-edit-form) { padding:18px; gap:16px; }
+ .portal-ui .content form > fieldset:not(.portal-edit-form):not(:where(.department-page fieldset,.course-management-page fieldset,.update-user-page fieldset)) { padding:18px; }
+}

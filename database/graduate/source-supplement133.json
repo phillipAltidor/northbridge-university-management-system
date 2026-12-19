@@ -1,0 +1,2911 @@
+{
+  "version": 1,
+  "kind": "graduate-source-supplement133",
+  "curriculumAdoptionApproved": false,
+  "metadataPublicationAuthorized": false,
+  "operationallyApproved": false,
+  "education": {
+    "version": 1,
+    "kind": "graduate133-education-official-current-source-addendum",
+    "retrievedDate": "2026-11-22",
+    "scope": "nine selected standalone Education programmes; no certificates or combined degree creation",
+    "sourceAuthority": "Current official www programme/admissions pages are supporting facts, NOT automatically2026\u20132027-edition curricula. Catalogue links retain catoid20 but content not obtained.",
+    "catalogueEditionBridge": {
+      "source": {
+        "id": "additional-05",
+        "url": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+        "retrievedAt": "2026-11-22T07:11:28.355599+00:00",
+        "status": 200,
+        "sha256": "5d48468328f21bb02df200be50605f7dfc4e567a6c2f5e32d4705f55113ffefd",
+        "bytes": 52355,
+        "sourceType": "current official webpage, edition not printed",
+        "edition": null,
+        "section": "2026\u20132027 Graduate Catalog link"
+      },
+      "catalogueEditionLabel": "2026\u20132027 Graduate Catalog",
+      "editionContentRetrieved": false,
+      "catoid": "20",
+      "programmeEditionApplicabilityStillUnverified": true
+    },
+    "programs": [
+      {
+        "programCode": "NB-MAT-BIO",
+        "name": "Adolescence Education: Biology (7\u201312), M.A.T.",
+        "degreeLevel": "Masters",
+        "award": "MAT",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-01",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-biology-7-12-mat",
+            "retrievedAt": "2026-11-22T07:08:24.177559+00:00",
+            "status": 200,
+            "sha256": "37026fa8a57112c3a9ef5e9292052558fea02c9d30befa100e4a81d5d8c9d3f3",
+            "bytes": 53816,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "support-01",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-biology-7-12-mat/admissions-requirements",
+            "retrievedAt": "2026-11-22T07:13:54.520180+00:00",
+            "status": 200,
+            "sha256": "d37b3a5f777f36013bf2d84ffa554a0fdb087242d0436891117064b191d150c2",
+            "bytes": 48423,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Admissions Requirements"
+          },
+          {
+            "id": "education-10",
+            "url": "https://www.oldwestbury.edu/catalog/adolescence-education-biology-mat",
+            "retrievedAt": "2026-11-22T07:08:24.545327+00:00",
+            "status": 301,
+            "sha256": "062a22098e2c3e1b2221a918be85cdb0fc4876b0d6f58b0c940cacc43583c8be",
+            "bytes": 542,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "HTTP301 catalog alias redirect"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": 42,
+          "institutionalDepartmentName": "Adolescence Education",
+          "jointAcademicUnit": "Biological Sciences"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": "20",
+          "poid": "1843",
+          "officialLinkedURL": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1843",
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "support-01",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "BA or BS in Biology",
+            "contentPreparation": [
+              "at least one course in each source-labelled cellular, organic and population biology area"
+            ],
+            "recommendedNotMandatory": [
+              "two-year chemistry sequence"
+            ],
+            "undergraduateCumulativeMinimumGPA": 3,
+            "undergraduateMajorMinimumGPA": 3,
+            "GRE": "not required",
+            "recommendations": {
+              "count": 2,
+              "academicMinimum": 1
+            },
+            "essay": true
+          }
+        },
+        "conflicts": [],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals"
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Adolescence Education: Biology, M.A.T.",
+        "accepted132ProposalVersion": "nb-mat-bio:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MAT-CHEM",
+        "name": "Adolescence Education: Chemistry (7\u201312), M.A.T.",
+        "degreeLevel": "Masters",
+        "award": "MAT",
+        "selectedStandalone": true,
+        "currentPageVerified": false,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-02",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-chemistry-7-12-mat",
+            "retrievedAt": "2026-11-22T07:08:24.177873+00:00",
+            "status": 404,
+            "sha256": "631286470fcfa2bc439a93d884b39082faf4dacf2546e08125c98d996c3faa4f",
+            "bytes": 19491,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "additional-08",
+            "url": "https://www.oldwestbury.edu/school-education",
+            "retrievedAt": "2026-11-22T07:11:28.534758+00:00",
+            "status": 200,
+            "sha256": "d470c3316b430b30dd1cefd5b6f09ce061515122994329e74f57cd61126c9e6e",
+            "bytes": 74155,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Graduate Degrees"
+          },
+          {
+            "id": "additional-09",
+            "url": "https://www.oldwestbury.edu/school-education/adolescence-education",
+            "retrievedAt": "2026-11-22T07:11:28.621884+00:00",
+            "status": 200,
+            "sha256": "afd619e967e6b3ce4acbcbc63f843b363b30072917f8fede7ac0ad5bb9d2c0b8",
+            "bytes": 59372,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Graduate Offerings"
+          },
+          {
+            "id": "curriculum-search-07",
+            "url": "https://www.oldwestbury.edu/school-education/school-education-graduate-programs",
+            "retrievedAt": "2026-11-22T07:12:42.136127+00:00",
+            "status": 200,
+            "sha256": "a65b4b4d6a2ed989ba88b4b48f6c550e197029189ef946ffc8d1c48581af160f",
+            "bytes": 63431,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Master of Arts in Teaching"
+          },
+          {
+            "id": "additional-10",
+            "url": "https://www.oldwestbury.edu/school-education/office-field-experience-and-certification",
+            "retrievedAt": "2026-11-22T07:11:28.688809+00:00",
+            "status": 200,
+            "sha256": "5177493d306e54ff810ee40e52fb168b7c58b8e20e07f5ae43369ba6c1b1f13e",
+            "bytes": 79151,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Graduate MAT certification table"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": null,
+          "institutionalDepartmentName": null,
+          "jointAcademicUnit": null,
+          "legacyCertificationProgrammeCode": "32468"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": null,
+          "poid": null,
+          "officialLinkedURL": null,
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": null,
+        "conflicts": [
+          "The proposed current standalone programme URL returns404. The current official School/Adolescence/Admissions offering lists show five MAT subjects and omit Chemistry; the current certification table still lists standalone Chemistry MAT program code32468. This is unresolved availability/edition evidence, not proof of closure or permission to substitute a combined BA/MAT."
+        ],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals",
+          "Standalone Chemistry MAT exact 2026\u20132027 catalogue programme entry and current-offering confirmation"
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Adolescence Education: Chemistry, M.A.T.",
+        "accepted132ProposalVersion": "nb-mat-chem:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MAT-ELA",
+        "name": "Adolescence Education: English Language Arts (7\u201312), M.A.T.",
+        "degreeLevel": "Masters",
+        "award": "MAT",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-03",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-english-language-arts-7-12-mat",
+            "retrievedAt": "2026-11-22T07:08:24.177964+00:00",
+            "status": 200,
+            "sha256": "a7d397da42d092330882d5b01e3a2ce27a84733db4f89215be82baa2468f66f0",
+            "bytes": 54298,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "support-02",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-english-language-arts-7-12-mat/admissions-requirements",
+            "retrievedAt": "2026-11-22T07:13:54.520498+00:00",
+            "status": 200,
+            "sha256": "3ac250d715dc0bb92538aa94655fa8223089434da2a5f393723820863b92cda9",
+            "bytes": 48777,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Admissions Requirements"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": 42,
+          "institutionalDepartmentName": "Adolescence Education",
+          "jointAcademicUnit": "English"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": null,
+          "poid": null,
+          "officialLinkedURL": null,
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "support-02",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "BA/BS English or English Language and Literature, or another BA/BS with at least30 credits in those subjects",
+            "undergraduateCumulativeMinimumGPA": 3,
+            "generalEducationEnglishCredits": 6,
+            "foreignLanguage": "6 credits or3 high-school years with gradeC or higher",
+            "GRE": "not required",
+            "recommendations": {
+              "count": 2,
+              "academicMinimum": 1
+            },
+            "essay": true
+          }
+        },
+        "conflicts": [
+          "Current official See Course Requirements anchor is href=\"#\"; it does not provide an edition-specific curriculum."
+        ],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals"
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Adolescence Education: English Language Arts, M.A.T.",
+        "accepted132ProposalVersion": "nb-mat-ela:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MAT-MATH",
+        "name": "Adolescence Education: Mathematics (7\u201312), M.A.T.",
+        "degreeLevel": "Masters",
+        "award": "MAT",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-04",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat",
+            "retrievedAt": "2026-11-22T07:08:24.178142+00:00",
+            "status": 200,
+            "sha256": "a6667bb7f0a9a99073487e220601d38cc4a1fa4d7362cc5753adeef04fe17c89",
+            "bytes": 52421,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "support-03",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat/admissions-requirements",
+            "retrievedAt": "2026-11-22T07:13:54.520595+00:00",
+            "status": 200,
+            "sha256": "40c12fbad57fd61832b986bc9e84757b461e7a3b3f7c7f9ec14280c85149e84f",
+            "bytes": 47714,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Admissions Requirements"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": null,
+          "institutionalDepartmentName": "Adolescence Education",
+          "jointAcademicUnit": "Mathematics, Computer and Information Sciences"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": null,
+          "poid": null,
+          "officialLinkedURL": null,
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "support-03",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "BA/BS Mathematics, or BA/BS with at least30 mathematics credits",
+            "requiredPriorSubjects": [
+              "Calculus I",
+              "Calculus II",
+              "Calculus III",
+              "Linear Algebra",
+              "Logic or Discrete Mathematics"
+            ],
+            "deficiencies": "Institution informs candidates of courses required before degree-candidate admission",
+            "undergraduateCumulativeMinimumGPA": 3,
+            "generalEducationEnglishCredits": 6,
+            "foreignLanguage": "6 credits or3 high-school years with gradeC or higher",
+            "recommendations": {
+              "count": 2,
+              "academicMinimum": 1
+            },
+            "essay": true
+          }
+        },
+        "conflicts": [
+          "Current Mathematics page states common MAT structure but omits a numerical degree total; do not copy42 from the other programmes. Current See Course Requirements anchor is href=\"#\"."
+        ],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals"
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Adolescence Education: Mathematics, M.A.T.",
+        "accepted132ProposalVersion": "nb-mat-math:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MAT-SOC",
+        "name": "Adolescence Education: Social Studies (7\u201312), M.A.T.",
+        "degreeLevel": "Masters",
+        "award": "MAT",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-05",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat",
+            "retrievedAt": "2026-11-22T07:08:24.356803+00:00",
+            "status": 200,
+            "sha256": "dea813144153e7f61138352b27bd9a0ebc74c69f7641b1475c9d847fd86d6d4c",
+            "bytes": 53989,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "support-04",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat/admissions-requirements",
+            "retrievedAt": "2026-11-22T07:13:54.520674+00:00",
+            "status": 200,
+            "sha256": "34316489062e0670d864089564b924b3f1f794faced8f6aeb8209266b7f16313",
+            "bytes": 48339,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Admissions Requirements"
+          },
+          {
+            "id": "additional-03",
+            "url": "https://www.oldwestbury.edu/catalog/adolescence-education-social-studies-mat",
+            "retrievedAt": "2026-11-22T07:11:28.280788+00:00",
+            "status": 301,
+            "sha256": "ff234170b511d1713aaca5e7fe2fc5fdf12cc25c558518c0800633af1ddc234f",
+            "bytes": 542,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "HTTP301 catalog alias redirect"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": 42,
+          "institutionalDepartmentName": "Adolescence Education",
+          "jointAcademicUnit": "History"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": "20",
+          "poid": "1853",
+          "officialLinkedURL": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1853",
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "support-04",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "BA/BS History, or BA/BS with at least30 credits in history/geography/political science/economics/anthropology/sociology",
+            "minimumGPA": null,
+            "GRE": "not required",
+            "recommendations": {
+              "count": 2,
+              "academicMinimum": 1
+            },
+            "essay": true
+          }
+        },
+        "conflicts": [],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals",
+          "The current Social Studies admission page does not state a GPA threshold; do not infer3.0 from another subject."
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Adolescence Education: Social Studies, M.A.T.",
+        "accepted132ProposalVersion": "nb-mat-soc:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MAT-SPAN",
+        "name": "Adolescence Education: Spanish (7\u201312), M.A.T.",
+        "degreeLevel": "Masters",
+        "award": "MAT",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-06",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-spanish-7-12-mat",
+            "retrievedAt": "2026-11-22T07:08:24.379753+00:00",
+            "status": 200,
+            "sha256": "4e029f8a7a3e978835a5e57f8295ee8151c4c64a96c4b6b2ef272c3ffcbcf7d3",
+            "bytes": 53816,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "support-05",
+            "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-spanish-7-12-mat/admissions-requirements",
+            "retrievedAt": "2026-11-22T07:13:54.708383+00:00",
+            "status": 200,
+            "sha256": "5bee6bd3c1332d9163aec0b61648d5840372da5c3421d36755303eba272fe5c1",
+            "bytes": 49468,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Admissions Requirements"
+          },
+          {
+            "id": "additional-04",
+            "url": "https://www.oldwestbury.edu/catalog/adolescence-education-spanish-mat",
+            "retrievedAt": "2026-11-22T07:11:28.280907+00:00",
+            "status": 301,
+            "sha256": "a3b74368ab9946198aba3848f947bf6d5bc6c4c2279c543ed18c1ee50bd137c6",
+            "bytes": 542,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "HTTP301 native catalog alias redirect"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": 42,
+          "institutionalDepartmentName": "Adolescence Education",
+          "jointAcademicUnit": "Modern Languages"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": "20",
+          "poid": "1856",
+          "officialLinkedURL": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1856",
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "support-05",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "BA Spanish or BA/BS with at least30 Spanish credits starting at intermediate level",
+            "minimumGPA": 3,
+            "alternativeContentEvidence": "Applicants fluent in Spanish but lacking required credits may present ACTFL WPT and OPI or OPIc Advanced Low",
+            "GRE": "not required",
+            "recommendations": {
+              "count": 2,
+              "academicMinimum": 1
+            },
+            "personalStatement": true,
+            "spanishInterview": true,
+            "preStudentTeaching": "WPT and OPI or OPIc Advanced Low before final-semester student teaching",
+            "conditionalGrammarPreparation": {
+              "when": "No college-level grammar course",
+              "anyOf": [
+                "ML3110",
+                "ML3362"
+              ],
+              "minimumGrade": "B",
+              "sourceTermNotes": {
+                "ML3110": "Spring",
+                "ML3362": "Fall"
+              },
+              "curriculumRole": "additional undergraduate preparation; not assumed graduate degree credit"
+            }
+          }
+        },
+        "conflicts": [
+          "Current main-page curriculum href uses malformed https://catalog/adolescence-education-spanish-mat; native official alias provides the catoid20/poid1856 redirect."
+        ],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals"
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Adolescence Education: Spanish, M.A.T.",
+        "accepted132ProposalVersion": "nb-mat-span:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MS-LIT",
+        "name": "Literacy Education, M.S.",
+        "degreeLevel": "Masters",
+        "award": "MS",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-07",
+            "url": "https://www.oldwestbury.edu/programs-courses/literacy-education-ms",
+            "retrievedAt": "2026-11-22T07:08:24.384296+00:00",
+            "status": 200,
+            "sha256": "fec1e891bb05a483dbe7e33983c98a3343d8524c856fc4cf8a5ab841def51672",
+            "bytes": 57745,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "additional-06",
+            "url": "https://www.oldwestbury.edu/programs-courses/literacy-education-ms/admissions-requirements",
+            "retrievedAt": "2026-11-22T07:11:28.470026+00:00",
+            "status": 200,
+            "sha256": "9e128655f7b59174544e57d8aeaf5910575470810fa06bc413bce83e82aa93df",
+            "bytes": 50356,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Admissions Requirements"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": 33,
+          "institutionalDepartmentName": "Childhood Education & Literacy",
+          "jointAcademicUnit": null,
+          "certificationSpan": "All Grades Birth\u2013Grade12",
+          "practicumRequired": true,
+          "usualPacing": "Two evening courses per semester; possible2.5-year completion; not a guaranteed offering schedule"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": "20",
+          "poid": "1841",
+          "officialLinkedURL": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1841&returnto=526",
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "additional-06",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "Undergraduate or graduate Education/related field",
+            "teachingCertification": "Initial/professional/permanent teaching certification; other-state certifications considered",
+            "highestDegreeMinimumGPA": 3,
+            "entryTerm": "Fall only",
+            "GRE": "not required",
+            "recommendations": {
+              "count": 2,
+              "academicMinimum": 1
+            },
+            "essay": true
+          }
+        },
+        "conflicts": [
+          "Current official programme says33 credits and All Grades Birth\u201312. Search-engine historical snippets expose prior30/39-credit tracks. Official2024AAQEP report page4 states a Fall2024 regulatory transition to Literacy(all grades). Do not transplant prior tracks into2026\u201327."
+        ],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals"
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Literacy Education, M.S.",
+        "accepted132ProposalVersion": "nb-ms-lit:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MS-SPED",
+        "name": "Special Education, M.S.",
+        "degreeLevel": "Masters",
+        "award": "MS",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-08",
+            "url": "https://www.oldwestbury.edu/programs-courses/special-education-ms",
+            "retrievedAt": "2026-11-22T07:08:24.534551+00:00",
+            "status": 200,
+            "sha256": "79a9671b38494ede76a6562ed070f64acf7b6c963cafe6dcefa0fb375c3bb6a0",
+            "bytes": 56691,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "additional-07",
+            "url": "https://www.oldwestbury.edu/programs-courses/special-education-ms/admissions-costs",
+            "retrievedAt": "2026-11-22T07:11:28.506976+00:00",
+            "status": 200,
+            "sha256": "c48abe4a321d4b34306515ac076c91f14ebac63d6d52c4ef40996776b5b84318",
+            "bytes": 49994,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Admissions Requirements"
+          },
+          {
+            "id": "additional-01",
+            "url": "https://oldwestbury.catalog.acalog.com/preview_program.php?catoid=20&poid=1839",
+            "retrievedAt": "2026-11-22T07:11:28.280276+00:00",
+            "status": 202,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Linked publisher retrieval202empty"
+          },
+          {
+            "id": "support-06",
+            "url": "https://www.oldwestbury.edu/programs-courses/ms-students-disabilities-1-6/curriculum",
+            "retrievedAt": "2026-11-22T07:13:54.714082+00:00",
+            "status": 200,
+            "sha256": "922eb77a124f965c6790a9ce853c5e0e51f484b308c532a6e7e88450fee2b492",
+            "bytes": 50295,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Separate legacy Students with Disabilities1\u20136 curriculum; excluded from adoption"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": 36,
+          "institutionalDepartmentName": "Exceptional Education & Learning",
+          "jointAcademicUnit": null,
+          "certificationSpan": "PreK\u201312",
+          "pedagogyCoreCredits": 24,
+          "specialisedResearchFieldCredits": 12,
+          "partTimeOnly": true,
+          "usualPacing": "Two courses/semester over3years; not actual term offering evidence"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": "20",
+          "poid": "1839",
+          "officialLinkedURL": "https://oldwestbury.catalog.acalog.com/preview_program.php?catoid=20&poid=1839",
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "additional-07",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "Undergraduate or graduate degree including at least30 liberal arts credits",
+            "highestDegreeMinimumGPA": 3,
+            "initialTeachingCertification": "Not required; initially certified Early Childhood/Childhood candidates may apply",
+            "entryTerm": "Fall only",
+            "applicationDeadline": "June1 on admissions page; unresolved conflict with August1 on main page",
+            "GRE": "not required",
+            "recommendations": {
+              "count": 2
+            },
+            "essay": true
+          }
+        },
+        "conflicts": [
+          "Current main page deadlineAugust1 differs from admissions/graduate-programmes pages June1.",
+          "Current programme spans PreK\u201312. The separate legacy Students with Disabilities1\u20136 curriculum is30credits and must not be substituted for this36credit programme. Official2024AAQEP report page4 documents the Fall2024 all-grades transition."
+        ],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals"
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Special Education, M.S.",
+        "accepted132ProposalVersion": "nb-ms-sped:catalogue132:proposal-r1"
+      },
+      {
+        "programCode": "NB-MS-TENL",
+        "name": "Teaching English as a New Language, M.S.",
+        "degreeLevel": "Masters",
+        "award": "MS",
+        "selectedStandalone": true,
+        "currentPageVerified": true,
+        "editionSpecificCurriculumVerified": false,
+        "curriculumSourceComplete": false,
+        "sourceRefs": [
+          {
+            "id": "education-09",
+            "url": "https://www.oldwestbury.edu/programs-courses/teaching-english-new-language-ms",
+            "retrievedAt": "2026-11-22T07:08:24.544267+00:00",
+            "status": 200,
+            "sha256": "1ff8b908a92ebc297fa5462f1dc04334caee724c5d7aa87bfcffc8a41ee46e1e",
+            "bytes": 65718,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Degree Type, Department, program description"
+          },
+          {
+            "id": "additional-08",
+            "url": "https://www.oldwestbury.edu/school-education",
+            "retrievedAt": "2026-11-22T07:11:28.534758+00:00",
+            "status": 200,
+            "sha256": "d470c3316b430b30dd1cefd5b6f09ce061515122994329e74f57cd61126c9e6e",
+            "bytes": 74155,
+            "sourceType": "current official webpage, edition not printed",
+            "edition": null,
+            "section": "Coming in Fall2027 headline"
+          }
+        ],
+        "recordedCurrentWebsiteFacts": {
+          "totalCredits": 30,
+          "institutionalDepartmentName": null,
+          "jointAcademicUnit": null,
+          "delivery": "Online evenings",
+          "partTimePacing": "18months:Fall,Spring,Summer,Fall; not dated sections",
+          "certification": "InitialENL; professional after3years teaching, subject to certification evidence"
+        },
+        "catalogueContent": {
+          "edition": null,
+          "publicationHost": null,
+          "catoid": "20",
+          "poid": "1888",
+          "officialLinkedURL": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1888",
+          "contentRetrieved": false
+        },
+        "courses": [],
+        "prerequisiteGraphs": null,
+        "corequisiteGraphs": null,
+        "currentPageAdmissions": {
+          "sourceId": "education-09",
+          "editionApplicability": null,
+          "rules": {
+            "entryDegree": "Baccalaureate or graduate Education degree",
+            "teachingCertification": "NYS teaching certification outside ENL",
+            "highestDegreeMinimumGPA": 3,
+            "entryTerm": "Fall only; entry year unresolved",
+            "recommendations": {
+              "count": 2,
+              "academicMinimum": 1
+            },
+            "essay": true,
+            "foreignLanguageRequiredCredits": null,
+            "foreignLanguageEquivalencies": {
+              "CLEPscore63": 9,
+              "APscore3": 8,
+              "APscore4or5": 12,
+              "OPIcAndWPTAdvancedLow": 12
+            },
+            "admissionDecision": "Graduate Education Admissions Committee; admitted-student transcript analysis and degree plan with selected faculty"
+          }
+        },
+        "conflicts": [
+          "Official School of Education page announces Coming in Fall2027 while current TENL programme/admissions pages describe an available30credit programme and link catoid20. Exact first-offering and2026\u201327 applicability remain unresolved.",
+          "Admissions lists foreign-language test equivalencies but omits an explicit required-language credit threshold; do not import certificate requirements."
+        ],
+        "unresolvedRules": [
+          "Exact edition-specific complete required/elective course list and individual course credits",
+          "Exact prerequisite and corequisite graphs; unknown is not no requirements",
+          "Edition-bound minimum grades, program GPA exceptions, repeats, transfer and residency rules",
+          "Source-bound practicum/student-teaching/supervision and final clearance details",
+          "Northbridge hosting, effective term, adoption and exact physical-course mapping approvals",
+          "Responsible department on the current programme page is not specified.",
+          "Exact fall entry year, first effective term and complete standalone MS(not certificate) curriculum."
+        ],
+        "metadataPublicationAuthorized": false,
+        "academicActivationAllowed": false,
+        "noStudentAssignments": true,
+        "accepted132Name": "Teaching English as a New Language, M.S.",
+        "accepted132ProposalVersion": "nb-ms-tenl:catalogue132:proposal-r1"
+      }
+    ],
+    "legacyReferenceExclusion": {
+      "source": {
+        "id": "support-06",
+        "url": "https://www.oldwestbury.edu/programs-courses/ms-students-disabilities-1-6/curriculum",
+        "retrievedAt": "2026-11-22T07:13:54.714082+00:00",
+        "status": 200,
+        "sha256": "922eb77a124f965c6790a9ce853c5e0e51f484b308c532a6e7e88450fee2b492",
+        "bytes": 50295,
+        "sourceType": "current official webpage, edition not printed",
+        "edition": null,
+        "section": null
+      },
+      "name": "Students with Disabilities1\u20136,MS",
+      "totalCredits": 30,
+      "groups": [
+        {
+          "label": "Foundations",
+          "credits": 12,
+          "courses": [
+            "SE7005",
+            "SE7008",
+            "SE7100",
+            "SE7012"
+          ]
+        },
+        {
+          "label": "Assessment/Advocacy",
+          "credits": 6,
+          "courses": [
+            "SE7014",
+            "SE7200"
+          ]
+        },
+        {
+          "label": "Electives",
+          "credits": 6,
+          "choose": 2,
+          "courses": [
+            "SE7015",
+            "SE7016",
+            "SE7017",
+            "SE7018",
+            "SE7019"
+          ]
+        },
+        {
+          "label": "Clinically-rich capstone",
+          "credits": 6,
+          "courses": [
+            "SE7300"
+          ],
+          "evidence": "thesis or research-based field project, public-panel defense"
+        }
+      ],
+      "individualCredits": "Only single-course capstone6explicit; do not divide other aggregates",
+      "selectedSpecialEducationAdoptionAllowed": false
+    },
+    "transitionReport": {
+      "source": {
+        "id": "support-07",
+        "url": "https://www.oldwestbury.edu/sites/default/files/2024-12/Part%20I%20-%20AAQEP%20Annual%20Report%202024.pdf",
+        "retrievedAt": "2026-11-22T07:13:54.721157+00:00",
+        "status": 200,
+        "sha256": "8b684a3620f15c8625f9c7b5f3772afb8a6cef369478d36a131116e5b00ec3a3",
+        "bytes": 619937,
+        "sourceType": "official2024AAQEP report PDF",
+        "edition": null,
+        "section": "2024AAQEP annual report",
+        "page": 4
+      },
+      "edition": "2024annual report, not2026\u201327catalogue",
+      "relevantPage": 4,
+      "visuallyReviewed": true,
+      "facts": [
+        "ChildhoodSpecialEducation transitions to StudentsWithDisabilities(allgrades) as ofFall2024",
+        "Literacy transitions to Literacy(allgrades) as ofFall2024"
+      ],
+      "render": "aaqep-page-4.png"
+    },
+    "sourceInventory": [
+      {
+        "id": "additional-01",
+        "url": "https://oldwestbury.catalog.acalog.com/preview_program.php?catoid=20&poid=1839",
+        "retrievedAt": "2026-11-22T07:11:28.280276+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 202,
+        "effectiveURL": "https://oldwestbury.catalog.acalog.com/preview_program.php?catoid=20&poid=1839",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "id": "additional-02",
+        "url": "https://www.oldwestbury.edu/search?page=26&query=catalog",
+        "retrievedAt": "2026-11-22T07:11:28.280600+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?page=26&query=catalog",
+        "bytes": 61451,
+        "sha256": "f9316359767ecfb63b08b1ccb49de0ce0c05378670a6878bffd50aa57e381b29"
+      },
+      {
+        "id": "additional-03",
+        "url": "https://www.oldwestbury.edu/catalog/adolescence-education-social-studies-mat",
+        "retrievedAt": "2026-11-22T07:11:28.280788+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 301,
+        "redirectLocation": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1853",
+        "bytes": 542,
+        "sha256": "ff234170b511d1713aaca5e7fe2fc5fdf12cc25c558518c0800633af1ddc234f"
+      },
+      {
+        "id": "additional-04",
+        "url": "https://www.oldwestbury.edu/catalog/adolescence-education-spanish-mat",
+        "retrievedAt": "2026-11-22T07:11:28.280907+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 301,
+        "redirectLocation": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1856",
+        "bytes": 542,
+        "sha256": "a3b74368ab9946198aba3848f947bf6d5bc6c4c2279c543ed18c1ee50bd137c6"
+      },
+      {
+        "id": "additional-05",
+        "url": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+        "retrievedAt": "2026-11-22T07:11:28.355599+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+        "bytes": 52355,
+        "sha256": "5d48468328f21bb02df200be50605f7dfc4e567a6c2f5e32d4705f55113ffefd"
+      },
+      {
+        "id": "additional-06",
+        "url": "https://www.oldwestbury.edu/programs-courses/literacy-education-ms/admissions-requirements",
+        "retrievedAt": "2026-11-22T07:11:28.470026+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/literacy-education-ms/admissions-requirements",
+        "bytes": 50356,
+        "sha256": "9e128655f7b59174544e57d8aeaf5910575470810fa06bc413bce83e82aa93df"
+      },
+      {
+        "id": "additional-07",
+        "url": "https://www.oldwestbury.edu/programs-courses/special-education-ms/admissions-costs",
+        "retrievedAt": "2026-11-22T07:11:28.506976+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/special-education-ms/admissions-costs",
+        "bytes": 49994,
+        "sha256": "c48abe4a321d4b34306515ac076c91f14ebac63d6d52c4ef40996776b5b84318"
+      },
+      {
+        "id": "additional-08",
+        "url": "https://www.oldwestbury.edu/school-education",
+        "retrievedAt": "2026-11-22T07:11:28.534758+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/school-education",
+        "bytes": 74155,
+        "sha256": "d470c3316b430b30dd1cefd5b6f09ce061515122994329e74f57cd61126c9e6e"
+      },
+      {
+        "id": "additional-09",
+        "url": "https://www.oldwestbury.edu/school-education/adolescence-education",
+        "retrievedAt": "2026-11-22T07:11:28.621884+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/school-education/adolescence-education",
+        "bytes": 59372,
+        "sha256": "afd619e967e6b3ce4acbcbc63f843b363b30072917f8fede7ac0ad5bb9d2c0b8"
+      },
+      {
+        "id": "additional-10",
+        "url": "https://www.oldwestbury.edu/school-education/office-field-experience-and-certification",
+        "retrievedAt": "2026-11-22T07:11:28.688809+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/school-education/office-field-experience-and-certification",
+        "bytes": 79151,
+        "sha256": "5177493d306e54ff810ee40e52fb168b7c58b8e20e07f5ae43369ba6c1b1f13e"
+      },
+      {
+        "id": "curriculum-search-01",
+        "url": "https://www.oldwestbury.edu/search?search=Curriculum&page=1",
+        "retrievedAt": "2026-11-22T07:12:41.260106+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Curriculum&page=1",
+        "bytes": 61361,
+        "sha256": "0aab865c209a05c323ee570226160a1533e1baa258bc0ba9ebede7edc3499296"
+      },
+      {
+        "id": "curriculum-search-02",
+        "url": "https://www.oldwestbury.edu/search?search=Curriculum&page=2",
+        "retrievedAt": "2026-11-22T07:12:41.260410+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Curriculum&page=2",
+        "bytes": 61817,
+        "sha256": "ea7e4d0b348cb6526aa2267b87dbdeca908998c81f9e0c00208930aac5b1042a"
+      },
+      {
+        "id": "curriculum-search-03",
+        "url": "https://www.oldwestbury.edu/search?search=Curriculum&page=3",
+        "retrievedAt": "2026-11-22T07:12:41.260511+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Curriculum&page=3",
+        "bytes": 61934,
+        "sha256": "631f39725eb564b163a243d8a466acdb9d83370b5015c4cbafbd053f429054cd"
+      },
+      {
+        "id": "curriculum-search-04",
+        "url": "https://www.oldwestbury.edu/search?search=Curriculum&page=4",
+        "retrievedAt": "2026-11-22T07:12:41.260609+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Curriculum&page=4",
+        "bytes": 64359,
+        "sha256": "7c3e32b8518944396e8d197ed2c42acc7643296f3ca0da4349f43ae744dce49f"
+      },
+      {
+        "id": "curriculum-search-05",
+        "url": "https://www.oldwestbury.edu/search?search=Curriculum&page=5",
+        "retrievedAt": "2026-11-22T07:12:41.851246+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Curriculum&page=5",
+        "bytes": 62719,
+        "sha256": "98c7c384c42511856e3431c11294800b5fbe60c4ca8f3c26669c461a39b0fb48"
+      },
+      {
+        "id": "curriculum-search-06",
+        "url": "https://www.oldwestbury.edu/search?search=Curriculum&page=6",
+        "retrievedAt": "2026-11-22T07:12:42.101904+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Curriculum&page=6",
+        "bytes": 51674,
+        "sha256": "70b06a3037aec66cce56ec29f88e308118caf1b471b86e965fa6087dccf3da95"
+      },
+      {
+        "id": "curriculum-search-07",
+        "url": "https://www.oldwestbury.edu/school-education/school-education-graduate-programs",
+        "retrievedAt": "2026-11-22T07:12:42.136127+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/school-education/school-education-graduate-programs",
+        "bytes": 63431,
+        "sha256": "a65b4b4d6a2ed989ba88b4b48f6c550e197029189ef946ffc8d1c48581af160f"
+      },
+      {
+        "id": "curriculum-search-08",
+        "url": "https://www.oldwestbury.edu/school-education/school-education-graduate-programs/graduate-degree-offerings",
+        "retrievedAt": "2026-11-22T07:12:42.152803+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/school-education/school-education-graduate-programs/graduate-degree-offerings",
+        "bytes": 49522,
+        "sha256": "21b3e61a1bbc2b45964b372bd1acdfeb09d62691a7a6dfa76bc4728ea7e694ec"
+      },
+      {
+        "id": "education-01",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-biology-7-12-mat",
+        "retrievedAt": "2026-11-22T07:08:24.177559+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-biology-7-12-mat",
+        "bytes": 53816,
+        "sha256": "37026fa8a57112c3a9ef5e9292052558fea02c9d30befa100e4a81d5d8c9d3f3"
+      },
+      {
+        "id": "education-02",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-chemistry-7-12-mat",
+        "retrievedAt": "2026-11-22T07:08:24.177873+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 404,
+        "redirectLocation": null,
+        "bytes": 19491,
+        "sha256": "631286470fcfa2bc439a93d884b39082faf4dacf2546e08125c98d996c3faa4f"
+      },
+      {
+        "id": "education-03",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-english-language-arts-7-12-mat",
+        "retrievedAt": "2026-11-22T07:08:24.177964+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-english-language-arts-7-12-mat",
+        "bytes": 54298,
+        "sha256": "a7d397da42d092330882d5b01e3a2ce27a84733db4f89215be82baa2468f66f0"
+      },
+      {
+        "id": "education-04",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat",
+        "retrievedAt": "2026-11-22T07:08:24.178142+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat",
+        "bytes": 52421,
+        "sha256": "a6667bb7f0a9a99073487e220601d38cc4a1fa4d7362cc5753adeef04fe17c89"
+      },
+      {
+        "id": "education-05",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat",
+        "retrievedAt": "2026-11-22T07:08:24.356803+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat",
+        "bytes": 53989,
+        "sha256": "dea813144153e7f61138352b27bd9a0ebc74c69f7641b1475c9d847fd86d6d4c"
+      },
+      {
+        "id": "education-06",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-spanish-7-12-mat",
+        "retrievedAt": "2026-11-22T07:08:24.379753+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-spanish-7-12-mat",
+        "bytes": 53816,
+        "sha256": "4e029f8a7a3e978835a5e57f8295ee8151c4c64a96c4b6b2ef272c3ffcbcf7d3"
+      },
+      {
+        "id": "education-07",
+        "url": "https://www.oldwestbury.edu/programs-courses/literacy-education-ms",
+        "retrievedAt": "2026-11-22T07:08:24.384296+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/literacy-education-ms",
+        "bytes": 57745,
+        "sha256": "fec1e891bb05a483dbe7e33983c98a3343d8524c856fc4cf8a5ab841def51672"
+      },
+      {
+        "id": "education-08",
+        "url": "https://www.oldwestbury.edu/programs-courses/special-education-ms",
+        "retrievedAt": "2026-11-22T07:08:24.534551+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/special-education-ms",
+        "bytes": 56691,
+        "sha256": "79a9671b38494ede76a6562ed070f64acf7b6c963cafe6dcefa0fb375c3bb6a0"
+      },
+      {
+        "id": "education-09",
+        "url": "https://www.oldwestbury.edu/programs-courses/teaching-english-new-language-ms",
+        "retrievedAt": "2026-11-22T07:08:24.544267+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/teaching-english-new-language-ms",
+        "bytes": 65718,
+        "sha256": "1ff8b908a92ebc297fa5462f1dc04334caee724c5d7aa87bfcffc8a41ee46e1e"
+      },
+      {
+        "id": "education-10",
+        "url": "https://www.oldwestbury.edu/catalog/adolescence-education-biology-mat",
+        "retrievedAt": "2026-11-22T07:08:24.545327+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 301,
+        "redirectLocation": "http://catalog.oldwestbury.edu/preview_program.php?catoid=20&poid=1843",
+        "bytes": 542,
+        "sha256": "062a22098e2c3e1b2221a918be85cdb0fc4876b0d6f58b0c940cacc43583c8be"
+      },
+      {
+        "id": "search-01",
+        "url": "https://www.oldwestbury.edu/search?search=Curriculum",
+        "retrievedAt": "2026-11-22T07:12:11.035734+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Curriculum",
+        "bytes": 61210,
+        "sha256": "e2ad5b3d7da547e0e77168cfed33291a69b6f9298fdd2c9cdc7b7b2599beaf35"
+      },
+      {
+        "id": "search-02",
+        "url": "https://www.oldwestbury.edu/search?search=Teaching%20English",
+        "retrievedAt": "2026-11-22T07:12:11.036028+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Teaching%20English",
+        "bytes": 60522,
+        "sha256": "7407fd2cfa6a0b0369b9d9f68813c4f1efbb24a2c8c168121ab8710b1a8d6718"
+      },
+      {
+        "id": "search-03",
+        "url": "https://www.oldwestbury.edu/search?search=Chemistry%20M.A.T.",
+        "retrievedAt": "2026-11-22T07:12:11.036130+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Chemistry%20M.A.T.",
+        "bytes": 46906,
+        "sha256": "de7abbd41c5fa346c45203d6c88dec573d113496fe38002b9a37a46883754567"
+      },
+      {
+        "id": "search-04",
+        "url": "https://www.oldwestbury.edu/search?search=Literacy%20Education",
+        "retrievedAt": "2026-11-22T07:12:11.036229+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/search?search=Literacy%20Education",
+        "bytes": 60430,
+        "sha256": "17a7168110c7d51ddcbef41c7c200f069a355f515016b9143ac6c8c3e803ebe3"
+      },
+      {
+        "id": "support-01",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-biology-7-12-mat/admissions-requirements",
+        "retrievedAt": "2026-11-22T07:13:54.520180+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-biology-7-12-mat/admissions-requirements",
+        "bytes": 48423,
+        "sha256": "d37b3a5f777f36013bf2d84ffa554a0fdb087242d0436891117064b191d150c2"
+      },
+      {
+        "id": "support-02",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-english-language-arts-7-12-mat/admissions-requirements",
+        "retrievedAt": "2026-11-22T07:13:54.520498+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-english-language-arts-7-12-mat/admissions-requirements",
+        "bytes": 48777,
+        "sha256": "3ac250d715dc0bb92538aa94655fa8223089434da2a5f393723820863b92cda9"
+      },
+      {
+        "id": "support-03",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat/admissions-requirements",
+        "retrievedAt": "2026-11-22T07:13:54.520595+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-mathematics-7-12-mat/admissions-requirements",
+        "bytes": 47714,
+        "sha256": "40c12fbad57fd61832b986bc9e84757b461e7a3b3f7c7f9ec14280c85149e84f"
+      },
+      {
+        "id": "support-04",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat/admissions-requirements",
+        "retrievedAt": "2026-11-22T07:13:54.520674+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-social-studies-7-12-mat/admissions-requirements",
+        "bytes": 48339,
+        "sha256": "34316489062e0670d864089564b924b3f1f794faced8f6aeb8209266b7f16313"
+      },
+      {
+        "id": "support-05",
+        "url": "https://www.oldwestbury.edu/programs-courses/adolescence-education-spanish-7-12-mat/admissions-requirements",
+        "retrievedAt": "2026-11-22T07:13:54.708383+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/adolescence-education-spanish-7-12-mat/admissions-requirements",
+        "bytes": 49468,
+        "sha256": "5bee6bd3c1332d9163aec0b61648d5840372da5c3421d36755303eba272fe5c1"
+      },
+      {
+        "id": "support-06",
+        "url": "https://www.oldwestbury.edu/programs-courses/ms-students-disabilities-1-6/curriculum",
+        "retrievedAt": "2026-11-22T07:13:54.714082+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/programs-courses/ms-students-disabilities-1-6/curriculum",
+        "bytes": 50295,
+        "sha256": "922eb77a124f965c6790a9ce853c5e0e51f484b308c532a6e7e88450fee2b492"
+      },
+      {
+        "id": "support-07",
+        "url": "https://www.oldwestbury.edu/sites/default/files/2024-12/Part%20I%20-%20AAQEP%20Annual%20Report%202024.pdf",
+        "retrievedAt": "2026-11-22T07:13:54.721157+00:00",
+        "TLSVerification": true,
+        "automaticRedirects": false,
+        "status": 200,
+        "effectiveURL": "https://www.oldwestbury.edu/sites/default/files/2024-12/Part%20I%20-%20AAQEP%20Annual%20Report%202024.pdf",
+        "bytes": 619937,
+        "sha256": "8b684a3620f15c8625f9c7b5f3772afb8a6cef369478d36a131116e5b00ec3a3"
+      }
+    ],
+    "security": {
+      "TLSVerificationUsed": true,
+      "TLSBypass": false,
+      "catalogueChallengeBypass": false,
+      "passwordsOrPersonalDataCollected": false,
+      "operationalChanges": false,
+      "acceptedCandidatesModified": false
+    },
+    "summary": {
+      "selectedPrograms": 9,
+      "currentOfficialProgramPages200": 8,
+      "exactEditionCompleteCurricula": 0,
+      "newAdoptableCourseCurricula": 0,
+      "newMetadataPublications": 0,
+      "newOriginalStudentBindings": 0
+    },
+    "specificEvidenceRequests": [
+      "Accessible official2026\u20132027 programme print/PDF exports for all nine selected programmes, with course titles/codes/individual credits and course descriptions/graphs",
+      "Chemistry standalone programme offering/edition confirmation",
+      "Literacy AllGrades33-credit full curriculum to supersede historical30/39tracks",
+      "SpecialEducation PreK12 36-credit current curriculum and single approved admission deadline",
+      "TENL first-offering year/2026\u201327 applicability, responsible department and standalone30-credit course list",
+      "ELA andMathematics working current catalogue links replacing href=#"
+    ],
+    "noNorthbridgeApprovalImplied": true,
+    "newOperationalAuthority": false
+  },
+  "computerSciencePhD": {
+    "version": 1,
+    "kind": "source-review-non-executable",
+    "date": "2026-11-22",
+    "executable": false,
+    "northbridgeAcademicActivationAllowed": false,
+    "program": {
+      "selected": true,
+      "proposedCode": "nb-phd-computer-science",
+      "name": "Computer Science, PhD",
+      "award": "PhD",
+      "sourceDepartment": "Department of Computer Science",
+      "northbridgeDepartment": null,
+      "northbridgeFirstTerm": null,
+      "totalDegreeCredits": null,
+      "totalStatus": "No overall PhD credit total established.20is a qualifying coursework subtotal, not PhD total.72credit prior proposal not adopted.",
+      "entryRoutes": {
+        "bachelorsEntry": "Bachelor degree required; normally science/math/engineering; GPA\u22653.0overall and science/math/engineering; research potential and qualifier preparation; individual admission acceptance by department and GraduateSchool",
+        "mastersEntry": "No separate fixed PhD total or automatic course waivers established for a prior MS. GraduateSchoollevel G4 may be requested after24graduatecredits; that is level classification, not degree equivalence.",
+        "internalMStoPhD": "No automatic transfer; contactGPD; strongcourseperformance/recommendations; preferred\u22652qualifiercourses/researchadvisor; normaladmissionscommittee; admitted MScoursework may satisfy PhDrequirements subjectexactreview."
+      },
+      "courses": [
+        {
+          "code": "CSE512",
+          "titleAsHandbook": "Machine Learning",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Theory",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              55
+            ],
+            "blockHash": "a00f391170d9fa39b4e2bdf9fe04cb2f415956f4078d99dd9bb5485f94c2a4dd",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  512: Machine Learning\nA course on the fundamentals of machine\nlearning, including basic models, formulations,\nand modern methods. Topics include PAC\nlearnability, validation, classification,\nregression, clustering, component analysis,\nand graphical and deep learning models.\nStudents are expected to have the following\nbackground: (i) working knowledge of\nprobability theory and statistics, (ii) working\nknowledge of linear algebra and algorithms,\nand (iii) working knowledge of basic computer\nscience principles at a level sufficient to write\nnon-trivial computer programs in a language of\npreference.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE526",
+          "titleAsHandbook": "Principles of Programming Languages",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Theory",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              56
+            ],
+            "blockHash": "6478eec9d3f6b1c15f88d1a61756ae72f3d2cb1e8b26a9d319a80669f79bcbbc",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  526: Principles of Programming\nLanguages\nDiscusses programming language concepts\nand design, with emphasis on abstraction\nmechanisms. Topics include language\nparadigms (procedural, object-oriented,\nfunctional, and logic), language concepts\n(values, bindings, types, modules), and\nfoundations (lambda calculus, denotational\nsemantics). Examples will be drawn from\nseveral representative languages, such as C,\nJava, Standard ML, and Prolog.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE540",
+          "titleAsHandbook": "Theory of Computation",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Theory",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57
+            ],
+            "blockHash": "ce1a12c07139309cdd9686fb23c7fc3e86aa407d03b7c6918f552a340e8fafc6",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  540: Theory of Computation\nTopics include models of computation:\nfinite-state machines, stack machines, Turing\nmachines, Church's thesis; computability\ntheory: halting problem and unsolvability,\nintroductory recursion theory; complexity\ntheory: complexity measures, time and space\nhierarchy, NP-complete problems.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE541",
+          "titleAsHandbook": "Logic in Computer Science",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Theory",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57
+            ],
+            "blockHash": "72fd771bef0046e3e74cab4ce6033794c27595c01a8435fd492f6d210639dd66",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  541: Logic in Computer Science\nA survey of the logical foundations of\nmathematics and the relationships to computer\nscience; development of propositional calculus\nand quantification theory; the notions of\na proof and of a model; the completeness\ntheorem.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE547",
+          "titleAsHandbook": "Discrete Mathematics",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Theory",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57,
+              58
+            ],
+            "blockHash": "71840bd2a2d18e56f2854b035f9258658691b698512f71a6750421033d983899",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  547: Discrete Mathematics\nThis course introduces such mathematical\ntools as summations, number theory, binomial\nStony Brook University Graduate Bulletin: www.stonybrook.edu/gradbulletin\n57\n\nGRADUATE COURSE DESCRIPTIONS\nSpring 2025\ncoefficients, generating functions, recurrence\nrelations, discrete probability, asymptotics,\ncombinatorics, and graph theory for use in\nalgorithmic and combinatorial analysis. This\ncourse is offered as both CSE 547 and AMS\n547.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE548",
+          "titleAsHandbook": "Analysis of Algorithms",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Theory",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              58
+            ],
+            "blockHash": "4593ee8c3c271b5cf43c0ad29870d9a89e918e51885041060ec83aff48f7a343",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  548: Analysis of Algorithms\nTechniques for designing efficient algorithms,\nincluding choice of data structures, recursion,\nbranch and bound, divide and conquer, and\ndynamic programming. Complexity analysis\nof searching, sorting, matrix multiplication,\nand graph algorithms. Standard NP-complete\nproblems and polynomial transformation\ntechniques. This course is offered as both\nAMS 542 and CSE 548.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE549",
+          "titleAsHandbook": "Computational Biology",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Theory",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              58
+            ],
+            "blockHash": "0095a4e75c84036fd2b3dcb9283ed6c62a7e34a4da8accb3c7162359d26676a3",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  549: Computational Biology\nThis course focuses on current problems in\ncomputational biology and bioinformatics.\nOur emphasis will be algorithmic, on\ndiscovering appropriate combinatorial\nalgorithm problems and the techniques to\nsolve them. Primary topics will include DNA\nsequence assembly, DNA/protein sequence\ncomparison, hybridization array analysis, RNA\nand protein folding, and phylogenic trees.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE502",
+          "titleAsHandbook": "Computer Architecture",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              54
+            ],
+            "blockHash": "c38fcb523c997506d3554147054566aefc2a49df8d4aece7028ceb2a59cf8a88",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  502: Computer Architecture\nTopics covered include instruction pipelines\nand memory caches to improve computer\nperformance; instruction-level parallelism;\nmachines: superscalar versus VLIW; cache\nand main memory hierarchy design tradeoffs;\ncompiler optimizations to speed pipelines;\nlow-power computer system design: processor,\nOS, and compiler support; graphics, DSP,\nand media processor design; disk I/O system\ndesign; interconnections and networking; and\nintroduction to parallel architecture. Advanced\ntopics include asynchronous microprocessors;\nFPGA-based reconfigurable computing;\nsystem on a chip; embedded processors;\nintelligent RAM and superconducting\ncomputers.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE504",
+          "titleAsHandbook": "Compiler Design",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              54
+            ],
+            "blockHash": "38fe0bafdb7c5df41a308ecce95deae1e6899527e6cd899c8779880660e6f2dc",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  504: Compiler Design\nThis course covers advanced topics in\ncompilation, including memory management,\ndataflow analysis, code optimization, just-in-\ntime compilation, and selected topics from\ncompilation of object-oriented and declarative\nlanguages.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE506",
+          "titleAsHandbook": "Operating Systems",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              54
+            ],
+            "blockHash": "663820a2cdf327d8fe55688db9d083bf10e3eae0743ef22ac4aca82b57371142",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  506: Operating Systems\nThis course is an in-depth study of important\nconcepts and techniques found in modern\ncomputer operating systems. The course\nfocuses on an in-depth study of such\nimportant issues as virtual memory, resource\nmanagement, locking and synchronization,\nfile systems, networking, safety and security,\nand multiprocessor support, with an eye to\nrecent directions in these areas. Textbook\nreadings are supplemented where appropriate\nby papers from the research literature. An\nimportant part of the course is the case study\nof an actual modern operating system (e.g.,\nLinux). Students study the source code for\nthis operating system and do programming\nexercises and projects that involve modifying\nthe operating system, testing their code's\nstability and functionality, and measuring its\nperformance.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE508",
+          "titleAsHandbook": "Network Security",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              54,
+              55
+            ],
+            "blockHash": "aadd6724f272e6f54584970362edd22bc8a3c2116c7260ee60d5e377dd4bd591",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  508: Network Security\nStony Brook University Graduate Bulletin: www.stonybrook.edu/gradbulletin\n54\n\nGRADUATE COURSE DESCRIPTIONS\nSpring 2025\nPrinciples and practice of Computer Network\nSecurity. Cryptography, authentication\nprotocols, public key infrastructures, IP/www/\nE-commerce security, firewalls, VPN, and\nintrusion detection.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE509",
+          "titleAsHandbook": "Computer System Security",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              55
+            ],
+            "blockHash": "593239f08af9eca40eaa728e52a63ec2cd79e8d55aed414ee958a0a4573ba6e2",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  509: Computer System Security\nPrinciples and practice of building and\nadministering secure systems. Authentication\nand access control. Operating system security.\nProgram security, database security. Key\nmanagement. Information flow. Assurance.\nVulnerability analysis and intrusion detection.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE532",
+          "titleAsHandbook": "Database Systems",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57
+            ],
+            "blockHash": "b4ec349355fd52783f4e2c78ddd8eb526df777a0d0142104ad57642f532f0fe4",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  532: Theory of Database Systems\nThe course will cover advanced topics in\nmodern database systems, including object-\noriented databases, rule-based databases,\ntemporal and active databases, parallel and\ndistributed databases, distributed object model,\ndata mining, online analytical processing, data\nwarehousing, multimedia databases.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE534",
+          "titleAsHandbook": "Fundamentals of Computer Networks",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57
+            ],
+            "blockHash": "71cad4e3ce557c853190d0aecb18086bb5a63f3304d35f9ea395d6fc99e969a9",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  534: Fundamentals of Computer\nNetworks\nInternet protocol layers. Internet Architecture.\nLink layer and multiple access protocols.\nLocal area networks including wireless LANs.\nRouting on the Internet. Intra- and Inter-\ndomain routing. Mobile routing. Transport\nlayer and TCP congestion control. Scheduling\nand fairness. Application layers. Overlay and\nP2P networks. Content distribution networks.\nNetwork performance modeling.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE535",
+          "titleAsHandbook": "Distributed Systems",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57
+            ],
+            "blockHash": "773f7bf991cc59ef15836561b2e5f3d1bc9e2302cb152e6a6f7351779db6ca04",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  535: Distributed Systems\nDistributed systems help programmers\naggregate the resources of many networked\ncomputers to construct highly available and\nscalable services, such as petabyte storage,\nand massively parallel computation. This\nclass teaches the abstractions, design, and\nimplementation techniques that allow you to\nbuild fast, scalable, fault-tolerant distributed\nsystems. Topics include multithreading,\nnetwork programming, distributed file\nsystems, replication, consistency models, fault\ntolerance, distributed transactions, agreement\nand commitment, consensus, and several case\nstudies of distributed systems. This course\nhelps students to gain (1) an understanding\nof the principles and techniques behind the\ndesign of distributed systems and (2) practical\nexperience designing, implementing, and\ndebugging real distributed systems. The course\nconsists of lectures, exams, and a series of\nprogramming labs.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE505",
+          "titleAsHandbook": "Computing with Logic",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              54
+            ],
+            "blockHash": "f1c05ad1d51434bc3deb7a73dbc403221e4d18987304c422f8a4783c2bde1e4a",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  505: Computing with Logic\nThe course explores logic-based computing\nand logic programming. It includes an\nintroduction to programming in logic, covering\nbasic techniques for solving problems in\na logic programming system. Particular\nattention will be paid to user interface issues\nand how a logic system can provide a useful\ncomputing environment. The course covers\nimplementation issues, emphasizing how a\nlogic programming system generalizes both\ntraditional programming language systems and\ntraditional database systems.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE519",
+          "titleAsHandbook": "Data Science Fundamentals",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              56
+            ],
+            "blockHash": "8326e5d6c3722dbcf4b5127a513a3ae4c1587f098d229db2a6c2ccd511aac1d0",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  519: Data Science Fundamentals\nThis course will cover the building blocks of\ndata science from managing the data itself to\nalgorithmic and analytical techniques. Specific\ntopics include data preparation, exploratory\ndata analysis, statistics, visualization,\noptimization, unstructured data, distributed\nanalyses.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE525",
+          "titleAsHandbook": "Robotics",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              56
+            ],
+            "blockHash": "4ad39f9369d60bd1888674a1e782299bf46f4a6bc3cca34b64137a2c2c037bf4",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  525: Introduction to Robotics\nThis course introduces the fundamental\nconcepts in robotics, including coordinate\ntransformations, visual perception, sensors,\npath planning, kinematics, feedback control,\nand feedforward control. These topics will\nbe exemplified with several state-of-the-art\nrobotics platforms. The course will also focus\non applying the fundamental concepts to\nthe key approaches to mobile robot control\n(reactive, behavior-based, and hybrid), and\nbriefly discuss robot learning and multi-robot\nsystems.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE527",
+          "titleAsHandbook": "Introduction to Computer Vision",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              56
+            ],
+            "blockHash": "6cd1d8afe48dea4f979c68fbb2b422b8b4203dd92cb0ecef9ef2d89e679bf3ba",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  527: Introduction to Computer\nVision\nIntroduction to basic concepts in computer\nvision. Low-level image analysis, image\nformation, edge detection, segmentation.\nImage transformations for image synthesis\nmethods for 3D scene reconstruction, motion\nanalysis, object recognition.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE528",
+          "titleAsHandbook": "Computer Graphics",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              56
+            ],
+            "blockHash": "3cdde0d0712402923f9dad53c5bfee51c9155de40ca0f908440822e3cb455e2d",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  528: Computer Graphics\nThis course emphasizes a hands-on approach\nto the use of computer graphics. The\ntopics covered include models, picture\ndescription, and interaction; c windowing,\nclipping, panning, and zooming; geometrical\ntransformations in 2D and 3D; algorithms for\nraster displays (scan-line conversion, polygon\nfill, polygon clipping, etc.); hidden line and\nhidden surface removal, shading models; user\ninteraction. The students will implement a\nsubstantial graphics application program.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE537",
+          "titleAsHandbook": "Artificial Intelligence",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57
+            ],
+            "blockHash": "591740523e6fab7206e227b393e85de5dc29b3a77bccb66ae63d8a0438c60068",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  537: Artificial Intelligence\nA comprehensive introduction to the problems\nof artificial intelligence and techniques for\nattacking them. Topics include problem\nrepresentation, problem-solving methods,\nsearch, pattern recognition, natural language\nprocessing, learning, expert systems, and\nAI programming languages and techniques.\nCovers both theoretical methods and practical\nimplementations.\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE538",
+          "titleAsHandbook": "Natural Language Processing",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              57
+            ],
+            "blockHash": "62c9c3d84e32ddd1db1d03a55626894c8dd44ad4ddc88e5778cbf06cb1cad85b",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  538: Natural Language\nProcessing\nThe course offers an introduction to Natural\nLanguage Processing techniques and\napplications. The course introduces basic\ndeep learning techniques for constructing\nrepresentations of natural language texts,\nsyntactic analyses, and canonical applications\nsuch as Question Answering, and Machine\nTranslation. The emphasis is on understanding\nhow (i) the basic requirements of language\nanalyses and specific application needs can\nbe formulated as learning problems, (ii) how\naspects of natural language, such as syntactic\nand semantic structure, inspire the design\nof and are captured by modern state of the\nart techniques, and (iii) how to evaluate and\nunderstand the limitations and shortcomings of\nthe models\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE564",
+          "titleAsHandbook": "Visualization",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            12
+          ],
+          "role": "qualifier breadth option",
+          "area": "Information and Intelligent Systems",
+          "credits": null,
+          "creditRange": null,
+          "currentCreditEvidence": "Not stated by current handbook; historical supporting record retained separately",
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "graphsStatus": "Unresolved for applicable Spring 2027 edition. Missing statements are not evidence of no requirements.",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              58
+            ],
+            "blockHash": "bf31dda595baa3923bbf6936b3a40f36bda9ae56d1fbcd17c6a83102b75995d3",
+            "credits": 3,
+            "creditRange": null,
+            "exactCourseText": "CSE  564: Visualization\nThe course emphasizes a hands-on approach\nto scientific, medical, and information\nvisualization and visual analytics. Topics\ninclude: traditional visualization techniques,\nthe visualization process, visual perception\nand cognition, basic graphics and imaging\nconcepts, visualization of sampled, observed,\nand computed data, volume and flow\nvisualization, information visualization,\nhuman-computer interaction, and the coupling\nof intelligent computing with visualization\n3 credits, Letter graded (A, A-, B+, etc.)",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          }
+        },
+        {
+          "code": "CSE593",
+          "titleAsHandbook": "Independent Study",
+          "role": "pre-candidacy research",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            13
+          ],
+          "credits": null,
+          "creditRange": null,
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "sourceStatedConditions": [
+            "Supervision of CS research advisor; pre-candidacy research context, not an exact complete course prerequisite graph"
+          ],
+          "graphsStatus": "Source conditions known; exact effective version graph/approval evidence still pending",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              59
+            ],
+            "blockHash": "f6ebf3a5032b66039431dcb39da56901309c7e372f19aec42d41e1522981bbb7",
+            "credits": null,
+            "creditRange": [
+              1,
+              9
+            ],
+            "exactCourseText": "CSE  593: Independent Study in\nComputer Science\nResearch and/or project work under the\nsupervision of a Computer Science graduate\nprogram faculty.\n1-9 credits, Letter graded (A, A-, B+, etc.)\nMay be repeated for credit.",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          },
+          "titleProvenance": "Handbook course role/name where stated; full historical course title remains in exact Spring2025 course text. No physical identity or title approved."
+        },
+        {
+          "code": "CSE600",
+          "titleAsHandbook": "Research in Modern Computer Science",
+          "role": "two semesters in first PhD year; excluded from20credits",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            13
+          ],
+          "credits": null,
+          "creditRange": null,
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "sourceStatedConditions": [
+            "Historical Spring2025 course description explicitly requires permission of instructor"
+          ],
+          "graphsStatus": "Source conditions known; exact effective version graph/approval evidence still pending",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              59
+            ],
+            "blockHash": "bed0db86287b4de4522443ac3e7f934eddbcf20ef7e14012fda64c04ff98411f",
+            "credits": null,
+            "creditRange": [
+              0,
+              1
+            ],
+            "exactCourseText": "CSE  600: Research in Modern\nComputer Science\nA survey of current computer science research\nareas and issues. This course comprises\nlectures by faculty members and visitors,\nselected readings, and introductory-level\nresearch problems. Prerequisite: Permission of\ninstructor\n0-1 credits, S/U grading\nMay be repeated for credit.",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          },
+          "titleProvenance": "Handbook course role/name where stated; full historical course title remains in exact Spring2025 course text. No physical identity or title approved."
+        },
+        {
+          "code": "CSE698",
+          "titleAsHandbook": "Practicum in Teaching",
+          "role": "structured teaching requirement; first-year TA; excluded from20credits",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            13,
+            24
+          ],
+          "credits": null,
+          "creditRange": null,
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "sourceStatedConditions": [
+            "Appropriate structured teaching practicum with teaching assistantship; project personnel/supervisor mapping not approved"
+          ],
+          "graphsStatus": "Source conditions known; exact effective version graph/approval evidence still pending",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              63
+            ],
+            "blockHash": "777e2766697a37a80210d481a8adcf15ce1509997c528b9cde454a91cd586610",
+            "credits": null,
+            "creditRange": [
+              0,
+              3
+            ],
+            "exactCourseText": "CSE  698: Practicum in Teaching\nSupervised teaching in a course identified by\nthe student and the Graduate Program Director.\n0-3 credits, Letter graded (A, A-, B+, etc.)\nMay be repeated for credit.",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          },
+          "titleProvenance": "Handbook course role/name where stated; full historical course title remains in exact Spring2025 course text. No physical identity or title approved."
+        },
+        {
+          "code": "CSE699",
+          "titleAsHandbook": "Dissertation Research",
+          "role": "post-candidacy research normally on campus",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            13,
+            15
+          ],
+          "credits": null,
+          "creditRange": null,
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "sourceStatedConditions": [
+            "Advanced to candidacy/G5 required"
+          ],
+          "graphsStatus": "Source conditions known; exact effective version graph/approval evidence still pending",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              63
+            ],
+            "blockHash": "14a6e1421a32a72adb1bc10861328c072068431005f22e1389f5563164d637bc",
+            "credits": null,
+            "creditRange": [
+              0,
+              9
+            ],
+            "exactCourseText": "CSE  699: Dissertation Research on\nCampus\nThesis research for PhD students who have\nadvanced to candidacy (G5 status). This course\nis taken by students when a major portion of\nthe research is done on campus, at Cold Spring\nHarbor, or at the Brookhaven National Lab.\n0-9 credits, S/U grading\nMay be repeated for credit.",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          },
+          "titleProvenance": "Handbook course role/name where stated; full historical course title remains in exact Spring2025 course text. No physical identity or title approved."
+        },
+        {
+          "code": "CSE700",
+          "titleAsHandbook": "Dissertation Research off Campus - Domestic",
+          "role": "post-candidacy research outside NewYorkState but inUS",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            13,
+            15
+          ],
+          "credits": null,
+          "creditRange": null,
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "sourceStatedConditions": [
+            "Advanced to candidacy/G5 required; verified research location"
+          ],
+          "graphsStatus": "Source conditions known; exact effective version graph/approval evidence still pending",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              63
+            ],
+            "blockHash": "0b0ecea5c489acd4a21a443dd4a8585b5e8593c814df13d7fab68b7426caf584",
+            "credits": null,
+            "creditRange": [
+              0,
+              9
+            ],
+            "exactCourseText": "CSE  700: Dissertation Research off\nCampus - Domestic\nPrerequisite: Must be advanced to candidacy\n(G5). Major portion of research will take place\noff-campus, but in the United States and/\nor U.S. provinces. Please note, Brookhaven\nNational Labs and the Cold Spring Harbor Lab\nare considered on-campus. All international\nstudents must enroll in one of the graduate\nstudent insurance plans and should be advised\nby an International Advisor.\nFall, Spring, 0-9 credits, S/U grading\nMay be repeated for credit.",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          },
+          "titleProvenance": "Handbook course role/name where stated; full historical course title remains in exact Spring2025 course text. No physical identity or title approved."
+        },
+        {
+          "code": "CSE701",
+          "titleAsHandbook": "Dissertation Research off Campus - International",
+          "role": "post-candidacy research outsideUS",
+          "sourceRef": "sbu-cs-handbook-fall2025-rev20260713",
+          "pages": [
+            13,
+            15
+          ],
+          "credits": null,
+          "creditRange": null,
+          "prerequisiteGraph": null,
+          "corequisiteGraph": null,
+          "sourceStatedConditions": [
+            "Advanced to candidacy/G5 required; verified research location"
+          ],
+          "graphsStatus": "Source conditions known; exact effective version graph/approval evidence still pending",
+          "physicalNorthbridgeCourseId": null,
+          "historicalCourseEvidence": {
+            "sourceRef": "sbu-graduate-courses-spring2025",
+            "edition": "Spring 2025",
+            "pages": [
+              63
+            ],
+            "blockHash": "ba0a91ecce42a491e622f0ce7041b7b29d4aeea91b0d47c73daf43346b2cefdc",
+            "credits": null,
+            "creditRange": [
+              0,
+              9
+            ],
+            "exactCourseText": "CSE  701: Dissertation Research off\nCampus - International\nPrerequisite: Must be advanced to candidacy\n(G5). Major portion of research will take\nplace outside of the United States and/or\nU.S. provinces. Domestic students have the\noption of the health plan and may also enroll\nin MEDEX. International students who are\nin their home country are not covered by\nmandatory health plan and must contact the\nInsurance Office for the insurance charge to\nbe removed. International students who are\nnot in their home country are charged for the\nmandatory health insurance. If they are to be\ncovered by another insurance plan they must\nfile a waiver be second week of classes. The\ncharge will only be removed if other plan is\ndeemed comparable.\nAll international students must received\nclearance from an International Advisor.\nFall, Spring, 0-9 credits, S/U grading\nMay be repeated for credit.",
+            "applicability": "Historical only; no Spring 2027 source adoption"
+          },
+          "titleProvenance": "Handbook course role/name where stated; full historical course title remains in exact Spring2025 course text. No physical identity or title approved."
+        }
+      ],
+      "sourceRefs": [
+        {
+          "id": "sbu-cs-handbook-fall2025-rev20260713",
+          "url": "https://www.cs.stonybrook.edu/_media/academics/handbook.pdf",
+          "title": "Graduate Student Handbook, Fall 2025 Edition",
+          "revision": "2026-07-13",
+          "edition": "Fall 2025 Edition; revision 2026-07-13",
+          "sha256": "3932ad23edda71b33b0a19f80375377b907e9bb70cb84f82923ba7e4ec4eb6f1",
+          "pages": 32,
+          "institution": "Stony Brook University",
+          "sourceDepartment": "Department of Computer Science",
+          "editionApplicability": "Current official departmental handbook; NOT exact Spring 2027 Graduate Catalog certification",
+          "readCompleteRelevantPages": [
+            1,
+            4,
+            5,
+            6,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "renderedInspectedPages": [
+            1,
+            4,
+            12,
+            13,
+            14,
+            16,
+            17,
+            21
+          ],
+          "pageEvidence": [
+            {
+              "page": 1,
+              "characters": 950,
+              "textHash": "9a693a1daf6adaa6bc7fcfb1c5fe0d56f5092a82820bbab7ec22d9e479ff806e"
+            },
+            {
+              "page": 4,
+              "characters": 3849,
+              "textHash": "e85343255add67d85a18dad4971cf7483c2aeb17f1964da755be0e4b77f249f8"
+            },
+            {
+              "page": 5,
+              "characters": 3521,
+              "textHash": "f065fc53bfc6054bdce5442b0829bde6be12a32fc2e0d4fc91fef244aa73f796"
+            },
+            {
+              "page": 6,
+              "characters": 2878,
+              "textHash": "e6a553f58f8a1da14031546c398326acc6893c7cceeae28e8625e01e33336e51"
+            },
+            {
+              "page": 11,
+              "characters": 3691,
+              "textHash": "10e0b7cccfcad76cc33840778e8827b8dc773e8ffb9a0bb68c135899b317ecef"
+            },
+            {
+              "page": 12,
+              "characters": 2098,
+              "textHash": "7a1468ee676ecf0ed3e7ba119036f8fa4acf392a476c88173b144377781e5260"
+            },
+            {
+              "page": 13,
+              "characters": 3037,
+              "textHash": "45eef5ca863a18a10a37288d7c3115619fc3ac2f8af7cc1f885808e7a5dbdb59"
+            },
+            {
+              "page": 14,
+              "characters": 3245,
+              "textHash": "2902d77072dedcd662dc480b55e5d0638b5f05314b178529d8cad4917d8646e3"
+            },
+            {
+              "page": 15,
+              "characters": 3246,
+              "textHash": "4459414c56f7539b4888dce66b7466e2b38ddfe0c46d1ad6dbee3f8574bda362"
+            },
+            {
+              "page": 16,
+              "characters": 3288,
+              "textHash": "d6e8d14a9068f957f1e39633ff8f906393de885d356974acd97bebec5b641b08"
+            },
+            {
+              "page": 17,
+              "characters": 3295,
+              "textHash": "5fe805c8595da0e2e4574ef537b15abeea8fcd462b2f2597b42f047a6ce29d02"
+            },
+            {
+              "page": 18,
+              "characters": 2632,
+              "textHash": "2fb75b3edcab36238d446fbb999b0c79ddc55f69ee16640981f59edc5eea38d7"
+            },
+            {
+              "page": 19,
+              "characters": 3810,
+              "textHash": "6f06b78a0930ad7a2592bfae23ee6474fa6a937af7d2244ac0527ee3c4452f09"
+            },
+            {
+              "page": 20,
+              "characters": 3770,
+              "textHash": "8cf64a13edfb690fb5b615755df48439c7970b96f18cf8a6792c724e9e27dff5"
+            },
+            {
+              "page": 21,
+              "characters": 3705,
+              "textHash": "74097eb7e234f38089f31c00805f0d6fb2a77ba4f3c85b08fcbf2ed26b3b1132"
+            },
+            {
+              "page": 22,
+              "characters": 3650,
+              "textHash": "3d5acf0598389f1c3cd9340222f9b72940cdb70d94d3147686627a0b23142fb5"
+            },
+            {
+              "page": 23,
+              "characters": 3896,
+              "textHash": "928b37906cabee363fc3329404ff1c3802ad6c704a09d5eab7f8ebbe542ffa88"
+            },
+            {
+              "page": 24,
+              "characters": 3601,
+              "textHash": "78e1fcc4bc8923f5fe82a8f301494c5a2405fac1380ab5d82e45845a90553f76"
+            }
+          ]
+        },
+        {
+          "id": "sbu-graduate-courses-spring2025",
+          "url": "https://www.stonybrook.edu/bulletin-archives/_media/Spring2025GraduateCourseDescriptions.pdf",
+          "title": "Graduate Course Descriptions, Spring 2025",
+          "edition": "Spring 2025",
+          "sha256": "61dcb50721768ebe9d18b37ace675518411abb7a76c1e34629f1b923bc060b3d",
+          "pages": 270,
+          "relevantPages": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "editionApplicability": "Historical supporting evidence only; not automatically applicable to Spring 2027",
+          "pageEvidence": [
+            {
+              "page": 54,
+              "characters": 6825,
+              "textHash": "e4f2053738dbcbf887ab89b2ced8b1311ad3acedd7e562c08bec413a7a6ebdbf"
+            },
+            {
+              "page": 55,
+              "characters": 7400,
+              "textHash": "69e3d66b1344e16d056075a48aecd24e759cf89d60d6e5752aa7eb506db721db"
+            },
+            {
+              "page": 56,
+              "characters": 6803,
+              "textHash": "09e6e1acf346ee45cab0f06923ca6b2d3f3436f19abc2211b6f6d1e880f8c8d5"
+            },
+            {
+              "page": 57,
+              "characters": 6904,
+              "textHash": "4a212ce6a31a8b43d5743a4284fe8a3ad38896c6d8c9418fda4f2abd978c9d7c"
+            },
+            {
+              "page": 58,
+              "characters": 7124,
+              "textHash": "ac2123f3b8e032fd817c804665697e9dec4fb87886d3063a7aff268c15fb2833"
+            },
+            {
+              "page": 59,
+              "characters": 6391,
+              "textHash": "10f23448f361782893c93b47d96bb391c342faa84ba933485308059ad4502841"
+            },
+            {
+              "page": 60,
+              "characters": 6802,
+              "textHash": "dda4da3acccce6228d05da26c17e631651ac63ab86b92afd0407b07c9975da6c"
+            },
+            {
+              "page": 61,
+              "characters": 5091,
+              "textHash": "8ef061c2333efd050c35a01a28b7faa5bd8eb1d7e18cad2fdb76fda9081a0f45"
+            },
+            {
+              "page": 62,
+              "characters": 6135,
+              "textHash": "260e5892c49f110d2c4afd6f7409ce4d8647055dc3a8b45c159705d319bc3bd8"
+            },
+            {
+              "page": 63,
+              "characters": 6383,
+              "textHash": "08371baf9cd6a0e04d944f1fa4bf44dc33aeafcf1a06e39c256e4942eae37d1c"
+            }
+          ]
+        }
+      ],
+      "qualifier": {
+        "coursesRequired": 5,
+        "minimumGrade": "A-",
+        "breadthRequiredAtLeast": 3,
+        "breadthAreaMinimums": {
+          "Theory": 1,
+          "Systems": 1,
+          "Information and Intelligent Systems": 1
+        },
+        "otherCoursesAtMost": 2,
+        "otherCourseScope": {
+          "courseNumbers": "Any CSE5xx except500,522,523,524,580\u2013599; or advanced CSE601\u2013638",
+          "notAnExactPhysicalAllowlist": true
+        },
+        "deadline": "Within2yearsafterjoiningasfull-timePhD;PTfollowsruleunlesswrittenGPDalternative",
+        "substitution": "No course substitutions/exchanges/pleas for bettergrades accepted",
+        "pages": [
+          11,
+          12
+        ],
+        "sequencing": "RPE may be taken beforequalifiercoursesallcomplete; do not impose invented qualifier\u2192RPE edge"
+      },
+      "coursework": {
+        "minimumSubtotalCredits": 20,
+        "eligibleKinds": [
+          "regular lecture courses",
+          "internships",
+          "special topics courses",
+          "seminars"
+        ],
+        "seminarAndInternshipCreditsMaximumCombined": 5,
+        "excludedCodes": [
+          "CSE593",
+          "CSE600",
+          "CSE698",
+          "CSE699"
+        ],
+        "excludedRanges": [
+          "CSE580\u2013589"
+        ],
+        "minimumLetterGrade": "C",
+        "otherSourcePassingGrades": [
+          "P/S for PNC",
+          "S for S/U"
+        ],
+        "graduateMinimumBOverrideNotApproved": true,
+        "prohibitedForPhD": [
+          "CSE522",
+          "CSE523",
+          "CSE524",
+          "CSE599"
+        ],
+        "pages": [
+          12,
+          13
+        ],
+        "noImpliedFixedCreditTotal": true
+      },
+      "milestones": [
+        {
+          "key": "dissertation-advisor",
+          "deadline": "End of secondsemester",
+          "authority": "core or affiliate CSFaculty; coordinator notified ofselection/changes",
+          "assessment": "Advisor semesterreview includingexpectedsummers; twoadjacent/threeoverallunsatisfactory source-dismissalrule; NorthbridgeautomationNOTapproved",
+          "pages": [
+            11
+          ]
+        },
+        {
+          "key": "research-seminar",
+          "requirement": "TwoCSE600semesters in firstPhDyear atSBU; not20credits",
+          "pages": [
+            13
+          ]
+        },
+        {
+          "key": "teaching-practicum",
+          "requirement": "Appropriatelystructuredteachingpracticum; CSE698withfirstyearTA satisfies",
+          "pages": [
+            13,
+            24
+          ]
+        },
+        {
+          "key": "rpe-committee",
+          "deadline": "Byendthirdsemester; explicitcommitteeapproval\u22652weeksbeforeexam",
+          "members": [
+            "dissertationadvisor(s),\u2265onecore/affiliateCS",
+            "distinctchaircore/affiliateCS",
+            "additionalcore/affiliateCS"
+          ],
+          "minimumCSCore": 2,
+          "approver": "GPD",
+          "pages": [
+            14
+          ]
+        },
+        {
+          "key": "rpe",
+          "deadline": "Within2yearsjoiningfulltime; writtenPTalternativeonly",
+          "evidence": [
+            "criticalresearchintegration+progressreport\u22651weekprior",
+            "oralpresentationopentoCSabout1hour",
+            "coordinatornoticedate\u22651weekprior",
+            "eachcommitteememberseparategrading written/oral/questions"
+          ],
+          "outcomes": [
+            "pass",
+            "retake",
+            "fail"
+          ],
+          "retake": "Committee-proposed/GPD-approvedtimeline; noautomaticsyntheticdates",
+          "sourceAdverseRule": "failorfailedretakesourcedismissal; NorthbridgeG09reviewonlypreserved",
+          "pages": [
+            13,
+            14
+          ]
+        },
+        {
+          "key": "candidacy",
+          "dependencies": [
+            "qualifier",
+            "coursework",
+            "rpe"
+          ],
+          "authority": "DeanGraduateSchoolonDepartmentrecommendation",
+          "defenseSeparation": "\u22651yearbeforedefense unlesswrittenGPDpetitionDeanwaiver",
+          "registration": "normally9creditsCSE699/700/701; atmostonegraduatelecturewithoutprogrammepermission; nonCSpriorapproval",
+          "pages": [
+            14,
+            15
+          ]
+        },
+        {
+          "key": "research-assessment",
+          "frequency": "Semiannualentirefacultyreviewuntilqualifier/coursework/RPEsatisfied; mayadditionalsummerreview",
+          "evidence": [
+            "qualifierA-grades",
+            "allcourses/GPA",
+            "TAperformance",
+            "researchproductivity",
+            "advisor/studentinput",
+            "cumulativeprogress",
+            "formalletterstudentfile"
+          ],
+          "states": [
+            "Goodstanding:OK",
+            "Goodstanding:Concern",
+            "Goodstanding:Warning",
+            "Notingoodstanding"
+          ],
+          "notNorthbridgeAutomaticStanding": true,
+          "pages": [
+            15
+          ]
+        },
+        {
+          "key": "thesis-proposal",
+          "dependencies": [
+            "candidacy"
+          ],
+          "deadline": "Within2yearscandidacy;\u22656monthsbeforedefense; explicitjustifiedGPDexceptionwithcommitteeapprovalpossible",
+          "members": [
+            "advisor(s)\u2265onecore/affiliateCS",
+            "distinctcore/affiliateCSchair",
+            "additionalcore/affiliateCS"
+          ],
+          "minimumCSCore": 2,
+          "minimumNoConflictMembers": 1,
+          "evidence": [
+            "explicitcommitteeapproval\u22652weeksprior",
+            "writtenreport\u22651weekprior",
+            "coordinatorpresentationnotice\u22651weekprior",
+            "researchbackgroundknowledge",
+            "clearresearchplan",
+            "evidenceprogress",
+            "seminar/oralquestioning"
+          ],
+          "optionalExternalMembers": true,
+          "pages": [
+            15,
+            16
+          ]
+        },
+        {
+          "key": "dissertation-defense",
+          "dependencies": [
+            "candidacy",
+            "thesis-proposal"
+          ],
+          "members": [
+            "advisor(s)\u2265onecore/affiliateCS",
+            "distinctcore/affiliateCSchair",
+            "additionalcore/affiliateCS",
+            "externaltoCSorUniversity"
+          ],
+          "minimumCSCore": 2,
+          "minimumNoConflictMembers": 1,
+          "authority": "DeanappointsonGPDrecommendation",
+          "evidence": [
+            "committeeform\u22655weeksbefore",
+            "DoctoralDefenseAnnouncement\u22654weeksbefore",
+            "finaldraft\u22653weeksbefore",
+            "originalscholarlyinvestigation/significantcontribution",
+            "openoraldefense",
+            "committeeapproval"
+          ],
+          "pages": [
+            16,
+            17
+          ]
+        },
+        {
+          "key": "dissertation-submission",
+          "dependencies": [
+            "dissertation-defense"
+          ],
+          "authority": "GraduateSchool",
+          "deadline": "postedsubmissiondateor90daysafterdefense,whicheverlater; requestedcorrectionscompleted",
+          "pages": [
+            17
+          ]
+        },
+        {
+          "key": "time-limit",
+          "rule": "Within7yearsaftercompleting24graduatecredits; rareDeanextensionwithGPDendorsementpetitionbeforeexpiry",
+          "northbridgeActivation": "G13numericaltimelimitsdeferred; notadopted",
+          "pages": [
+            17
+          ]
+        },
+        {
+          "key": "final-clearance",
+          "rule": "Graduationapplication; relevanttermregistration\u22651creditFall/Spring,summer0CSE800; completeddegree/dissertationrequirements",
+          "northbridgeActivation": "Separatefinalclearanceauthorityunresolved; noautomaticaward",
+          "pages": [
+            18,
+            19,
+            21
+          ]
+        }
+      ],
+      "policies": {
+        "graduationGPAs": {
+          "careerMinimum": 3.0,
+          "degreeCoursesMinimum": 3.0,
+          "pages": [
+            21
+          ]
+        },
+        "transfer": {
+          "maximumCredits": 12,
+          "minimumGrade": "B",
+          "excludes": [
+            "creditsusedtowardanothercompleteddegree",
+            "graduatecoursescoscheduledwithundergraduate"
+          ],
+          "equivalencyAuthority": "CSFacultyregularlyteachingexactequivalentcourse; approvedequivalenceforrequirements; noexactequivalentmaycountonlyoverallcredits",
+          "pages": [
+            6
+          ],
+          "notNorthbridgeApproval": true
+        },
+        "repeat": {
+          "repeatableForCredit": "AllgradescountGPA; listed522\u2013524,587,590\u2013596,599,600,\u2265640",
+          "otherCourses": "RepeatonlyonceatInstructorandGPDdiscretion;latestgradecountsGPA,bothattemptspreserved; failedC-orworsespecialpermissionandnewstudentsseatpriority",
+          "pages": [
+            23
+          ]
+        },
+        "registration": {
+          "sourceFullTimeMinimum": 9,
+          "sourceNewYorkLocation": "SBUcampusrulesdistinctSUNYK",
+          "pages": [
+            20
+          ],
+          "northbridgeFT16PT8Unchanged": true
+        },
+        "standing": {
+          "sourceProbation": "CareerGPA<3.0,bringto3within1semesteror12credits,elsemaydismiss;advisor/GPDmeeting",
+          "pages": [
+            21
+          ],
+          "Northbridge": "G09reviewonly; noautomaticdismissal"
+        },
+        "catalogRights": {
+          "rule": "Entryeditionorlatestatgraduationchosenwholly; nohybrid; exceptionsadvisor+GPDdocumented",
+          "pages": [
+            4
+          ]
+        }
+      },
+      "sourceTitleDiscrepancies": [
+        {
+          "code": "CSE525",
+          "handbook": "Robotics",
+          "spring2025CourseCatalog": "Introduction to Robotics",
+          "resolution": "Do not silently rename a physical identity; exact adopted version title must be reviewed."
+        },
+        {
+          "code": "CSE532",
+          "handbook": "Database Systems",
+          "spring2025CourseCatalog": "Theory of Database Systems",
+          "resolution": "Do not silently rename a physical identity; exact adopted version title must be reviewed."
+        }
+      ]
+    },
+    "exactCatalogueLookup": {
+      "editionTitle": "Spring 2027 Graduate Catalog",
+      "indexURL": "https://catalog.stonybrook.edu/index.php?catoid=16",
+      "indexHash": "92af226c224f723d582c2ef310e3d4b3ecc46fe58a974e6d7ff54a640989235e",
+      "programURL": "https://catalog.stonybrook.edu/preview_program.php?catoid=16&poid=2561",
+      "programId": 2561,
+      "programLinkAuthority": "OfficialGraduateSchoolExploreProgramshttps://www.stonybrook.edu/grad/academics/programs.html",
+      "directoryHash": "872dee18a4a313cdec43cc4aef6d4df7459b40b58b1468f3ebe95d1e89193fcf",
+      "programResult": "urllibTLSverifiedHTTP202empty;web403;publicprint202empty;CUAhostunavailable; no further identicalretrieval",
+      "editionCertification": false
+    },
+    "sourceConflictsAndApprovals": [
+      {
+        "policy": "G02",
+        "source": "Cminimum20creditcoursework;A-qualifier",
+        "action": "Explicitprogramme-scopedminimumgradeoverridesrequired; keepPhDBdefaultuntilapproved."
+      },
+      {
+        "policy": "G03",
+        "source": "3.0career/degreealignedbutexactattemptpopulationneedsmap",
+        "action": "Do notinferphysicalequivalencesornewbindings"
+      },
+      {
+        "policy": "G04",
+        "source": "Repeatablecoursesallgrades/GPAandrepeatcredit;othercoursesrepeatoncewithpermission",
+        "action": "Conflictslatestattempt/globalpassingrepeatprohibition; programme/course-specificrecurringcreditpolicyrequiresapproval"
+      },
+      {
+        "policy": "G05",
+        "source": "SourceS/U,P/SgradesandI/Fconversion",
+        "action": "Do notinventNorthbridgegradeequivalences/autoconversions"
+      },
+      {
+        "policy": "G06",
+        "source": "12credittransfercapvsNorthbridgePhD18",
+        "action": "Explicitprogramoverride; sourcealsoexcludespriorawarded/co-scheduledcourses; noautomaticTC"
+      },
+      {
+        "policy": "G07/G16/G17",
+        "source": "NooverallPhD/residencyfixedcreditrequirementstated",
+        "action": "Keepnullandunresolved; no72/54inference"
+      },
+      {
+        "policy": "G08/G11",
+        "source": "9FTminimum/normalG5nine;15dayadddrop",
+        "action": "NorthbridgeFT16/PT8andapprovedcalendarunchanged; noimportedtermwindows"
+      },
+      {
+        "policy": "G09",
+        "source": "Severalautomaticdismissalorprobationconsequences",
+        "action": "Northbridgereviewonly,noautomaticdismissal/fundingchange"
+      },
+      {
+        "policy": "G12/G15",
+        "source": "CSCore/affiliate,committee/noCOI,Dean/GPDauthorities",
+        "action": "RequireexactNorthbridgepersonnel/authoritymappingandreceiptpolicy; nominimumstaffsubstitution"
+      },
+      {
+        "policy": "G13/G14",
+        "source": "2yearqualifier/RPE,2yearprelim,1yearcandidacy,6monthproposal,7yearlimit/catalogchoice",
+        "action": "Source-specifictiming/adoption/transitionapprovals; nohistoricalrebinding"
+      },
+      {
+        "policy": "oldCSproposal",
+        "source": "PreviouslyproposedCS8601\u20138606/72creditsnottheseCSErequirements",
+        "action": "Keepseparateunapprovedproposals; noautomaticmerge"
+      }
+    ],
+    "remainingBlockers": [
+      "ExactSpring2027catalogueentrybodynotretrieved",
+      "NooverallPhDcredit/residencytotalestablished",
+      "Programmeidentityhost/version/effectiveterm/sourceadoptionnotapproved",
+      "All29currentcoursecredit/prerequisite/corequisitegraphs/versionmappingsunresolved;historical23fixedsixvariableevidencenot2027authority",
+      "NorthbridgeCore/Affiliate/Dean/GPD/TA/supervisionmappingnotapproved",
+      "Noactualsectionoffering/meeting/gradingwindow/person-specificbinding",
+      "OriginalgraduatecoursesnotimplicitlyequivalenttoCSEcodes"
+    ],
+    "preservation": "Source retrieval/private evidence only; no runtime, protected candidate, database, credential, accountlock, binding, grade, enrollment, identity or policy changes."
+  }
+}

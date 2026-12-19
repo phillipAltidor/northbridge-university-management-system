@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "id": "northbridge-fa-department-owner-20261120-r2",
+  "status": "owner-approved-design-only",
+  "authority": "Northbridge project owner",
+  "ownerDecisionDate": "2026-11-20",
+  "sourceMessageSha256": "d9fcbf2c7e2f5b649a5f2db41b04c2a47ee0190fbbd80c7760f128228ecc0bfd",
+  "acceptedParent": "_117/4ecabc2",
+  "department": {
+    "name": "Accounting, Taxation & Business Law",
+    "supersedesDepartmentId": 2,
+    "specificChairApproved": false,
+    "specificOfficeApproved": false,
+    "specificManagerApproved": false,
+    "specificEmailApproved": false,
+    "specificPhoneApproved": false
+  },
+  "remainingDecisionsRetained": true,
+  "approvedCurriculum": {
+    "name": "Forensic Accounting, M.S.",
+    "award": "MS",
+    "credits": 30,
+    "required": [
+      "BU7555",
+      "BU7556",
+      "BU7560",
+      "BU7562",
+      "BU7563",
+      "BU7565",
+      "BU7566",
+      "BU7567",
+      "BU7591"
+    ],
+    "electives": {
+      "count": 1,
+      "courses": [
+        "BU7561",
+        "BU7564",
+        "BU7568",
+        "BU7576"
+      ]
+    },
+    "courses": [
+      {
+        "code": "BU7555",
+        "title": "Accounting Information Systems",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7556",
+        "title": "Advanced Auditing and Assurance Services",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7560",
+        "title": "Fraud Examination",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7562",
+        "title": "Business Valuation for Forensic Accountants",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7563",
+        "title": "Fraudulent Financial Reporting",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7565",
+        "title": "Forensic Interviewing, Fraud and the Law",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7566",
+        "title": "Criminology/White-Collar Crime",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7567",
+        "title": "Computer Forensics",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7591",
+        "title": "Forensic & Accounting Research",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7561",
+        "title": "Case Studies in Forensic Accounting",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7564",
+        "title": "Special Topics in Fraud Examination",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7568",
+        "title": "Forensic Document Examination",
+        "credits": 3,
+        "level": "Graduate"
+      },
+      {
+        "code": "BU7576",
+        "title": "Specialized Topics: Tax Fraud",
+        "credits": 3,
+        "level": "Graduate"
+      }
+    ],
+    "firstEffectiveTerm": 4054,
+    "capstone": "BU7591"
+  },
+  "projectPolicyRevision": "nb-graduate-owner-20261120-r1",
+  "editionCertified": false,
+  "academicActivationAuthorized": false,
+  "existingRecordsMayChange": false,
+  "personAdmissionsApproved": false,
+  "sourceSnapshots": [
+    {
+      "id": "program",
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting",
+      "retrievedUTC": "2026-11-20T22:55:33.421418+00:00",
+      "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+      "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "a2abf520eaef9e45bcb70a69240018d8af87f60e8d1837b71fb94b7551173fc9",
+      "bytes": 58218,
+      "file": "program.html",
+      "location": "Program overview, degree and study-pattern paragraphs",
+      "evidenceStatus": "Official current award/30-credit description/FT-PT availability; no catalog-edition proof",
+      "edition": "Current webpage, not certified2026\u20132027 curriculum/policy",
+      "authorizesAcademicActivation": false
+    },
+    {
+      "id": "curriculum",
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+      "retrievedUTC": "2026-11-20T22:55:33.925342+00:00",
+      "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+      "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting/curriculum",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "143f8ae26aacffa87d15611d368fcf14edb7e74c94989c41bfe80aa37f63f7c5",
+      "bytes": 49776,
+      "file": "curriculum.html",
+      "location": "Curriculum table and supervised-project paragraph",
+      "evidenceStatus": "Nine required plus one of four electives,30credits and BU7591supervised capstone; edition provisional",
+      "edition": "Current webpage, not certified2026\u20132027 curriculum/policy",
+      "authorizesAcademicActivation": false
+    },
+    {
+      "id": "department",
+      "url": "https://www.oldwestbury.edu/school-business/accounting-taxation-business-law",
+      "retrievedUTC": "2026-11-20T22:55:34.120688+00:00",
+      "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+      "result": "200 https://www.oldwestbury.edu/school-business/accounting-taxation-business-law",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "796a4b81a6f0295fd16f27b23ddbc2434686b4ad8906dc2e172827cc3d12b0c4",
+      "bytes": 61358,
+      "file": "department.html",
+      "location": "Graduate Offerings / Degrees",
+      "evidenceStatus": "Forensic Accounting M.S. listed under Accounting, Taxation & Business Law; no automatic local department equivalence",
+      "edition": "Current webpage, not certified2026\u20132027 curriculum/policy",
+      "authorizesAcademicActivation": false
+    },
+    {
+      "id": "admissions",
+      "url": "https://www.oldwestbury.edu/programs-courses/forensic-accounting/admissions-costs",
+      "retrievedUTC": "2026-11-20T22:55:34.215453+00:00",
+      "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+      "result": "200 https://www.oldwestbury.edu/programs-courses/forensic-accounting/admissions-costs",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "e4a8552c61f271add79f0f5faee08b0308135ee55b6b6e046e3e13044fd820e0",
+      "bytes": 51078,
+      "file": "admissions.html",
+      "location": "Admissions Requirements and GMAT Waivers",
+      "evidenceStatus": "Current program-specific application requirements; GMAT conflict unresolved",
+      "edition": "Current webpage, not certified2026\u20132027 curriculum/policy",
+      "authorizesAcademicActivation": false
+    },
+    {
+      "id": "general-admissions",
+      "url": "https://www.oldwestbury.edu/admissions/graduate-students",
+      "retrievedUTC": "2026-11-20T22:55:34.312877+00:00",
+      "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+      "result": "200 https://www.oldwestbury.edu/admissions/graduate-students",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "0b08c1d5be805225498296511b6806317c432c63a8c676ca85db8f9368c3c35a",
+      "bytes": 79518,
+      "file": "general-admissions.html",
+      "location": "Supporting Application Documents Required / Medical Requirements",
+      "evidenceStatus": "Current general process; GMAT stated only for Accounting; does not resolve program-page conflict",
+      "edition": "Current webpage, not certified2026\u20132027 curriculum/policy",
+      "authorizesAcademicActivation": false
+    },
+    {
+      "id": "directory",
+      "url": "https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+      "retrievedUTC": "2026-11-20T22:55:34.564806+00:00",
+      "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+      "result": "200 https://www.oldwestbury.edu/division/office-academic-affairs/courses-catalogs",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "5d48468328f21bb02df200be50605f7dfc4e567a6c2f5e32d4705f55113ffefd",
+      "bytes": 52355,
+      "file": "directory.html",
+      "location": "Graduate Catalog heading/link",
+      "evidenceStatus": "Labels catoid20as2026\u20132027; no substantive catalog obtained",
+      "edition": "Current webpage, not certified2026\u20132027 curriculum/policy",
+      "authorizesAcademicActivation": false
+    },
+    {
+      "id": "graduation",
+      "url": "https://www.oldwestbury.edu/commencement/office-registrar/applying-graduate",
+      "retrievedUTC": "2026-11-20T22:55:34.711412+00:00",
+      "transport": "HTTPS; normal certificate validation; no insecure/TLS bypass",
+      "result": "200 https://www.oldwestbury.edu/commencement/office-registrar/applying-graduate",
+      "exitCode": 0,
+      "error": null,
+      "sha256": "5101291d4fa9ef3fc39de2e70b888efdb228bbd488e62dce5e93bee7e3dac3be",
+      "bytes": 55513,
+      "file": "graduation.html",
+      "location": "Application requirements / Important Notes",
+      "evidenceStatus": "Separate application and conferral; does not establish program-specific clearance thresholds",
+      "edition": "Current webpage, not certified2026\u20132027 curriculum/policy",
+      "authorizesAcademicActivation": false
+    },
+    {
+      "id": "catalog-index",
+      "url": "http://catalog.oldwestbury.edu/index.php?catoid=20",
+      "result": "200 http://catalog.oldwestbury.edu/index.php?catoid=20",
+      "sha256": "dece3b005cbba07b37b2bd4a21450c8dcba8edf7a5f80b2bd69c0ef68f19b7b3",
+      "bytes": 54553,
+      "location": "Catalog title, selector and main2026\u20132027GraduateCatalogheading",
+      "evidenceStatus": "Publisher-linked HTTP200catalog index confirms edition identity; no FA curriculum/policy content retrieved",
+      "edition": "2026-2027 index only",
+      "transport": "Exact publicly published HTTP directory link, no credentials/cookies, normal certificate validation on any HTTPS redirect; no insecure flag",
+      "authorizesAcademicActivation": false,
+      "file": "catalog-published-link.html"
+    }
+  ]
+}

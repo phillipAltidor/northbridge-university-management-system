@@ -1,0 +1,971 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 1,
+  "departmentRecordHash": "7aeaef2578d0674fcccadd642a972fd45d614fe16e85cfa5434eef5d44d7e020",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb135:ms-ds:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-ms-ds",
+    "edition": "NB-2027-135-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-MS-DS-northbridge136-design",
+          "sha256": "9514692c3552102c56621d22bdd343236f8d9ed77199ab2d27fa8baaefed01c5",
+          "pageHashes": {
+            "1": "9514692c3552102c56621d22bdd343236f8d9ed77199ab2d27fa8baaefed01c5"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "90a639403fa24ec05926c1a9502ac76c6f1c5a4eee4bdeda2c8cc7883fb6ab2e",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-22",
+          "sha256": "e9eb338d3a14d608380949f4ebdb52c99d55bd365279e315bb364c9bee696845",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb135:ms-ds:r1:g01-g18",
+    "degree_Level": "Masters",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-ds:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "Masters",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 2.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": true,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": true,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": true,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": []
+    }
+  },
+  "program": {
+    "program_Key": "nb135:ms-ds:r1",
+    "program_Code": "NB-MS-DS",
+    "program_Name": "Data Science, M.S.",
+    "award": "MS",
+    "degree_Level": "Masters",
+    "catalog_Version": "NB-2027-135-r1",
+    "track": "standard",
+    "review_Status": "verified",
+    "source_ID": "nb135:ms-ds:r1:northbridge-design",
+    "policy_Key": "nb135:ms-ds:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 36,
+      "required": [
+        "nb135:ms-ds:r1:ma6510",
+        "nb135:ms-ds:r1:ma6520",
+        "nb135:ms-ds:r1:cs6010",
+        "nb135:ms-ds:r1:cs6020",
+        "nb135:ms-ds:r1:cs6030",
+        "nb135:ms-ds:r1:cs6110",
+        "nb135:ms-ds:r1:cs6120",
+        "nb135:ms-ds:r1:cs7510",
+        "nb135:ms-ds:r1:cs7520",
+        "nb135:ms-ds:r1:cs7910",
+        "nb135:ms-ds:r1:cs7920",
+        "nb135:ms-ds:r1:cs7800"
+      ],
+      "electives": [],
+      "residentCredits": 30,
+      "residentOnlyCourseKeys": [
+        "nb135:ms-ds:r1:cs7920",
+        "nb135:ms-ds:r1:cs7910",
+        "nb135:ms-ds:r1:cs7800"
+      ],
+      "milestones": [
+        "ds-project-proposal",
+        "ds-project-complete",
+        "ds-placement-approved",
+        "ds-internship-complete"
+      ],
+      "researchRequirements": [],
+      "capstone": {
+        "courseKey": "nb135:ms-ds:r1:cs7920",
+        "evidence": "ds-project-complete"
+      },
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb135:ms-ds:r1:ma6510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:ma6520": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs6010": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs6020": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs6030": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs6110": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs6120": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs7510": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs7520": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs7910": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs7920": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb135:ms-ds:r1:cs7800": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [],
+      "northbridgeDesignVersion": "nb135:ms-ds:r1",
+      "selectedAlternative": null,
+      "permissionDefinitions": [
+        {
+          "code": "ds-project-proposal",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:ms-ds:r1:cs6110",
+            "nb135:ms-ds:r1:cs6030"
+          ],
+          "evidenceRequirements": [
+            "Written applied analytics problem, data permission/ethics review, reproducible plan, resident supervisor and project acceptance"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "ds-project-complete",
+          "dependsOn": [
+            "ds-project-proposal"
+          ],
+          "requiredCourses": [
+            "nb135:ms-ds:r1:cs7910",
+            "nb135:ms-ds:r1:cs7920"
+          ],
+          "evidenceRequirements": [
+            "Versioned analytical artifact, final report, limitations analysis, presentation and independent Faculty recommendation"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "ds-placement-approved",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb135:ms-ds:r1:cs6110"
+          ],
+          "evidenceRequirements": [
+            "Approved placement learning agreement, supervisor and data/privacy responsibilities"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "ds-internship-complete",
+          "dependsOn": [
+            "ds-placement-approved"
+          ],
+          "requiredCourses": [
+            "nb135:ms-ds:r1:cs7800"
+          ],
+          "evidenceRequirements": [
+            "At least 120 verified placement hours, supervisor evaluation and technical reflection"
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 120,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        }
+      ],
+      "designSequence": [
+        [
+          "nb135:ms-ds:r1:ma6510",
+          "nb135:ms-ds:r1:cs6010",
+          "nb135:ms-ds:r1:cs6020"
+        ],
+        [
+          "nb135:ms-ds:r1:ma6520",
+          "nb135:ms-ds:r1:cs6030",
+          "nb135:ms-ds:r1:cs6110",
+          "nb135:ms-ds:r1:cs7510"
+        ],
+        [
+          "nb135:ms-ds:r1:cs6120",
+          "nb135:ms-ds:r1:cs7520",
+          "nb135:ms-ds:r1:cs7910"
+        ],
+        [
+          "nb135:ms-ds:r1:cs7920",
+          "nb135:ms-ds:r1:cs7800"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.0,
+        "requirements": [
+          {
+            "id": "reviewed-application",
+            "description": "Accredited bachelor degree, complete transcripts, statement of purpose, two recommendations including one academic recommendation, verified identity and a person-specific authorized admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "quantitative-programming-preparation",
+            "description": "Reviewed prior preparation at C or better in Calculus II, linear algebra, probability/statistics and scientific programming; no automatic equivalency from matching course names or codes.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed",
+            "noAutomaticEquivalency": true
+          }
+        ],
+        "testRequirements": [
+          {
+            "id": "gre",
+            "required": false,
+            "rule": "GRE optional; no automatic waiver or minimum-score inference.",
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 2.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved G09 review-based probation/dismissal triggers; no automatic dismissal, enrollment deletion or degree award.",
+        "residencyExplanation": "At least 30 degree credits resident; capstone, thesis and clinical work must be resident. Maximum six individually approved transfer credits under G06.",
+        "programOverrides": []
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-MS-DS",
+    "degree": "Masters",
+    "track": "standard",
+    "department": 1,
+    "name": "Data Science, M.S.",
+    "sourceId": "nb135:ms-ds:r1:northbridge-design",
+    "sourceHash": "b67523c091af3b5105d322c8327f2f80b422bbf6ff9bd8dd3994d77ce258773c"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MA6510",
+        "dept_ID": 1,
+        "course_Name": "Statistics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MA6510. Develops graduate statistical reasoning, probability models, estimation, and data interpretation for analytics. Students implement and explain reproducible analyses with explicit assumptions.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:ma6510",
+        "relational_Course_ID": "MA6510",
+        "course_Code": "MA6510",
+        "title": "Statistics",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "MA6520",
+        "dept_ID": 1,
+        "course_Name": "Statistics II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed MA6520. Extends statistical inference to regression, multivariate modeling, model diagnostics, and uncertainty analysis. Students evaluate competing statistical models using reproducible data analysis.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:ma6520",
+        "relational_Course_ID": "MA6520",
+        "course_Code": "MA6520",
+        "title": "Statistics II",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-ds:r1:ma6510",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS6010",
+        "dept_ID": 1,
+        "course_Name": "Algorithms and Programming",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS6010. Develops algorithm design, complexity analysis, and scientific programming for data-intensive work. Students implement tested software and justify algorithmic choices.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs6010",
+        "relational_Course_ID": "CS6010",
+        "course_Code": "CS6010",
+        "title": "Algorithms and Programming",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS6020",
+        "dept_ID": 1,
+        "course_Name": "Introduction to Databases",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS6020. Studies relational data models, SQL, normalization, transactions, and data integrity. Students design and implement a documented database for an analytical problem.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs6020",
+        "relational_Course_ID": "CS6020",
+        "course_Code": "CS6020",
+        "title": "Introduction to Databases",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS6030",
+        "dept_ID": 1,
+        "course_Name": "Data Warehousing",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS6030. Examines warehouse architecture, dimensional modeling, extraction and transformation, data quality, and analytical query design. Students build and evaluate a reproducible data pipeline.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs6030",
+        "relational_Course_ID": "CS6030",
+        "course_Code": "CS6030",
+        "title": "Data Warehousing",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-ds:r1:cs6020",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS6110",
+        "dept_ID": 1,
+        "course_Name": "Data Analytics I",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS6110. Introduces supervised and unsupervised analytical methods, feature preparation, evaluation design, and reproducibility. Students compare models on an applied dataset and explain limitations.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs6110",
+        "relational_Course_ID": "CS6110",
+        "course_Code": "CS6110",
+        "title": "Data Analytics I",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-ds:r1:ma6510",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-ds:r1:cs6010",
+              "minimumPoints": 2.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS6120",
+        "dept_ID": 1,
+        "course_Name": "Data Analytics II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS6120. Develops advanced analytical modeling, validation, interpretation, and responsible deployment. Students complete a rigorous comparative study using statistically defensible evaluation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs6120",
+        "relational_Course_ID": "CS6120",
+        "course_Code": "CS6120",
+        "title": "Data Analytics II",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-ds:r1:cs6110",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-ds:r1:ma6520",
+              "minimumPoints": 2.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS7510",
+        "dept_ID": 1,
+        "course_Name": "Communication and Presentation",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS7510. Develops clear technical writing, data visualization, oral presentation, and communication with nontechnical stakeholders. Assessment includes a documented analytical report and presentation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs7510",
+        "relational_Course_ID": "CS7510",
+        "course_Code": "CS7510",
+        "title": "Communication and Presentation",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "none"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS7520",
+        "dept_ID": 1,
+        "course_Name": "Project Management",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS7520. Studies the planning, risk, governance, teamwork, and delivery of data-science projects. Students produce a reviewed project charter, timeline, and quality-assurance plan.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs7520",
+        "relational_Course_ID": "CS7520",
+        "course_Code": "CS7520",
+        "title": "Project Management",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-ds:r1:cs7510",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS7910",
+        "dept_ID": 1,
+        "course_Name": "Analytics Project I",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS7910. Begins a supervised applied analytics project with an approved problem, data-governance review, reproducible method, and measurable progress report. Students preserve a versioned research and software record.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs7910",
+        "relational_Course_ID": "CS7910",
+        "course_Code": "CS7910",
+        "title": "Analytics Project I",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-ds:r1:cs6110",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-ds:r1:cs6030",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "ds-project-proposal"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS7920",
+        "dept_ID": 1,
+        "course_Name": "Analytics Project II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS7920. Completes the approved analytics project through model evaluation, a reproducible technical artifact, final report, and presentation. Completion requires independent Faculty recommendation and authorized milestone review.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs7920",
+        "relational_Course_ID": "CS7920",
+        "course_Code": "CS7920",
+        "title": "Analytics Project II",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb135:ms-ds:r1:cs7910",
+          "minimumPoints": 2.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "CS7800",
+        "dept_ID": 1,
+        "course_Name": "Internship",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed CS7800. Provides an approved supervised data-science placement with defined learning outcomes, ethical data handling, and a reflective technical report. Placement authorization and documented supervision precede participation.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb135:ms-ds:r1:cs7800",
+        "relational_Course_ID": "CS7800",
+        "course_Code": "CS7800",
+        "title": "Internship",
+        "credits": 3,
+        "degree_Level": "Masters",
+        "catalog_Version": "NB-2027-135-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb135:ms-ds:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb135:ms-ds:r1:cs6120",
+              "minimumPoints": 2.0
+            },
+            {
+              "type": "permission",
+              "code": "ds-placement-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    }
+  ]
+}

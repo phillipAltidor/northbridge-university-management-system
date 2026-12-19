@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+*.pem
+.DS_Store
+.vscode/
+/vendor/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Private runtime/recovery artifacts are never application source.
+.aws/
+*.key
+*.p12
+*.pfx
+*.sql.gz
+*.sql.zst
+*PRIVATE*
+cookies*.txt
+sessions/
+var/
+# Obsolete credential-bearing seed; the approved current dataset transfers privately.
+database/data/login.sql
+# Public web-server template; contains placeholders only.
+!deploy/apache-private-paths.example.conf
+
+# Legacy person/academic record seeds are private recovery assets, never deployment inputs.
+/database/data/*.sql
+
+# Obsolete credential-bearing demonstration installer is not a release input.
+/database/demo_seed.sql

@@ -1,0 +1,3060 @@
+{
+  "version": 1,
+  "kind": "graduate-program-metadata-publication",
+  "database": "northbridge_ow_rebuild_2026_1372",
+  "departmentId": 7,
+  "departmentRecordHash": "c0a26a0faba3879e46f1b621e4cabc4f9c9d3c92b9cf6f67ba608aa99070c1d4",
+  "academicActivationAllowed": false,
+  "studentAssignments": [],
+  "admissions": [],
+  "sections": [],
+  "legacyEquivalencies": [],
+  "source": {
+    "source_ID": "nb136:phd-psy:r1:northbridge-design",
+    "authority": "northbridge",
+    "source_URL": "project://northbridge/graduate136/nb-phd-psy",
+    "edition": "NB-2027-136-r1",
+    "review_Status": "verified",
+    "evidence_JSON": {
+      "sourceSnapshots": [
+        {
+          "id": "NB-PHD-PSY-northbridge136-design",
+          "sha256": "8b9f0fd430fa0d439d4b1d2b07f15dc39b7d5cf50680799a375f7e2b172ec7dc",
+          "pageHashes": {
+            "1": "8b9f0fd430fa0d439d4b1d2b07f15dc39b7d5cf50680799a375f7e2b172ec7dc"
+          }
+        }
+      ],
+      "northbridgeDefinitionHash": "f348b7f7aa95733867da7fd936ae304e46020bb383dc30cba76c0520fda20edf",
+      "externalReferenceFacts": [
+        {
+          "sourceId": "source-04",
+          "sha256": "b5a70dadea5a0b86e9c2faa7240054840d90497e5ff2888151e6f83699161c74",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "officialEditionCertification": false,
+      "proposedOnOwnerApproval": true,
+      "academicActivationAllowed": false
+    }
+  },
+  "policy": {
+    "policy_Key": "nb136:phd-psy:r1:g01-g18",
+    "degree_Level": "PhD",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-psy:r1:northbridge-design",
+    "policy_JSON": {
+      "degreeLevel": "PhD",
+      "repeatGpa": "latest",
+      "repeatCredit": "latest",
+      "transferInGpa": false,
+      "minimumGpa": 3.0,
+      "minimumCoursePoints": 3.0,
+      "grades": {
+        "A": {
+          "points": 4.0,
+          "earned": true,
+          "attempted": true
+        },
+        "A-": {
+          "points": 3.7,
+          "earned": true,
+          "attempted": true
+        },
+        "B+": {
+          "points": 3.3,
+          "earned": true,
+          "attempted": true
+        },
+        "B": {
+          "points": 3.0,
+          "earned": true,
+          "attempted": true
+        },
+        "B-": {
+          "points": 2.7,
+          "earned": false,
+          "attempted": true
+        },
+        "C+": {
+          "points": 2.3,
+          "earned": false,
+          "attempted": true
+        },
+        "C": {
+          "points": 2.0,
+          "earned": false,
+          "attempted": true
+        },
+        "F": {
+          "points": 0.0,
+          "earned": false,
+          "attempted": true
+        },
+        "CR": {
+          "points": null,
+          "earned": true,
+          "attempted": true
+        },
+        "NC": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "I": {
+          "points": null,
+          "earned": false,
+          "attempted": true
+        },
+        "W": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        },
+        "TC": {
+          "points": null,
+          "earned": true,
+          "attempted": false
+        },
+        "NR": {
+          "points": null,
+          "earned": false,
+          "attempted": false
+        }
+      },
+      "repeatableCourses": {
+        "nb136:phd-psy:r1:psy508": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 2,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy698": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 16
+        },
+        "nb136:phd-psy:r1:psy699": {
+          "minimum": 1,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        },
+        "nb136:phd-psy:r1:psy583": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy584": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy581": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy582": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy680": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy681": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        }
+      }
+    }
+  },
+  "program": {
+    "program_Key": "nb136:phd-psy:r1",
+    "program_Code": "NB-PHD-PSY",
+    "program_Name": "Psychology, PhD",
+    "award": "PhD",
+    "degree_Level": "PhD",
+    "catalog_Version": "NB-2027-136-r1",
+    "track": "cognitive",
+    "review_Status": "verified",
+    "source_ID": "nb136:phd-psy:r1:northbridge-design",
+    "policy_Key": "nb136:phd-psy:r1:g01-g18",
+    "requirements_JSON": {
+      "credits": 60,
+      "required": [
+        "nb136:phd-psy:r1:psy501",
+        "nb136:phd-psy:r1:psy502",
+        "nb136:phd-psy:r1:npy7000",
+        "nb136:phd-psy:r1:npy7001"
+      ],
+      "electives": [
+        {
+          "id": "cognitive-foundations",
+          "courses": [
+            "nb136:phd-psy:r1:psy513",
+            "nb136:phd-psy:r1:psy516",
+            "nb136:phd-psy:r1:psy518",
+            "nb136:phd-psy:r1:psy520",
+            "nb136:phd-psy:r1:psy610",
+            "nb136:phd-psy:r1:psy620"
+          ],
+          "count": 3
+        },
+        {
+          "id": "outside-area-breadth",
+          "courses": [
+            "nb136:phd-psy:r1:psy561",
+            "nb136:phd-psy:r1:psy541",
+            "nb136:phd-psy:r1:psy530"
+          ],
+          "count": 3
+        }
+      ],
+      "residentCredits": 51,
+      "residentOnlyCourseKeys": [
+        "nb136:phd-psy:r1:psy698",
+        "nb136:phd-psy:r1:psy699"
+      ],
+      "milestones": [
+        "psy-supervisor",
+        "psy-annual-review",
+        "psy-second-year-paper",
+        "psy-specialties",
+        "psy-proposal-approved",
+        "psy-teaching",
+        "psy-residence",
+        "psy-defense",
+        "psy-deposit"
+      ],
+      "researchRequirements": [
+        {
+          "id": "statistics-computer-practicum",
+          "courses": [
+            "nb136:phd-psy:r1:psy508"
+          ],
+          "minimumCredits": 0,
+          "maximumCredits": 0,
+          "minimumOccurrences": 2
+        },
+        {
+          "id": "original-pre-dissertation-research",
+          "courses": [
+            "nb136:phd-psy:r1:psy698"
+          ],
+          "minimumCredits": 12,
+          "maximumCredits": 16,
+          "minimumOccurrences": 3
+        },
+        {
+          "id": "dissertation-research",
+          "courses": [
+            "nb136:phd-psy:r1:psy699"
+          ],
+          "minimumCredits": 24,
+          "maximumCredits": 40,
+          "minimumOccurrences": 3
+        },
+        {
+          "id": "cognitive-seminar-I",
+          "courses": [
+            "nb136:phd-psy:r1:psy583"
+          ],
+          "minimumCredits": 0,
+          "maximumCredits": 0,
+          "minimumOccurrences": 5
+        },
+        {
+          "id": "cognitive-seminar-II",
+          "courses": [
+            "nb136:phd-psy:r1:psy584"
+          ],
+          "minimumCredits": 0,
+          "maximumCredits": 0,
+          "minimumOccurrences": 5
+        }
+      ],
+      "maximumTransferCredits": 9,
+      "participationRequirements": [
+        {
+          "id": "cognitive-annual-seminar",
+          "courseSequence": [
+            "PSY583",
+            "PSY584"
+          ],
+          "everyEnrolledAcademicYear": true,
+          "degreeCredits": 0,
+          "careerCredits": "Actual approved section value, if source0\u20133 permits it; never inferred.",
+          "continuationBeyondExamplePath": "Continues through enrollment; exact reviewed evidence required for each applicable term.",
+          "provenance": "northbridge-amendment136-proposed"
+        }
+      ],
+      "firstTerm": 4054,
+      "academicActivationAllowed": false,
+      "courseCreditRules": {
+        "nb136:phd-psy:r1:psy501": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy508": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 2,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy534": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-psy:r1:psy545": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-psy:r1:psy530": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy504": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy502": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy602": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-psy:r1:psy596": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-psy:r1:psy603": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-psy:r1:psy610": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy505": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy604": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-psy:r1:psy605": {
+          "minimum": 2,
+          "maximum": 2,
+          "default": 2,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 2
+        },
+        "nb136:phd-psy:r1:psy698": {
+          "minimum": 0,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 16
+        },
+        "nb136:phd-psy:r1:psy699": {
+          "minimum": 1,
+          "maximum": 9,
+          "default": 4,
+          "repeatable": true,
+          "maximumOccurrences": 12,
+          "maximumProgramCredits": 40
+        },
+        "nb136:phd-psy:r1:psy513": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy516": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy518": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy520": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy620": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy583": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy584": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy561": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy562": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy565": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy560": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy564": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy581": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy582": {
+          "minimum": 0,
+          "maximum": 3,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy541": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy543": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy549": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy555": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy556": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy558": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy559": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy594": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy506": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:psy507": {
+          "minimum": 3,
+          "maximum": 3,
+          "default": 3,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 3
+        },
+        "nb136:phd-psy:r1:npy7000": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:npy7001": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy680": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy681": {
+          "minimum": 0,
+          "maximum": 0,
+          "default": 0,
+          "repeatable": true,
+          "maximumOccurrences": 8,
+          "maximumProgramCredits": 0
+        },
+        "nb136:phd-psy:r1:psy688": {
+          "minimum": 4,
+          "maximum": 4,
+          "default": 4,
+          "repeatable": false,
+          "maximumOccurrences": 1,
+          "maximumProgramCredits": 4
+        }
+      },
+      "courseAttributes": [],
+      "courseMinimumPoints": [],
+      "constraints": [],
+      "catalogueOnlyCourseKeys": [
+        "nb136:phd-psy:r1:psy534",
+        "nb136:phd-psy:r1:psy545",
+        "nb136:phd-psy:r1:psy504",
+        "nb136:phd-psy:r1:psy602",
+        "nb136:phd-psy:r1:psy596",
+        "nb136:phd-psy:r1:psy603",
+        "nb136:phd-psy:r1:psy505",
+        "nb136:phd-psy:r1:psy604",
+        "nb136:phd-psy:r1:psy605",
+        "nb136:phd-psy:r1:psy562",
+        "nb136:phd-psy:r1:psy565",
+        "nb136:phd-psy:r1:psy560",
+        "nb136:phd-psy:r1:psy564",
+        "nb136:phd-psy:r1:psy581",
+        "nb136:phd-psy:r1:psy582",
+        "nb136:phd-psy:r1:psy543",
+        "nb136:phd-psy:r1:psy549",
+        "nb136:phd-psy:r1:psy555",
+        "nb136:phd-psy:r1:psy556",
+        "nb136:phd-psy:r1:psy558",
+        "nb136:phd-psy:r1:psy559",
+        "nb136:phd-psy:r1:psy594",
+        "nb136:phd-psy:r1:psy506",
+        "nb136:phd-psy:r1:psy507",
+        "nb136:phd-psy:r1:psy680",
+        "nb136:phd-psy:r1:psy681",
+        "nb136:phd-psy:r1:psy688"
+      ],
+      "northbridgeDesignVersion": "nb136:phd-psy:r1",
+      "selectedAlternative": "cognitive",
+      "permissionDefinitions": [
+        {
+          "code": "psy-supervisor",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Exact approved area, supervisor and research plan; no inference of clinical supervisory eligibility."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-annual-review",
+          "dependsOn": [
+            "psy-supervisor"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Area faculty review each academic year; research participation throughout; recurring area seminars each relevant term including dissertation years."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-second-year-paper",
+          "dependsOn": [
+            "psy-supervisor"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Original data collection/analysis research paper; advisor and area-head approval, filed before specialties examination."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-specialties",
+          "dependsOn": [
+            "psy-second-year-paper"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Specialties research/review paper and oral defense by endthirdyear; committee approval."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-proposal-approved",
+          "dependsOn": [
+            "psy-specialties"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Written dissertation proposal; IRB/ethics approval before participant data collection; four-member committee including independent chair and external member."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-teaching",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Two supervised teaching semesters or summers; one approved statistics/experimental-methods instructional placement, not automatic enrollment in undergraduatePSY310; observations and student evaluations."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-residence",
+          "dependsOn": [],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Three full-time-equivalent years, at least two resident years; approved part-time equivalence plan."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-defense",
+          "dependsOn": [
+            "psy-proposal-approved",
+            "psy-teaching",
+            "psy-residence",
+            "psy-annual-review"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Original dissertation, public seminar and oral examination; independent committee assessment."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-deposit",
+          "dependsOn": [
+            "psy-defense"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Signed corrections acceptance and registrar-approved dissertation deposit."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed"
+        },
+        {
+          "code": "psy-clinical-placement-approved",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-psy:r1:psy534",
+            "nb136:phd-psy:r1:psy530",
+            "nb136:phd-psy:r1:psy603"
+          ],
+          "evidenceRequirements": [
+            "Approved clinical track, qualified supervisor, placement agreement, safeguarding and ethics clearance."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "clinical"
+          ]
+        },
+        {
+          "code": "psy-internship-approved",
+          "dependsOn": [],
+          "requiredCourses": [
+            "nb136:phd-psy:r1:psy605"
+          ],
+          "evidenceRequirements": [
+            "Clinical practicum supervisor confirmation, approved internship site and individualized placement authorization."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "clinical"
+          ]
+        },
+        {
+          "code": "psy-clinical-complete",
+          "dependsOn": [
+            "psy-internship-approved"
+          ],
+          "requiredCourses": [
+            "nb136:phd-psy:r1:psy688"
+          ],
+          "evidenceRequirements": [
+            "1000supervised practicum hours plus1000supervised internship hours, verified logs and competency evaluations; Northbridge project values, not accreditation/licensure certification."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": 2000,
+          "supervisionRequired": true,
+          "provenance": "northbridge-designed",
+          "appliesToAlternatives": [
+            "clinical"
+          ]
+        },
+        {
+          "code": "psy-area-topic-approved",
+          "dependsOn": [
+            "psy-supervisor"
+          ],
+          "requiredCourses": [],
+          "evidenceRequirements": [
+            "Exact prospective PSY610/620 course version, topic, area and substitution slot approved by the Area Head before registration; neuroscience topics restricted to affective neuroscience, hormones and behavior, or neurology of learning and memory unless separately adopted."
+          ],
+          "approverRole": "Write Admin after source-bound Faculty recommendation",
+          "minimumHours": null,
+          "supervisionRequired": true,
+          "provenance": "source-supported approval boundary with Northbridge evidence implementation",
+          "appliesToAlternatives": [
+            "cognitive",
+            "neuroscience",
+            "social-health",
+            "clinical"
+          ]
+        },
+        {
+          "code": "psy-admission-and-track-approval",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "psy-area-membership-and-seminar-approval",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        },
+        {
+          "code": "psy-research-supervisor-approved",
+          "evidenceRequirements": [
+            "Exact person-specific admission/programme/track evidence where relevant.",
+            "Eligible Faculty supervisor or offering/instructor approval where the permission names supervision or teaching.",
+            "Explicit Write Admin review bound to this immutable programme/course version; never inferred from ordinary enrollment or legacy labels."
+          ],
+          "dependsOn": [],
+          "requiredCourses": [],
+          "provenance": "northbridge-designed",
+          "academicActivationAllowed": false,
+          "approverRole": "Authorized Write Admin after exact person-specific admission/preparation review",
+          "supervisionRequired": false,
+          "minimumHours": null,
+          "admissionPermission": true
+        }
+      ],
+      "designSequence": [
+        [
+          "nb136:phd-psy:r1:psy501",
+          "nb136:phd-psy:r1:psy513",
+          "nb136:phd-psy:r1:psy508",
+          "nb136:phd-psy:r1:npy7000",
+          "nb136:phd-psy:r1:psy698",
+          "nb136:phd-psy:r1:psy583"
+        ],
+        [
+          "nb136:phd-psy:r1:psy502",
+          "nb136:phd-psy:r1:psy516",
+          "nb136:phd-psy:r1:psy508",
+          "nb136:phd-psy:r1:npy7001",
+          "nb136:phd-psy:r1:psy584"
+        ],
+        [
+          "nb136:phd-psy:r1:psy518",
+          "nb136:phd-psy:r1:psy561",
+          "nb136:phd-psy:r1:psy698",
+          "nb136:phd-psy:r1:psy583"
+        ],
+        [
+          "nb136:phd-psy:r1:psy541",
+          "nb136:phd-psy:r1:psy530",
+          "nb136:phd-psy:r1:psy698",
+          "nb136:phd-psy:r1:psy584"
+        ],
+        [
+          "nb136:phd-psy:r1:psy699",
+          "nb136:phd-psy:r1:psy583"
+        ],
+        [
+          "nb136:phd-psy:r1:psy699",
+          "nb136:phd-psy:r1:psy584"
+        ],
+        [
+          "nb136:phd-psy:r1:psy699",
+          "nb136:phd-psy:r1:psy583"
+        ],
+        [
+          "nb136:phd-psy:r1:psy699",
+          "nb136:phd-psy:r1:psy584"
+        ],
+        [
+          "nb136:phd-psy:r1:psy699",
+          "nb136:phd-psy:r1:psy583"
+        ],
+        [
+          "nb136:phd-psy:r1:psy699",
+          "nb136:phd-psy:r1:psy584"
+        ]
+      ],
+      "admissionRequirements": {
+        "previousDegree": "bachelors",
+        "minimumEntryGpa": 3.5,
+        "requirements": [
+          {
+            "id": "degree-and-transcripts",
+            "description": "Verified qualifying degree, complete transcripts and person-specific admission decision.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "research-fit",
+            "description": "Research statement, academic CV, three recommendations and documented eligible supervisor/research-area fit.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          },
+          {
+            "id": "language-readiness",
+            "description": "Reviewed academic English competence; TOEFL iBT 80 or IELTS 6.5, or separately approved evidence-based waiver. This is a Northbridge project rule, not an external catalogue score claim.",
+            "kind": "evidence",
+            "required": true,
+            "provenance": "northbridge-designed"
+          }
+        ],
+        "foundationRequirements": [
+          {
+            "id": "psychology-methods-foundations",
+            "description": "Reviewed psychology preparation, research methods and statistics; conditional individualized remediation, no invented equivalency.",
+            "provenance": "northbridge-designed",
+            "required": true
+          }
+        ],
+        "testRequirements": [
+          {
+            "id": "gre-not-considered",
+            "rule": "GRE scores are not required or used for Psychology admission.",
+            "provenance": "source-supported-northbridge-design",
+            "required": false
+          }
+        ],
+        "noAutomaticWaiver": true,
+        "personSpecificApprovalRequired": true
+      },
+      "academicPolicies": {
+        "framework": "G01-G18-revised",
+        "minimumCareerGpa": 3.0,
+        "minimumDegreeGpa": 3.0,
+        "minimumCoursePoints": 3.0,
+        "fullTimeMaximum": 16,
+        "partTimeMaximum": 8,
+        "progression": "Approved review-based standing; no automatic dismissal or registration cancellation.",
+        "residencyExplanation": "Each selected branch requires degree total minus nine resident credits; research and clinical resident-only requirements remain exact. This is a proposed Northbridge programme override within G06, not an external institutional total.",
+        "programOverrides": [
+          {
+            "rule": "Maximum nine exact approved transfer credits and at most three separately reviewed course waivers; no automatic credit or requirement award.",
+            "provenance": "northbridge-designed"
+          },
+          {
+            "rule": "Annual area participation continues through the enrolled programme. Four source0\u20133 seminar versions default to zero; actual approved1\u20133 credits affect career credits/GPA, while their programme allocation cap is zero. Social-area participation versions are Northbridge-created fixed zero.",
+            "provenance": "northbridge-amendment136-proposed"
+          }
+        ]
+      },
+      "progressionPolicyRevision": "nb-graduate-owner-20261120-r1",
+      "progressionContextVersion": 2
+    }
+  },
+  "parentIdentity": {
+    "kind": "identity",
+    "code": "NB-PHD-PSY",
+    "degree": "PhD",
+    "track": "cognitive",
+    "department": 7,
+    "name": "Psychology, PhD",
+    "sourceId": "nb136:phd-psy:r1:northbridge-design",
+    "sourceHash": "4f5de48f4948a782acb46c251dde6beed7cd13e792f83b1a9ca173ddf21b10c1"
+  },
+  "courses": [
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY501",
+        "dept_ID": 7,
+        "course_Name": "Analysis of Variance and Experimental Design",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY501. Analysis of Variance and Experimental Design: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy501",
+        "relational_Course_ID": "PSY501",
+        "course_Code": "PSY501",
+        "title": "Analysis of Variance and Experimental Design",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY508",
+        "dept_ID": 7,
+        "course_Name": "Introduction to Computer Applications in Statistics",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed PSY508. Introduction to Computer Applications in Statistics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy508",
+        "relational_Course_ID": "PSY508",
+        "course_Code": "PSY508",
+        "title": "Introduction to Computer Applications in Statistics",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 2,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY534",
+        "dept_ID": 7,
+        "course_Name": "Assessment: General Principles, Clinical Interviews, and Adult Psychotherapy",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed PSY534. Assessment: General Principles, Clinical Interviews, and Adult Psychotherapy: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy534",
+        "relational_Course_ID": "PSY534",
+        "course_Code": "PSY534",
+        "title": "Assessment: General Principles, Clinical Interviews, and Adult Psychotherapy",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY545",
+        "dept_ID": 7,
+        "course_Name": "Psychopathology: Conceptual models and internalizing disorders",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed PSY545. Psychopathology: Conceptual models and internalizing disorders: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy545",
+        "relational_Course_ID": "PSY545",
+        "course_Code": "PSY545",
+        "title": "Psychopathology: Conceptual models and internalizing disorders",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY530",
+        "dept_ID": 7,
+        "course_Name": "Intervention Science",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY530. Intervention Science: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy530",
+        "relational_Course_ID": "PSY530",
+        "course_Code": "PSY530",
+        "title": "Intervention Science",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY504",
+        "dept_ID": 7,
+        "course_Name": "First Year Seminar",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY504. First Year Seminar: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy504",
+        "relational_Course_ID": "PSY504",
+        "course_Code": "PSY504",
+        "title": "First Year Seminar",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY502",
+        "dept_ID": 7,
+        "course_Name": "Correlation and Regression",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY502. Correlation and Regression: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy502",
+        "relational_Course_ID": "PSY502",
+        "course_Code": "PSY502",
+        "title": "Correlation and Regression",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "course",
+          "courseKey": "nb136:phd-psy:r1:psy501",
+          "minimumPoints": 3.0
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Required"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY602",
+        "dept_ID": 7,
+        "course_Name": "Assessment: Personality Testing, Intellectual/Cognitive Testing; and Child Parent Assessment",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed PSY602. Assessment: Personality Testing, Intellectual/Cognitive Testing; and Child Parent Assessment: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy602",
+        "relational_Course_ID": "PSY602",
+        "course_Code": "PSY602",
+        "title": "Assessment: Personality Testing, Intellectual/Cognitive Testing; and Child Parent Assessment",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY596",
+        "dept_ID": 7,
+        "course_Name": "Psychopathology: Externalizing & Psychotic Disorders",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed PSY596. Psychopathology: Externalizing & Psychotic Disorders: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy596",
+        "relational_Course_ID": "PSY596",
+        "course_Code": "PSY596",
+        "title": "Psychopathology: Externalizing & Psychotic Disorders",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY603",
+        "dept_ID": 7,
+        "course_Name": "Ethics and Professional Issues",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed PSY603. Ethics and Professional Issues: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy603",
+        "relational_Course_ID": "PSY603",
+        "course_Code": "PSY603",
+        "title": "Ethics and Professional Issues",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY610",
+        "dept_ID": 7,
+        "course_Name": "Seminars in Selected Topics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY610. Seminars in Selected Topics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy610",
+        "relational_Course_ID": "PSY610",
+        "course_Code": "PSY610",
+        "title": "Seminars in Selected Topics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "permission",
+              "code": "psy-admission-and-track-approval"
+            },
+            {
+              "type": "permission",
+              "code": "psy-area-topic-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY505",
+        "dept_ID": 7,
+        "course_Name": "Structural Equation Modeling and Advanced Multivariate Methods",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY505. Structural Equation Modeling and Advanced Multivariate Methods: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy505",
+        "relational_Course_ID": "PSY505",
+        "course_Code": "PSY505",
+        "title": "Structural Equation Modeling and Advanced Multivariate Methods",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy501",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy502",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY604",
+        "dept_ID": 7,
+        "course_Name": "Intervention Practicum",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed PSY604. Intervention Practicum: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy604",
+        "relational_Course_ID": "PSY604",
+        "course_Code": "PSY604",
+        "title": "Intervention Practicum",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy534",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy530",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy603",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "psy-clinical-placement-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY605",
+        "dept_ID": 7,
+        "course_Name": "Advanced Clinical Practicum",
+        "course_Credits": 2,
+        "course_DSC": "Northbridge-designed PSY605. Advanced Clinical Practicum: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy605",
+        "relational_Course_ID": "PSY605",
+        "course_Code": "PSY605",
+        "title": "Advanced Clinical Practicum",
+        "credits": 2,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy604",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "psy-clinical-placement-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 2,
+        "maximum": 2,
+        "default": 2,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 2
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY698",
+        "dept_ID": 7,
+        "course_Name": "Research",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed PSY698. Research: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy698",
+        "relational_Course_ID": "PSY698",
+        "course_Code": "PSY698",
+        "title": "Research",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-research-supervisor-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 16
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY699",
+        "dept_ID": 7,
+        "course_Name": "Dissertation Research on Campus",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed PSY699. Dissertation Research on Campus: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy699",
+        "relational_Course_ID": "PSY699",
+        "course_Code": "PSY699",
+        "title": "Dissertation Research on Campus",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-proposal-approved"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 1,
+        "maximum": 9,
+        "default": 4,
+        "repeatable": true,
+        "maximumOccurrences": 12,
+        "maximumProgramCredits": 40
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY513",
+        "dept_ID": 7,
+        "course_Name": "Theories of Attention",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY513. Theories of Attention: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy513",
+        "relational_Course_ID": "PSY513",
+        "course_Code": "PSY513",
+        "title": "Theories of Attention",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY516",
+        "dept_ID": 7,
+        "course_Name": "Judgment and Decision Making",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY516. Judgment and Decision Making: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy516",
+        "relational_Course_ID": "PSY516",
+        "course_Code": "PSY516",
+        "title": "Judgment and Decision Making",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY518",
+        "dept_ID": 7,
+        "course_Name": "Memory",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY518. Memory: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy518",
+        "relational_Course_ID": "PSY518",
+        "course_Code": "PSY518",
+        "title": "Memory",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY520",
+        "dept_ID": 7,
+        "course_Name": "Psycholinguistics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY520. Psycholinguistics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy520",
+        "relational_Course_ID": "PSY520",
+        "course_Code": "PSY520",
+        "title": "Psycholinguistics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY620",
+        "dept_ID": 7,
+        "course_Name": "Seminars in Selected Topics",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY620. Seminars in Selected Topics: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy620",
+        "relational_Course_ID": "PSY620",
+        "course_Code": "PSY620",
+        "title": "Seminars in Selected Topics",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "permission",
+              "code": "psy-admission-and-track-approval"
+            },
+            {
+              "type": "permission",
+              "code": "psy-area-topic-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY583",
+        "dept_ID": 7,
+        "course_Name": "Cognitive Science Seminar I",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed PSY583. Cognitive Science Seminar I: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy583",
+        "relational_Course_ID": "PSY583",
+        "course_Code": "PSY583",
+        "title": "Cognitive Science Seminar I",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-area-membership-and-seminar-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 8,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true,
+      "zeroCreditParticipationOnly": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY584",
+        "dept_ID": 7,
+        "course_Name": "Cognitive Science Seminar II",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed PSY584. Cognitive Science Seminar II: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy584",
+        "relational_Course_ID": "PSY584",
+        "course_Code": "PSY584",
+        "title": "Cognitive Science Seminar II",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-area-membership-and-seminar-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 8,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true,
+      "zeroCreditParticipationOnly": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY561",
+        "dept_ID": 7,
+        "course_Name": "Cognitive and Behavioral Neuroscience I",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY561. Cognitive and Behavioral Neuroscience I: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy561",
+        "relational_Course_ID": "PSY561",
+        "course_Code": "PSY561",
+        "title": "Cognitive and Behavioral Neuroscience I",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY562",
+        "dept_ID": 7,
+        "course_Name": "Cognitive and Behavioral Neuroscience II",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY562. Cognitive and Behavioral Neuroscience II: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy562",
+        "relational_Course_ID": "PSY562",
+        "course_Code": "PSY562",
+        "title": "Cognitive and Behavioral Neuroscience II",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY565",
+        "dept_ID": 7,
+        "course_Name": "Functional Neuroanatomy",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY565. Functional Neuroanatomy: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy565",
+        "relational_Course_ID": "PSY565",
+        "course_Code": "PSY565",
+        "title": "Functional Neuroanatomy",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY560",
+        "dept_ID": 7,
+        "course_Name": "Human Brain Function",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY560. Human Brain Function: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy560",
+        "relational_Course_ID": "PSY560",
+        "course_Code": "PSY560",
+        "title": "Human Brain Function",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY564",
+        "dept_ID": 7,
+        "course_Name": "Neuropsychopharmacology",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY564. Neuropsychopharmacology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy564",
+        "relational_Course_ID": "PSY564",
+        "course_Code": "PSY564",
+        "title": "Neuropsychopharmacology",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY581",
+        "dept_ID": 7,
+        "course_Name": "Integrative Neuroscience Seminar I",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed PSY581. Integrative Neuroscience Seminar I: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy581",
+        "relational_Course_ID": "PSY581",
+        "course_Code": "PSY581",
+        "title": "Integrative Neuroscience Seminar I",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-area-membership-and-seminar-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 8,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true,
+      "zeroCreditParticipationOnly": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY582",
+        "dept_ID": 7,
+        "course_Name": "Integrative Neuroscience Seminar II",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed PSY582. Integrative Neuroscience Seminar II: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy582",
+        "relational_Course_ID": "PSY582",
+        "course_Code": "PSY582",
+        "title": "Integrative Neuroscience Seminar II",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-area-membership-and-seminar-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 3,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 8,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true,
+      "zeroCreditParticipationOnly": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY541",
+        "dept_ID": 7,
+        "course_Name": "Social Psychology of Close Relationships",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY541. Social Psychology of Close Relationships: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy541",
+        "relational_Course_ID": "PSY541",
+        "course_Code": "PSY541",
+        "title": "Social Psychology of Close Relationships",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY543",
+        "dept_ID": 7,
+        "course_Name": "Attachment",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY543. Attachment: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy543",
+        "relational_Course_ID": "PSY543",
+        "course_Code": "PSY543",
+        "title": "Attachment",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY549",
+        "dept_ID": 7,
+        "course_Name": "Prejudice and Discrimination",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY549. Prejudice and Discrimination: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy549",
+        "relational_Course_ID": "PSY549",
+        "course_Code": "PSY549",
+        "title": "Prejudice and Discrimination",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY555",
+        "dept_ID": 7,
+        "course_Name": "Social Psychology",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY555. Social Psychology: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy555",
+        "relational_Course_ID": "PSY555",
+        "course_Code": "PSY555",
+        "title": "Social Psychology",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY556",
+        "dept_ID": 7,
+        "course_Name": "Stress and Coping",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY556. Stress and Coping: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy556",
+        "relational_Course_ID": "PSY556",
+        "course_Code": "PSY556",
+        "title": "Stress and Coping",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY558",
+        "dept_ID": 7,
+        "course_Name": "Theories of Social Psychology: Health Applications",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY558. Theories of Social Psychology: Health Applications: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy558",
+        "relational_Course_ID": "PSY558",
+        "course_Code": "PSY558",
+        "title": "Theories of Social Psychology: Health Applications",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY559",
+        "dept_ID": 7,
+        "course_Name": "Psychology of Women\u2019s Health",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY559. Psychology of Women\u2019s Health: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy559",
+        "relational_Course_ID": "PSY559",
+        "course_Code": "PSY559",
+        "title": "Psychology of Women\u2019s Health",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY594",
+        "dept_ID": 7,
+        "course_Name": "Psychology of Gender",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY594. Psychology of Gender: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy594",
+        "relational_Course_ID": "PSY594",
+        "course_Code": "PSY594",
+        "title": "Psychology of Gender",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY506",
+        "dept_ID": 7,
+        "course_Name": "Psychometric Methods",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY506. Psychometric Methods: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy506",
+        "relational_Course_ID": "PSY506",
+        "course_Code": "PSY506",
+        "title": "Psychometric Methods",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy501",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy502",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY507",
+        "dept_ID": 7,
+        "course_Name": "Meta-Analysis",
+        "course_Credits": 3,
+        "course_DSC": "Northbridge-designed PSY507. Meta-Analysis: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy507",
+        "relational_Course_ID": "PSY507",
+        "course_Code": "PSY507",
+        "title": "Meta-Analysis",
+        "credits": 3,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy501",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy502",
+              "minimumPoints": 3.0
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 3,
+        "maximum": 3,
+        "default": 3,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 3
+      },
+      "category": "Elective"
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NPY7000",
+        "dept_ID": 7,
+        "course_Name": "First-Year Psychology Lectures",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed NPY7000. First-Year Psychology Lectures: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:npy7000",
+        "relational_Course_ID": "NPY7000",
+        "course_Code": "NPY7000",
+        "title": "First-Year Psychology Lectures",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 0
+      },
+      "category": "Required",
+      "zeroCreditRequirement": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "NPY7001",
+        "dept_ID": 7,
+        "course_Name": "Human Diversity Seminar",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed NPY7001. Human Diversity Seminar: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:npy7001",
+        "relational_Course_ID": "NPY7001",
+        "course_Code": "NPY7001",
+        "title": "Human Diversity Seminar",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 0
+      },
+      "category": "Required",
+      "zeroCreditRequirement": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY680",
+        "dept_ID": 7,
+        "course_Name": "Social and Health Psychology Research Seminar I",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed PSY680. Social and Health Psychology Research Seminar I: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy680",
+        "relational_Course_ID": "PSY680",
+        "course_Code": "PSY680",
+        "title": "Social and Health Psychology Research Seminar I",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 8,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true,
+      "zeroCreditParticipationOnly": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY681",
+        "dept_ID": 7,
+        "course_Name": "Social and Health Psychology Research Seminar II",
+        "course_Credits": 0,
+        "course_DSC": "Northbridge-designed PSY681. Social and Health Psychology Research Seminar II: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy681",
+        "relational_Course_ID": "PSY681",
+        "course_Code": "PSY681",
+        "title": "Social and Health Psychology Research Seminar II",
+        "credits": 0,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "permission",
+          "code": "psy-admission-and-track-approval"
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "repeatable": true,
+        "maximumOccurrences": 8,
+        "maximumProgramCredits": 0
+      },
+      "category": "Elective",
+      "zeroCreditRequirement": true,
+      "zeroCreditParticipationOnly": true
+    },
+    {
+      "physicalAction": "create-new",
+      "versionAction": "create-new",
+      "physical": {
+        "course_ID": "PSY688",
+        "dept_ID": 7,
+        "course_Name": "Supervised Clinical Psychology Internship",
+        "course_Credits": 4,
+        "course_DSC": "Northbridge-designed PSY688. Supervised Clinical Psychology Internship: supervised doctoral study of advanced concepts, critical literature, discipline-specific analytical methods and documented scholarly assessment.",
+        "course_Type": "Graduate"
+      },
+      "version": {
+        "course_Key": "nb136:phd-psy:r1:psy688",
+        "relational_Course_ID": "PSY688",
+        "course_Code": "PSY688",
+        "title": "Supervised Clinical Psychology Internship",
+        "credits": 4,
+        "degree_Level": "PhD",
+        "catalog_Version": "NB-2027-136-r1",
+        "first_Term": 4054,
+        "last_Term": null,
+        "review_Status": "verified",
+        "source_ID": "nb136:phd-psy:r1:northbridge-design",
+        "prerequisites_JSON": {
+          "type": "all",
+          "items": [
+            {
+              "type": "course",
+              "courseKey": "nb136:phd-psy:r1:psy605",
+              "minimumPoints": 3.0
+            },
+            {
+              "type": "permission",
+              "code": "psy-internship-approved"
+            }
+          ]
+        },
+        "corequisites_JSON": {
+          "type": "none"
+        }
+      },
+      "creditRule": {
+        "minimum": 4,
+        "maximum": 4,
+        "default": 4,
+        "repeatable": false,
+        "maximumOccurrences": 1,
+        "maximumProgramCredits": 4
+      },
+      "category": "Elective"
+    }
+  ]
+}

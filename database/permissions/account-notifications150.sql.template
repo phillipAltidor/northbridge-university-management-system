@@ -1,0 +1,8 @@
+-- Existing web principal: enqueue only. Never expose/reset a credential through a delivery worker.
+GRANT SELECT,INSERT ON `{{DATABASE}}`.NB_AccountNotification TO '{{WEB_USER}}'@'{{HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.NB_AccountNotificationDelivery TO '{{WEB_USER}}'@'{{HOST}}';
+-- Dedicated queue worker. These limited recovery columns contain no password, code or grant hash.
+GRANT SELECT(request_ID,user_ID,email_Hash,expires_At,verified_At,consumed_At) ON `{{DATABASE}}`.Password_Reset TO '{{WORKER_USER}}'@'{{HOST}}';
+GRANT SELECT ON `{{DATABASE}}`.NB_AccountNotification TO '{{WORKER_USER}}'@'{{HOST}}';
+GRANT UPDATE(delivery_State,attempt_Count,next_Attempt,lease_Token,lease_Until,sent_At) ON `{{DATABASE}}`.NB_AccountNotification TO '{{WORKER_USER}}'@'{{HOST}}';
+GRANT SELECT,INSERT ON `{{DATABASE}}`.NB_AccountNotificationDelivery TO '{{WORKER_USER}}'@'{{HOST}}';
