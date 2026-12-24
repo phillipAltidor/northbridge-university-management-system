@@ -18,8 +18,6 @@ Northbridge University is fictional. Every student, faculty member, and record i
 | Faculty | Computer Science | kevin.baptiste2@northbridge.edu | Kevin0001nb! |
 | Faculty | Business | malcolm.allen@northbridge.edu | Malcolm0006! |
 | Faculty | Mathematics | casey.hall@northbridge.edu | Casey0011nb! |
-| Admin | Write access | ariana.augustin@northbridge.edu | Ariana0001n! |
-| Admin | Write access | rachel.robinson@northbridge.edu | Rachel0002n! |
 | Admin | Read only | rachel.sandoval@northbridge.edu | Rachel0027n! |
 | Statistics staff | | eric.jones2@northbridge.edu | Eric0001nbn! |
 | Statistics staff | | mason.gonzalez@northbridge.edu | Mason0002nb! |
