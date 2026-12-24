@@ -1,8 +1,49 @@
-# Northbridge University Management System
+# Northbridge: Full-Stack University System
 
-A full stack university management platform with separate portals for students, faculty, administrators, and statistics staff. It handles course registration, advising, degree audits, transcripts, grading, attendance, and master scheduling.
+A university system that turns academic policies into 20+ automated business rules. It has separate portals for students, faculty, administrators and statistics staff.
 
-Built as an academic team project for Systems Design & Implementation at SUNY Old Westbury. I was the lead full stack developer; a teammate designed the visual theme.
+Built by a three-person team for Systems Design & Implementation at SUNY Old Westbury. I was the lead full stack developer; a teammate designed the visual theme. The university, people and records are fictional.
+
+[Read the case study](https://phillipaltidor.github.io/northbridge.html) · [Open the live demo](https://18.224.254.216) · [Demo logins](#live-demo)
+
+![Northbridge student portal with fictional student data](https://phillipaltidor.github.io/northbridge-student-portal.png)
+
+## The problem
+
+Every registration request has to follow many policies at once: holds, prerequisites, credit limits, seats and class times. Mistakes mean staff have to correct records by hand.
+
+## Requirements
+
+- 77 use cases that say what each type of user can and can't do
+- Four user groups, each with its own portal and permissions
+- A clear reason every time a registration request is rejected
+
+## Business rules
+
+| Area | Examples |
+|---|---|
+| Eligibility | Holds, academic level, prerequisites with minimum grades, classes already passed |
+| Schedule | Time conflicts, registration dates, lecture and lab pairs |
+| Capacity | Open seats, credit limits |
+
+## Data model
+
+MySQL, 100 tables, 227 foreign keys, 32 check constraints and 30 triggers. The full schema is in [`deploy/schema151.sql`](deploy/schema151.sql).
+
+## Data quality and controls
+
+- Read-only SQL checks find orphaned records, duplicates, mismatched grades and wrong seat counts ([`includes/database-integrity.php`](includes/database-integrity.php))
+- Rules are checked again inside a locked transaction before anything is saved
+- Change logs keep who changed a section, when, and the values before and after
+- Unclear catalog rules are logged for review, and decisions are recorded with a date ([`database/staging/academic-alignment/rules/`](database/staging/academic-alignment/rules/))
+
+## Reporting and privacy
+
+Statistics staff can view enrollment and grade reports by course and department. Any breakdown with a group under five students is hidden, along with department totals that could reveal it.
+
+## Testing
+
+I tested the whole system by hand, including the registration rules. Automated tests cover attendance scheduling (44 passing assertions).
 
 ## Live demo
 
@@ -22,23 +63,6 @@ Northbridge University is fictional. Every student, faculty member, and record i
 | Statistics staff | | eric.jones2@northbridge.edu | Eric0001nbn! |
 | Statistics staff | | mason.gonzalez@northbridge.edu | Mason0002nb! |
 | Statistics staff | | rachel.scott@northbridge.edu | Rachel0003n! |
-
-## Features
-
-| Portal | What you can do |
-|---|---|
-| **Student** | Register for and drop courses, view schedule, run a degree audit, view transcript and GPA, see holds and advisor |
-| **Faculty** | View rosters, take attendance, enter and correct grades, see advisees |
-| **Admin** | Manage users, courses, sections, rooms, the master schedule, prerequisites, and programs |
-| **Statistics staff** | View enrollment and academic reports |
-
-## How it works
-
-- **Database:** MySQL schema of 100 tables with 227 foreign keys, 32 CHECK constraints, and 30 triggers that enforce seat counts and protect audit records.
-- **Registration:** more than 20 rules are checked before enrollment, including prerequisites with minimum grades, holds, credit limits, time conflicts, and lecture and lab pairing. Transactions with row locks (`SELECT ... FOR UPDATE`) stop two students from taking the last seat.
-- **Degree audit:** assigns completed courses to program requirements and calculates GPA.
-- **Security:** access control by user role, hashed passwords, CSRF tokens, account lockout after three failed attempts, expiring emailed reset codes, and least privilege MySQL grants.
-- **Testing:** automated tests for attendance scheduling (44 passing assertions).
 
 ## Tech stack
 
